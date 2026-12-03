@@ -1,0 +1,3055 @@
+{
+  "version": 1,
+  "upstream_repository": "sascha2718/lean-fractal-geometry",
+  "upstream_commit": "2f3f2589cf364811ba240b2195a583cd2228f870",
+  "modules": {
+    "ActiveFactors": {
+      "sha256": "d9d9fd7b437fb68f276ebe0d060b5b260f284c6c2334823851301b98a86f608f",
+      "imports": [
+        "ProductMeasures"
+      ]
+    },
+    "AffineBoxGain": {
+      "sha256": "8140b2c718d99ef93f5abcbfa4bb2c5963c8b9388c2d7e5c5bf7fd617a63dfbe",
+      "imports": [
+        "PhysicalBoxTools",
+        "AffineWindowBands"
+      ]
+    },
+    "AffineEntropy": {
+      "sha256": "ca7b45a79f0487f933acdb5aa5572dc79d1abc240c59470c134ec6ac02ecc630",
+      "imports": [
+        "ExactTail"
+      ]
+    },
+    "AffinePlancherel": {
+      "sha256": "ff998036e9251872944f00aee6b49f55773229d39a2bbbacd34a35133d716418",
+      "imports": []
+    },
+    "AffineWindowBands": {
+      "sha256": "7ba2f54c746a947540972a47efe37efa4a5260e297d27511d98575780d0e0af4",
+      "imports": [
+        "PhysicalAffineLaw",
+        "OriginalWindowBands",
+        "ThreeBandTransfer"
+      ]
+    },
+    "AlternatingExample": {
+      "sha256": "c53eedee6e6db4fe368e0efa4ed2973902978336c5c5a7ce2b408d2c93a2de8e",
+      "archived_sha256": "953986a017f4629a2b8897727deeb149b71db05507955ffb4f7f5cc2da5f9b61",
+      "imports": [
+        "FineEntropyLimit"
+      ]
+    },
+    "AnalyticESC.Analysis": {
+      "upstream_path": "AnalyticESC/Analysis.lean",
+      "sha256": "9a40dc7a584ba04b37df2a6ec5aed871affe81780d5f746a9699a1213d74cd94",
+      "imports": [
+        "AnalyticESC.Basic"
+      ]
+    },
+    "AnalyticESC.Basic": {
+      "upstream_path": "AnalyticESC/Basic.lean",
+      "sha256": "2c91dab71e8a8b137a21814df03cbb49c6506578d9bf42227af49751b676f686",
+      "imports": [
+        "AnalyticESC.Defs"
+      ]
+    },
+    "AnalyticESC.Defs": {
+      "upstream_path": "AnalyticESC/Defs.lean",
+      "sha256": "5769150a3d42e239ffaf2a32a9db46d9ddc44900e04921e5930ba0ebd2eed4a7",
+      "imports": []
+    },
+    "AnalyticESC.Dimension.Defs": {
+      "upstream_path": "AnalyticESC/Dimension/Defs.lean",
+      "sha256": "412e43822ba5cfe69558caa0ecc9fcda8e3626ec94dd0de5e3aff91b8dae8c35",
+      "imports": [
+        "AnalyticESC.Main.LocalDimension"
+      ]
+    },
+    "AnalyticESC.Dual.Attractor": {
+      "upstream_path": "AnalyticESC/Dual/Attractor.lean",
+      "sha256": "f925c81df3e7e9adde56d09132e4699f07fc146eb8cd00c379b43cb7ff5ace2b",
+      "imports": [
+        "AnalyticESC.Dual.Projection",
+        "AnalyticESC.Dual.Hutchinson",
+        "AnalyticESC.Analysis"
+      ]
+    },
+    "AnalyticESC.Dual.Derivatives": {
+      "upstream_path": "AnalyticESC/Dual/Derivatives.lean",
+      "sha256": "9d5d51f13cd8122fe2c21b389c1e3d8159c205dd92ec5211cf25e02afedb78bc",
+      "imports": [
+        "AnalyticESC.Dual.HigherDerivatives"
+      ]
+    },
+    "AnalyticESC.Dual.HigherDerivatives": {
+      "upstream_path": "AnalyticESC/Dual/HigherDerivatives.lean",
+      "sha256": "687427e412bb09e31fb1110db7a98f00356f16055b5cef926c4f3542f173e638",
+      "imports": [
+        "AnalyticESC.Dual.Projection"
+      ]
+    },
+    "AnalyticESC.Dual.Hutchinson": {
+      "upstream_path": "AnalyticESC/Dual/Hutchinson.lean",
+      "sha256": "6c2eb8ae77546e1ddfda7b99b8d6cd5efdcfbb94dab3f84265859a97f2082bd4",
+      "imports": [
+        "AnalyticESC.Basic"
+      ]
+    },
+    "AnalyticESC.Dual.Projection": {
+      "upstream_path": "AnalyticESC/Dual/Projection.lean",
+      "sha256": "a3a35ca4b49e8b77a3445c4dfe37513768f85201a3c8e8ffe129dc29f02de17c",
+      "imports": [
+        "AnalyticESC.Basic",
+        "AnalyticESC.Words"
+      ]
+    },
+    "AnalyticESC.Main.Closeness": {
+      "upstream_path": "AnalyticESC/Main/Closeness.lean",
+      "sha256": "aa7c640a389d1addf3e177dca611fe51423840e37f43ec64a9f5799993d15a45",
+      "imports": [
+        "AnalyticESC.Dual.Derivatives",
+        "AnalyticESC.Analysis"
+      ]
+    },
+    "AnalyticESC.Main.Criterion": {
+      "upstream_path": "AnalyticESC/Main/Criterion.lean",
+      "sha256": "272e900994ee4585ad1af74365275d9940117662378366643a2bd43d66a1a09c",
+      "imports": [
+        "AnalyticESC.Main.Dichotomy"
+      ]
+    },
+    "AnalyticESC.Main.Dichotomy": {
+      "upstream_path": "AnalyticESC/Main/Dichotomy.lean",
+      "sha256": "a708cf9da67c823a5ca9e72fcae1ab81d6cb0bcdac5fbd4bd685b3c3474707f7",
+      "imports": [
+        "AnalyticESC.Separation",
+        "AnalyticESC.Main.Closeness",
+        "AnalyticESC.Dual.Attractor"
+      ]
+    },
+    "AnalyticESC.Main.Example": {
+      "upstream_path": "AnalyticESC/Main/Example.lean",
+      "sha256": "18b416cbaa4e4bc01fde57b574e714b00a3dea7386eb4dc298b445989a1b8c3c",
+      "imports": [
+        "AnalyticESC.Main.Criterion"
+      ]
+    },
+    "AnalyticESC.Main.LocalDimension": {
+      "upstream_path": "AnalyticESC/Main/LocalDimension.lean",
+      "sha256": "6935f28391545b1571cb95e8c26c2b0cec5bc8a265bf765539711eb939424443",
+      "imports": [
+        "AnalyticESC.Main.Example",
+        "AnalyticESC.Separation"
+      ]
+    },
+    "AnalyticESC.Separation": {
+      "upstream_path": "AnalyticESC/Separation.lean",
+      "sha256": "63c79f7a711f023e8e9ac5f8ea36473dd14ff0334ea3e5e846615078d050578e",
+      "imports": [
+        "AnalyticESC.Basic"
+      ]
+    },
+    "AnalyticESC.Words": {
+      "upstream_path": "AnalyticESC/Words.lean",
+      "sha256": "a00e454551bf2fdcdf4997aee12f50d46275722d46e5abac18ff4cf33153edf4",
+      "imports": [
+        "AnalyticESC.Defs"
+      ]
+    },
+    "BernoulliBlocks": {
+      "sha256": "ae064b944446ae22b58b96ff5cbbc049e75e2e7fc186d0d1e7a761f21809161e",
+      "archived_sha256": "db825d175c3a78a01e2ca58c26845fc359e07635a93d06aa372864722efce85f",
+      "imports": [
+        "BlockObservation"
+      ]
+    },
+    "BernoulliComponents": {
+      "sha256": "af20182d435c635d2aa1592312ba1efa3322f4938a4f6a1b2f1ac956a02e60a9",
+      "imports": [
+        "SeriesCut"
+      ]
+    },
+    "BernoulliDimension": {
+      "sha256": "84ae09de9a7a85ede5fb89031a11b8c3b39a9a40c38f9ff7ef76650739e5030a",
+      "archived_sha256": "47c8cc87b50d6e1ef55e804b6dde8b572a9f7995151605868db5a877cc99d707",
+      "imports": [
+        "BernoulliScalarRate",
+        "PathFrostman"
+      ]
+    },
+    "BernoulliScalarRate": {
+      "sha256": "132a62c95ba9801833b21b332593ad2b261a97b5408a82e1afe84b6b79a8cdba",
+      "imports": [
+        "OriginalStopEntropy",
+        "RenewalLaw"
+      ]
+    },
+    "BlockObservation": {
+      "sha256": "f77328190cd600ddc5559a2be7299d0e30a6554902da567e176c784a660e2238",
+      "archived_sha256": "e539ded9ede5aff56d60fc56278f59b3e365a2a85a91f6a3cb089e068f87edc8",
+      "imports": [
+        "UpperComponents"
+      ]
+    },
+    "BlockSeparation": {
+      "sha256": "a35f528f73d2831a5f0d05aa4f783c9bd2d73f62db114c14b4354b3eb599ab29",
+      "imports": [
+        "DigitPushforward"
+      ]
+    },
+    "BoxBands": {
+      "sha256": "9dbdec1b0961a43b335016bbc762c2869ffb9c5e010f6999b8965f9aca4a03e5",
+      "imports": [
+        "BoxMultiplier"
+      ]
+    },
+    "BoxLimitAC": {
+      "sha256": "5a0557199188e2bb95932f49074781c835181ddcd74e72fe591799e7ec92b6a3",
+      "imports": [
+        "BoxSpatial"
+      ]
+    },
+    "BoxMultiplier": {
+      "sha256": "5c6e6d4a1cec29b0f5792b6dd4aa468c3f8ca119bf133708003ab2737562cfee",
+      "imports": []
+    },
+    "BoxPrefixFaces": {
+      "sha256": "98e532de78c266417caa08212b59a5bcede66886e8f29c43c42c348e96f647c2",
+      "imports": [
+        "ProductCutLaw"
+      ]
+    },
+    "BoxSpatial": {
+      "sha256": "0399e30bd033cf7cd3f77c0c45572f5c7f456a3deb53350960dd88e55dbd0aa5",
+      "imports": [
+        "SpatialEnergy",
+        "BoxMultiplier"
+      ]
+    },
+    "BranchRate": {
+      "sha256": "545849347f4af45727ae5497146dd7ce613aaeedfe3e140771ff09fd0e544e3e",
+      "imports": [
+        "WordEnergy",
+        "KeyRate"
+      ]
+    },
+    "BranchThreshold": {
+      "sha256": "f8636a2790417ddca18642c27c3966da73768e2a88bb7d354f6336afe6dec2df",
+      "imports": [
+        "FiberLaw",
+        "FourierSmallBall"
+      ]
+    },
+    "BufferedMacro": {
+      "sha256": "d10d721828ea3c4bede097e11847d293afbabd4af795fa4779fcadf6efc6ebab",
+      "imports": [
+        "MarkedDriver"
+      ]
+    },
+    "CadenceAverages": {
+      "sha256": "f7090e3c4a31c7a0e31489fbb04f38a72ef07015f483c9730a663c31ae74c438",
+      "imports": [
+        "CadenceSubsequence"
+      ]
+    },
+    "CadenceComponents": {
+      "sha256": "a558bd6b06ce40b84ea4954334f3daf2e63fb9c4afc2e330db23bd7ae3cac150",
+      "imports": [
+        "CommonCadence",
+        "CadenceGenerators",
+        "CadenceDisintegration"
+      ]
+    },
+    "CadenceCorrelation": {
+      "sha256": "e4887c17c0d686dfc55136957c4bed65675dad879fdb78dbd68f61f7b19cf217",
+      "imports": [
+        "CadenceDilation",
+        "RealTypical"
+      ]
+    },
+    "CadenceDilation": {
+      "sha256": "36650c4ac7fb0601dddbf5f401a96e9859769f50806e1dcd64b4275a04768aaa",
+      "imports": [
+        "PalmBalance"
+      ]
+    },
+    "CadenceDisintegration": {
+      "sha256": "30059672d3c8a15a2d2f7b2d7ff9023ff111fc6ec0217ddd639205a00af88a0f",
+      "imports": []
+    },
+    "CadenceGenerators": {
+      "sha256": "6566e4ece7110fdc08dd6bdfdf21723d8dd0fcc7c62917f851d0a5df96e2c4b9",
+      "imports": [
+        "CadenceSubsequence"
+      ]
+    },
+    "CadenceGrid": {
+      "sha256": "a9393b2a263662ef02957004efe1105ff0898dfee0eab2aac818dab94e27f375",
+      "archived_sha256": "1d80c8fd40e5ddca34f1500b5ca82e298eda547f4489508e94742c8a458f3f9d",
+      "imports": [
+        "CadenceDilation"
+      ]
+    },
+    "CadencePairs": {
+      "sha256": "221c15cfb25ce627b340b3064c49a6604d1fc3d5cef9885a5c73c7c164cb3a9c",
+      "imports": [
+        "CadenceCorrelation"
+      ]
+    },
+    "CadenceSamples": {
+      "sha256": "ae243b4b58c07ee919254e321ae1abdd882fa82e5ae76ea1ab755138c15f6e96",
+      "imports": [
+        "CadencePairs",
+        "CadenceGrid"
+      ]
+    },
+    "CadenceSquare": {
+      "sha256": "94bd7c21846ed642d3c8e7ca3c740e9bc1d0793b8b039cba87b5e092a9466c89",
+      "imports": [
+        "CadenceSamples"
+      ]
+    },
+    "CadenceSubsequence": {
+      "sha256": "68ede43fc668437f433dac06cf108b45a86c2d87d1bb7942f8713121f12fc7e6",
+      "imports": [
+        "CadenceSquare"
+      ]
+    },
+    "ChartAssembly": {
+      "sha256": "c808d39617761ce79b2fabb4cbf0168295aa9ce99ece21b51a3a7bfc97f512d7",
+      "imports": []
+    },
+    "ChartAverages": {
+      "sha256": "3b72b839662c47e0e200dae5ef537a3019620144cb21a2c68847434a38baefc5",
+      "imports": [
+        "ErgodicWindow"
+      ]
+    },
+    "ChartBlockLength": {
+      "sha256": "59da36b2e0ee30da7194827aa4beefad688ca28ca15f2f50f0c98e4aa7860dd2",
+      "imports": [
+        "StationaryObserved",
+        "ChartStability"
+      ]
+    },
+    "ChartBudget": {
+      "sha256": "ca96aaef7ae04a5d5b8a799bebe7482f4984778f036477e72fa4444564fd8f17",
+      "imports": [
+        "ChartSchedule",
+        "NonlinearPrefixGain",
+        "DyadicBoxAC"
+      ]
+    },
+    "ChartConcentration": {
+      "sha256": "b021dc177c6607289e191fb882ae84315362648e45374cdc8d03fb6ae2c72292",
+      "imports": [
+        "ChartInformation"
+      ]
+    },
+    "ChartDirections": {
+      "sha256": "ca2fa908bde507cb1be5effbca65d99b6dd6097298d5b1622a718ee35b94488c",
+      "imports": [
+        "RealObservation",
+        "ChartBlockLength"
+      ]
+    },
+    "ChartFiniteInformation": {
+      "sha256": "c6c5cee5d444f128474b039508297d121f9776052bbcf70453cdac54e74633cb",
+      "imports": [
+        "ChartRestriction",
+        "PhaseBlocks"
+      ]
+    },
+    "ChartInformation": {
+      "sha256": "6ccf08e6a7de4519e5f70a673921987033672ca95d178744e838182c73b46d45",
+      "archived_sha256": "bd6ac394814bccbee0691357053b2e95a3463e634a69246b855ea5dfb027bb4e",
+      "imports": [
+        "TailInformation"
+      ]
+    },
+    "ChartRestriction": {
+      "sha256": "31bd485a2208cd62904cf7c69232c8956e3d6ebcc6816f7fe93201371aca1457",
+      "imports": [
+        "ChartConcentration",
+        "ChartStability"
+      ]
+    },
+    "ChartSchedule": {
+      "sha256": "bbc6c9c1609ba23e4c638ec72abbc43c206833fa287fba596e34f5d2e91f8ca1",
+      "imports": [
+        "MovingPeakWindows",
+        "PhysicalBandDecay",
+        "OriginalBadPrefix"
+      ]
+    },
+    "ChartStability": {
+      "sha256": "441ee7955c969420668a9fb0e27a310bf9882182093bb9331f3d66806099754c",
+      "imports": [
+        "ChartInformation"
+      ]
+    },
+    "ClassEndpoint": {
+      "sha256": "2d77a6b8ec707647b39a36212bfad28ebfa9a5d3bf9d2303110cafbd88b5ca40",
+      "imports": [
+        "ClockExtraction",
+        "PathReward"
+      ]
+    },
+    "ClassLaw": {
+      "sha256": "e04bd42fe884f33fba943a5074ead39ce4f570685d894cefeceae792b6d788ff",
+      "imports": [
+        "ClassMinorant",
+        "TickTrace"
+      ]
+    },
+    "ClassMinorant": {
+      "sha256": "0e3532acedef2e9808b22b3ffcd09463f5da7015783d656fecc0882d2f7e179f",
+      "imports": [
+        "CommunicatingClass"
+      ]
+    },
+    "ClassStage": {
+      "sha256": "9fc43ccad07f67e1a2d4472e89102718f0ce32571111e2b1e48be083ff9f0a54",
+      "imports": [
+        "PhysicalGroupTrace",
+        "ClockSupport",
+        "ClassLaw"
+      ]
+    },
+    "ClockDimension": {
+      "sha256": "1c0d25db45949f3a99c5a4ae2b33042304390a9c9f00bea8067d610ee1ba7c32",
+      "imports": [
+        "PhysicalSource",
+        "RetainedDimension",
+        "UnitLaw"
+      ]
+    },
+    "ClockExtraction": {
+      "sha256": "645d42b6c422ba43010c48c24ebebfd525e789f73af77fcb7d237e7b83f0e415",
+      "imports": [
+        "ClassStage",
+        "OriginalBuffer",
+        "BufferedMacro"
+      ]
+    },
+    "ClockProjection": {
+      "sha256": "963caef70eb93caeca4a5ea095298c35d60d7d88f3f1180236bd8a8be8232c58",
+      "archived_sha256": "32eac0b7672ddf9467e678049d0ec9fb8cf6f73ea08e5bae4062678776773d61",
+      "imports": [
+        "StridePrefixes",
+        "GradientSeparation",
+        "RenewalLaw"
+      ]
+    },
+    "ClockReward": {
+      "sha256": "8eaf19441de8eebabcaee951b2d93c3d300fd0a5faac397becc183ae663f59b0",
+      "archived_sha256": "1a84da8b0b1cc734d07b703c14b2da6ce49dde9aee5de3606dab33d511baf6c9",
+      "imports": [
+        "PathReward",
+        "SlotTrace"
+      ]
+    },
+    "ClockSupport": {
+      "sha256": "22b22650700877341a9001babf35e4f7e04f1faef671c77ee202c6e8e955c47f",
+      "imports": [
+        "SlotTrace"
+      ]
+    },
+    "ClockTrips": {
+      "sha256": "ee9d865ad43cc98d197dd379978ee4c29b58b855f33bfa330d623d0ae05beb6d",
+      "imports": [
+        "TickMatrix"
+      ]
+    },
+    "CoarseMixture": {
+      "sha256": "4362c19533d77ec8e3bccca2195ab75182af7a709d38e68de2aa3a92f170ba27",
+      "imports": [
+        "TailConvolution"
+      ]
+    },
+    "CollisionEntropy": {
+      "sha256": "431575d2b5c99c4c9b9f96481ea9a6c82707d0ecfe676ab70fb0f5a7b765dc5a",
+      "imports": [
+        "RankInformation"
+      ]
+    },
+    "CommonCadence": {
+      "sha256": "e2a0fb1d1e478b40199eac4eabd7df0c62d462de6e28700d58393f549c1116ae",
+      "imports": [
+        "CadenceAverages"
+      ]
+    },
+    "CommonIntervalPower": {
+      "sha256": "ed9ba09735b34f7b3be174cfa61ce6f9e007b18b82170f2a501ade0a26b5fdf0",
+      "imports": [
+        "ConditionalReciprocal"
+      ]
+    },
+    "CommunicatingClass": {
+      "sha256": "c0370e02899f582812a288e59ecdf4f7495d5475c991bca86fa4f23c5411fe8b",
+      "imports": [
+        "MarkovExtraction"
+      ]
+    },
+    "ComponentEntropy": {
+      "sha256": "2c267d8e2fa92a6880bdc376b70d72ccb152168aa8e057959ab9fe92f8cbea59",
+      "archived_sha256": "4c7e8de37c5aee54cddc893c33be0acdb145081700f1ad5b519a704db357c339",
+      "imports": []
+    },
+    "ConditionalReciprocal": {
+      "sha256": "887a55b04cb4e8c78a23081adb307042814acaf1e6a9a702bcd672d46a0ca852",
+      "imports": [
+        "PhysicalMarginal"
+      ]
+    },
+    "Conjecture46Proof": {
+      "sha256": "8c46642068e52be023c715e0e51a811ffc8de9a0e561e2b86840ac70cf3bd204",
+      "imports": [
+        "OriginalPathDensity",
+        "IndependentInputMixture",
+        "ActiveFactors"
+      ]
+    },
+    "ConstantStride": {
+      "sha256": "c559f7a23a5d12385c8d3bac977764897d5842a6341f2a900ac2bbcf48e67363",
+      "imports": []
+    },
+    "CoupledPrefix": {
+      "sha256": "e2ea15bac8a7a600f3b1ca5b60bdc5ea861998ae66910c88437913611a11deae",
+      "archived_sha256": "d25fbe1c3da8c346383ab33b2e992cbd6014db3a150216e21596149767c6e7c6",
+      "imports": [
+        "DyadicEntropyStability",
+        "ScalarDimension"
+      ]
+    },
+    "DensityFourier": {
+      "sha256": "47d9e7b4ee9cb92872a99c2bf6e513669603989a0bf068bd2921df797cf10c73",
+      "imports": []
+    },
+    "DigitPushforward": {
+      "sha256": "a66c6dcaa1a8209ab2c1c639f6ac692fe8d44cd3b045a6e0473c56a2a351ecf9",
+      "imports": [
+        "RetainedSum",
+        "EntropyBlocks"
+      ]
+    },
+    "DimensionLimits": {
+      "sha256": "3aa41262ae0e27cd499f05d61a59bf7abe628f26184f7e8d3077c171405f9236",
+      "imports": [
+        "RetainedDimension"
+      ]
+    },
+    "DyadicBoxAC": {
+      "sha256": "b0171f7ae347b71ea7df7cd7d0bdcafb734ce12a96bbb1818b03edbac99fd3b8",
+      "imports": [
+        "BoxLimitAC",
+        "DyadicPhysicalSchedule"
+      ]
+    },
+    "DyadicComponents": {
+      "sha256": "ee06d208ce6967526a6d3d69760f2a370c3c3e9b4a4efc7457a7e14601d7613d",
+      "imports": [
+        "HighComponents"
+      ]
+    },
+    "DyadicEntropyStability": {
+      "sha256": "6dd0f29e21e7d992b9db9847719fb11f551d75c73cbeaaac1c7f25290be55884",
+      "imports": [
+        "ConstantStride"
+      ]
+    },
+    "DyadicPhysicalSchedule": {
+      "sha256": "600a0813d13565d0489013e5c2c1f6c86746d068b37991231052ef7513661852",
+      "imports": []
+    },
+    "EntropyBlocks": {
+      "sha256": "ae6c9780665ff2b53962c52cceddfb1fd58569090e11569245b0ef8c94174306",
+      "archived_sha256": "d1d29055213b3dbbad2f2b818d2d52807a317b707f69019d45e67e02ab956670",
+      "imports": [
+        "TailInformation"
+      ]
+    },
+    "EntropyBudget": {
+      "sha256": "83d7cb7b16a1c944173c03dfc6f0f91e4ce3ef23bdf94b84485d42a1a97b2915",
+      "imports": [
+        "MeanRateLimit"
+      ]
+    },
+    "EntropyRate": {
+      "sha256": "103b16c2f0c38ab93a32298e7bb71eaafa5e3f98c85da591faeafb9eeabe9e3e",
+      "imports": [
+        "ObservedRate"
+      ]
+    },
+    "ErasedAlphabet": {
+      "sha256": "2dbecf0bc67614e6fe5dff27d810c1d90692be8edffbd932124aa763d7033d60",
+      "imports": [
+        "MarkTable",
+        "BernoulliBlocks"
+      ]
+    },
+    "ErgodicBirkhoff": {
+      "sha256": "1aad5bf4ebdd5c364b5a0d1a32a0ac34b44ca2cfcec4e57d33e98ebd9dd3dc94",
+      "imports": [
+        "FractalGeometry.Ergodic.Birkhoff"
+      ]
+    },
+    "ErgodicWindow": {
+      "sha256": "ce866a4cd9f8ccd93a6a396ce372903b59024f8458b49034a41e42087e874e1b",
+      "imports": [
+        "ErgodicBirkhoff",
+        "BernoulliComponents"
+      ]
+    },
+    "ExactOverlaps.Entropy.AtomicVariance": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/AtomicVariance.lean",
+      "sha256": "eaff6fbb90ba0cd067484a9f1d6029e6452135ba0c4275f2437911348578c93d",
+      "imports": [
+        "ExactOverlaps.Entropy.ComponentVariance"
+      ]
+    },
+    "ExactOverlaps.Entropy.Atomicity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Atomicity.lean",
+      "sha256": "e394d4e3fd308c5efa23cc88a9a9db7bb7e76911024a6e3ee094b8467531e7f6",
+      "imports": [
+        "ExactOverlaps.Entropy.Averaging"
+      ]
+    },
+    "ExactOverlaps.Entropy.Averaging": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Averaging.lean",
+      "sha256": "f09129df485f551aae5842e95b0f5f09635cbc5d9950c3b1cbb02b67fd43ecd4",
+      "imports": [
+        "ExactOverlaps.Entropy.LocalEntropy"
+      ]
+    },
+    "ExactOverlaps.Entropy.Bounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Bounds.lean",
+      "sha256": "972584d34babf5e4f81aa08f58c21078f30064136257454953d662529647106a",
+      "imports": [
+        "ExactOverlaps.Entropy.Finite"
+      ]
+    },
+    "ExactOverlaps.Entropy.CarryEntropy": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/CarryEntropy.lean",
+      "sha256": "4adad12a0ef052270d82e468fdbaf85a28fe6e175cd0c4140d8a93501affd8fc",
+      "imports": [
+        "ExactOverlaps.Entropy.ConvolutionCoupling"
+      ]
+    },
+    "ExactOverlaps.Entropy.CellApproximation": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/CellApproximation.lean",
+      "sha256": "c607a3458c5346767ba5722c3d78f59a6adca6cf470b21658e2b7669022694d3",
+      "imports": [
+        "ExactOverlaps.Entropy.DensityComponent"
+      ]
+    },
+    "ExactOverlaps.Entropy.CentralCellApproximation": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/CentralCellApproximation.lean",
+      "sha256": "9b26eaa7aa08d5ac940405397dbe7695f8173e93999d24d9e050d7dd885c205f",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianCentralMass",
+        "ExactOverlaps.Entropy.CellApproximation"
+      ]
+    },
+    "ExactOverlaps.Entropy.CentralCells": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/CentralCells.lean",
+      "sha256": "bf63365ee1b7ceabee873c63a1e9a1d3a28630cedcaffde0008ef0754c56bdd2",
+      "imports": [
+        "ExactOverlaps.Entropy.VarianceConcentration"
+      ]
+    },
+    "ExactOverlaps.Entropy.ChainRule": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ChainRule.lean",
+      "sha256": "498a1f3268e8b5c4c2738fab5d2fd356d191dc1d22d7a5695cae4b54a0d4a198",
+      "imports": [
+        "ExactOverlaps.Entropy.Conditioning"
+      ]
+    },
+    "ExactOverlaps.Entropy.ComponentAtomBounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ComponentAtomBounds.lean",
+      "sha256": "af80cd742dba3f63c2cd8677ab9fa078e7e291f91ac6e92d5d75c68ebb8eefde",
+      "imports": [
+        "ExactOverlaps.Entropy.UniformMass",
+        "ExactOverlaps.Entropy.Components"
+      ]
+    },
+    "ExactOverlaps.Entropy.ComponentConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ComponentConvolution.lean",
+      "sha256": "a5cd1af0b40f5c4773059c3bd302f9f2d3d9164dfc419bb0a6af164335d679e1",
+      "imports": [
+        "ExactOverlaps.Entropy.ComponentMixture",
+        "ExactOverlaps.Entropy.ConvolutionMixture",
+        "ExactOverlaps.Entropy.RescaleConvolution",
+        "ExactOverlaps.Entropy.ConvolutionBounds",
+        "ExactOverlaps.Entropy.Atomicity"
+      ]
+    },
+    "ExactOverlaps.Entropy.ComponentMixture": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ComponentMixture.lean",
+      "sha256": "f893b7bbbcc6c9d79effbd07b3d273ad1f340eafc02f593c8cdd68e74aaf5a07",
+      "imports": [
+        "ExactOverlaps.Entropy.Components",
+        "ExactOverlaps.Entropy.DyadicMixture"
+      ]
+    },
+    "ExactOverlaps.Entropy.ComponentVariance": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ComponentVariance.lean",
+      "sha256": "d1ae3fa6d3495c8b9560f5fc09d230363ea43cea9ca6cf1971daf59883a24307",
+      "imports": [
+        "ExactOverlaps.Entropy.SmallVarianceEntropy",
+        "ExactOverlaps.Entropy.ConvolutionAveraging"
+      ]
+    },
+    "ExactOverlaps.Entropy.ComponentVarianceSampling": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ComponentVarianceSampling.lean",
+      "sha256": "3e87192aa78a9c772fe0e87da5f15914800d384ddf8072a6ce818207318a7925",
+      "imports": [
+        "ExactOverlaps.Entropy.RealConvolutionVariance",
+        "ExactOverlaps.Entropy.FiniteProductConcentration"
+      ]
+    },
+    "ExactOverlaps.Entropy.Components": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Components.lean",
+      "sha256": "a9124aa623db0c1629acac7a5e50b671a528a761e6c742ddb047eec79cb34121",
+      "imports": [
+        "ExactOverlaps.Entropy.Dyadic"
+      ]
+    },
+    "ExactOverlaps.Entropy.Concentration": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Concentration.lean",
+      "sha256": "f8c9cfdfb368f0d52cd5e6eb6275c7630e11d6393e13123e7422dc84bd3f6863",
+      "imports": [
+        "ExactOverlaps.Entropy.Dyadic"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConditionalConcavity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConditionalConcavity.lean",
+      "sha256": "946a059e7b11006fdb9db76c1d4a33358b5449d29f43a418e6f21cc53829d615",
+      "imports": [
+        "ExactOverlaps.Entropy.Mixture"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConditionalMixture": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConditionalMixture.lean",
+      "sha256": "51b544ca19e5670dd08f308625f763bdb3ae6a02d2bae7db8a54ceac4c99329d",
+      "imports": [
+        "ExactOverlaps.Entropy.JointMixture",
+        "ExactOverlaps.Entropy.Submodularity"
+      ]
+    },
+    "ExactOverlaps.Entropy.Conditioning": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Conditioning.lean",
+      "sha256": "df5509102c2f27a5124c7ca5157a82a9a246562e64629d113ed83a217b4364b0",
+      "imports": [
+        "ExactOverlaps.Entropy.Bounds"
+      ]
+    },
+    "ExactOverlaps.Entropy.ContinuousProductBounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ContinuousProductBounds.lean",
+      "sha256": "b24d3983f9a4cbad1db6a3b16e568c0b2ef75a568e5060c7fddf3a5cfb16c1d1",
+      "imports": [
+        "ExactOverlaps.Entropy.ContinuousProductMoments"
+      ]
+    },
+    "ExactOverlaps.Entropy.ContinuousProductLaw": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ContinuousProductLaw.lean",
+      "sha256": "5846d785c6f4d0f6a31dc9c2f4be9d6df21e93674686bd998edcdad70450cc04",
+      "imports": [
+        "ExactOverlaps.Entropy.TupleConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.ContinuousProductMoments": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ContinuousProductMoments.lean",
+      "sha256": "7cd517458582b61a0d66a2ef34804666498ec455b0c3129d22939195953a8882",
+      "imports": [
+        "ExactOverlaps.Entropy.ContinuousProductLaw"
+      ]
+    },
+    "ExactOverlaps.Entropy.ContinuousSumDilation": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ContinuousSumDilation.lean",
+      "sha256": "fd90e19db4086b8fd14c00aee55c4b6aa2bab5cfdf685fa96403338e7ccc1420",
+      "imports": [
+        "ExactOverlaps.Entropy.ContinuousSumMoments"
+      ]
+    },
+    "ExactOverlaps.Entropy.ContinuousSumGaussian": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ContinuousSumGaussian.lean",
+      "sha256": "9f60b90d22fac5ca93c0a295c17ea9d9ed9748fd5435787f9fcf34635b092ecb",
+      "imports": [
+        "ExactOverlaps.Entropy.ContinuousSumMoments",
+        "ExactOverlaps.Entropy.WassersteinUniformity",
+        "ExactOverlaps.Entropy.WassersteinTranslation",
+        "ExactOverlaps.GaussianApproximation.BoundedSumApproximation"
+      ]
+    },
+    "ExactOverlaps.Entropy.ContinuousSumMoments": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ContinuousSumMoments.lean",
+      "sha256": "2aa5378b0f897b0a36feb426ace3b2897942b104549f53567c08381ed74a36ad",
+      "imports": [
+        "ExactOverlaps.Entropy.ContinuousProductBounds"
+      ]
+    },
+    "ExactOverlaps.Entropy.Convolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Convolution.lean",
+      "sha256": "967b9fc4b30c368c7f5a1b1462aba2711d0840fd4ad70f1f01e9da1eef74e890",
+      "imports": [
+        "ExactOverlaps.Entropy.IndependentPair",
+        "ExactOverlaps.SelfSimilar.EntropySupport"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConvolutionAveraging": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConvolutionAveraging.lean",
+      "sha256": "0df7040b280a4d713b8be838a414b837b16668407a5adee41a0564ffac8de169",
+      "imports": [
+        "ExactOverlaps.Entropy.ComponentConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConvolutionBounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConvolutionBounds.lean",
+      "sha256": "990ef2e06301804fa4d152a077650a4382df263659fa897df49dde600eee908b",
+      "imports": [
+        "ExactOverlaps.Entropy.DyadicConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConvolutionCoupling": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConvolutionCoupling.lean",
+      "sha256": "445e28508f5c5d29594872ecba60dd303fd374753716b2c50162e60b6c4b5a80",
+      "imports": [
+        "ExactOverlaps.Entropy.ConvolutionBounds",
+        "ExactOverlaps.Entropy.DiscreteMeasureConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConvolutionMixture": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConvolutionMixture.lean",
+      "sha256": "d0f323db203af5660c9881d73159f31f7cf56c749e24cd075c55c89fcdb6b75f",
+      "imports": [
+        "ExactOverlaps.Entropy.RealConvolution",
+        "ExactOverlaps.Entropy.DyadicMixture"
+      ]
+    },
+    "ExactOverlaps.Entropy.ConvolutionUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ConvolutionUniformity.lean",
+      "sha256": "cb30483101b7b23050558dbbc81d306252c5b8b650e8664b918ef172a1b18f8c",
+      "imports": [
+        "ExactOverlaps.Entropy.SmallSummandUniformity",
+        "ExactOverlaps.Entropy.DyadicSqrtScale"
+      ]
+    },
+    "ExactOverlaps.Entropy.DensityBounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DensityBounds.lean",
+      "sha256": "18f8aa2846073063400dc6109197461d6c3aeddd76c02dbef088617e3a405e11",
+      "imports": [
+        "ExactOverlaps.Entropy.Components"
+      ]
+    },
+    "ExactOverlaps.Entropy.DensityComponent": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DensityComponent.lean",
+      "sha256": "d1abe7846b9a4cee8fffc803f3f08b17751beaf22fafe21ba619e7285f347502",
+      "imports": [
+        "ExactOverlaps.Entropy.DensityBounds",
+        "ExactOverlaps.Entropy.UniformMass"
+      ]
+    },
+    "ExactOverlaps.Entropy.DilatedSumGaussian": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DilatedSumGaussian.lean",
+      "sha256": "553d9a02515500b7b6b73d1e1fce711444f62cdb8fbc83af9c4d1cc41a283489",
+      "imports": [
+        "ExactOverlaps.Entropy.ContinuousSumGaussian",
+        "ExactOverlaps.Entropy.ContinuousSumDilation"
+      ]
+    },
+    "ExactOverlaps.Entropy.DilationUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DilationUniformity.lean",
+      "sha256": "e850c8040c76d2aea904770610fef2409a0de4ec124dd64b0eeee49562c79305",
+      "imports": [
+        "ExactOverlaps.Entropy.WassersteinUniformity",
+        "ExactOverlaps.Entropy.DyadicDilation"
+      ]
+    },
+    "ExactOverlaps.Entropy.DiscreteMeasureConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DiscreteMeasureConvolution.lean",
+      "sha256": "ce3fc4c842143c717f1a8019d012bc107e26a84a118210fb90389cf4c13b1e3c",
+      "imports": [
+        "ExactOverlaps.Entropy.Convolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.Dyadic": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Dyadic.lean",
+      "sha256": "c9ee72ba55ce63ebeb9d54c4e1ac40e58accf582667d0139c019d9c3ff689336",
+      "imports": [
+        "ExactOverlaps.Entropy.ChainRule"
+      ]
+    },
+    "ExactOverlaps.Entropy.DyadicBounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DyadicBounds.lean",
+      "sha256": "c633532dff810554437d9b4d6875042ed8038a0f39daed7854854b8597733599",
+      "imports": [
+        "ExactOverlaps.Entropy.Dyadic"
+      ]
+    },
+    "ExactOverlaps.Entropy.DyadicConcentration": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DyadicConcentration.lean",
+      "sha256": "c943aa94ee4bb584905dc5cd0bd210d25044e00e92c5a1e034aaa7757b4596d6",
+      "imports": [
+        "ExactOverlaps.Entropy.Dyadic"
+      ]
+    },
+    "ExactOverlaps.Entropy.DyadicConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DyadicConvolution.lean",
+      "sha256": "c8471f91162ce1db7c3d93124fefd9ecad36b7852e41d429238fcc2a2d62f54a",
+      "imports": [
+        "ExactOverlaps.Entropy.RealConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.DyadicDilation": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DyadicDilation.lean",
+      "sha256": "4554cf91921d00426a3f6e4dca6f845ba9aea5b703870c99404a275544d4d326",
+      "imports": [
+        "ExactOverlaps.Entropy.RescaleConvolution",
+        "ExactOverlaps.Entropy.MixtureUniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.DyadicMixture": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DyadicMixture.lean",
+      "sha256": "43d9c51c388bb2f25a985836545b02e05cc659f6a9554741b474f8ea4210b65a",
+      "imports": [
+        "ExactOverlaps.Entropy.Dyadic",
+        "ExactOverlaps.Entropy.ConditionalMixture"
+      ]
+    },
+    "ExactOverlaps.Entropy.DyadicSqrtScale": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/DyadicSqrtScale.lean",
+      "sha256": "b19898d656904d5b01e8e128a6e7df2ef6bc824f7da8d9c8ab4b3dbcf00dd68f",
+      "imports": [
+        "ExactOverlaps.Entropy.RealConvolutionVariance"
+      ]
+    },
+    "ExactOverlaps.Entropy.Finite": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Finite.lean",
+      "sha256": "1a7b21e4fc93bd31a3ffaed828653b5151817492fa2811cd4e15a63e23530205",
+      "imports": []
+    },
+    "ExactOverlaps.Entropy.FiniteComponentCertificate": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/FiniteComponentCertificate.lean",
+      "sha256": "72f1737affada62deb1336129e2bc76b148d40b6f2c356f4230b66771a4d25ec",
+      "imports": [
+        "ExactOverlaps.Entropy.Uniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.FiniteProductConcentration": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/FiniteProductConcentration.lean",
+      "sha256": "89dc6a3c5cdfb2e5d4657ad228cf729dd328c450aa11da297316b1703fa1c768",
+      "imports": [
+        "ExactOverlaps.Entropy.FiniteProductMoments"
+      ]
+    },
+    "ExactOverlaps.Entropy.FiniteProductLaw": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/FiniteProductLaw.lean",
+      "sha256": "5b990b78bb2a7b6f9b0948c16f778397609b6e917a9cdb598aa4af3fc99eb5d3",
+      "imports": [
+        "ExactOverlaps.Entropy.IndependentPair"
+      ]
+    },
+    "ExactOverlaps.Entropy.FiniteProductMoments": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/FiniteProductMoments.lean",
+      "sha256": "e6367d8f6e0794b3692a4a062e7259f5036704f53386cf6f42219c89fa164138",
+      "imports": [
+        "ExactOverlaps.Entropy.FiniteProductLaw",
+        "ExactOverlaps.Probability.IndependentExpectations"
+      ]
+    },
+    "ExactOverlaps.Entropy.GaussianCDF": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GaussianCDF.lean",
+      "sha256": "e9073c1504cb53d2535fa74b6729d93d2ddf61e36a0b71fd511c4a46d699d81d",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianComponents",
+        "ExactOverlaps.GaussianApproximation.HalfOpenCDF"
+      ]
+    },
+    "ExactOverlaps.Entropy.GaussianCellMass": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GaussianCellMass.lean",
+      "sha256": "971a48330b90dbc2ec0599c77d103237c9f059e6c5a557bade5614f23ad097a1",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianComponents"
+      ]
+    },
+    "ExactOverlaps.Entropy.GaussianCentralMass": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GaussianCentralMass.lean",
+      "sha256": "475cdd99e56a28ea820b2b7a316b5681d62c0ec022352f70bd06586abb6b1530",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianComponents"
+      ]
+    },
+    "ExactOverlaps.Entropy.GaussianComponentMass": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GaussianComponentMass.lean",
+      "sha256": "cefa8143da13d17e4c787f60baecff3656217d346943fccc50220036cde034fd",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianCellMass"
+      ]
+    },
+    "ExactOverlaps.Entropy.GaussianComponents": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GaussianComponents.lean",
+      "sha256": "15354367730a9c68a6647072e8270c47fde1e0879d40be26c50e231e707e3dd8",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianDensity",
+        "ExactOverlaps.Entropy.DensityComponent",
+        "ExactOverlaps.Entropy.CentralCells"
+      ]
+    },
+    "ExactOverlaps.Entropy.GaussianDensity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GaussianDensity.lean",
+      "sha256": "5db13a5eda7bae3cbbd021e84ba75aca37abbd87e8a6b74ea93b6bd007428c6c",
+      "imports": []
+    },
+    "ExactOverlaps.Entropy.GlobalConvolutionGain": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/GlobalConvolutionGain.lean",
+      "sha256": "9d02c718973dc1883c9368f8658da88dcf24989be61529ff3ea41f992ec2b7e5",
+      "imports": [
+        "ExactOverlaps.Entropy.LocalConvolutionGain"
+      ]
+    },
+    "ExactOverlaps.Entropy.IndependentPair": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/IndependentPair.lean",
+      "sha256": "b6e5706bb38e6c631de6ed5ecc0bb940a1c973d99da760206507f8b2d136d7e2",
+      "imports": [
+        "ExactOverlaps.Entropy.ConditionalConcavity"
+      ]
+    },
+    "ExactOverlaps.Entropy.InverseGainEstimate": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/InverseGainEstimate.lean",
+      "sha256": "8d10700fbd89c005f7af4d232e2c51659028a37cdc45dc117e58efd91c7456d0",
+      "imports": [
+        "ExactOverlaps.Entropy.RepeatedGlobalGain"
+      ]
+    },
+    "ExactOverlaps.Entropy.InverseScaleThresholds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/InverseScaleThresholds.lean",
+      "sha256": "1a3f200947ad6aa039185e67f2ddb2704c8e8afc34ccf50f4b89c99ee75fb33c",
+      "imports": []
+    },
+    "ExactOverlaps.Entropy.JointMixture": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/JointMixture.lean",
+      "sha256": "4f1bc43092b11b794a849615dbdebd65e3a18e22ccf9d1a1f20e9e3472ecf6f7",
+      "imports": [
+        "ExactOverlaps.Entropy.ConditionalConcavity"
+      ]
+    },
+    "ExactOverlaps.Entropy.KaimanovichVershik": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/KaimanovichVershik.lean",
+      "sha256": "cc123557e60f1343e3ff8e8853ca60871ee1df4282207d55ee36916711fd2936",
+      "imports": [
+        "ExactOverlaps.Entropy.Convolution",
+        "ExactOverlaps.Entropy.Submodularity"
+      ]
+    },
+    "ExactOverlaps.Entropy.LocalConvolutionGain": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/LocalConvolutionGain.lean",
+      "sha256": "7b54dce37e221cb7f612cc0c90dbba67a8809e8ba73b6f726524b727d1c7ab6f",
+      "imports": [
+        "ExactOverlaps.Entropy.ConvolutionAveraging",
+        "ExactOverlaps.Entropy.MixtureUniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.LocalEntropy": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/LocalEntropy.lean",
+      "sha256": "e40576e6b7155058ff274ebdeafa09e5739d2a2ab101e5a069210f05b500b4d2",
+      "imports": [
+        "ExactOverlaps.Entropy.Components",
+        "ExactOverlaps.Entropy.DyadicBounds"
+      ]
+    },
+    "ExactOverlaps.Entropy.ManyUniformLevels": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ManyUniformLevels.lean",
+      "sha256": "ba1fbedf75610ba8b74003044c0a89aa5acee86b9c61901708d4529dd80829ad",
+      "imports": [
+        "ExactOverlaps.Entropy.VarianceLevelDensity",
+        "ExactOverlaps.Entropy.RepeatedUniformity",
+        "ExactOverlaps.Entropy.ShiftedLevelSets"
+      ]
+    },
+    "ExactOverlaps.Entropy.Mixture": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Mixture.lean",
+      "sha256": "878fd30603d390e04d31e454f4529a3e22ac8a70e48f6dce6949734d23c8222a",
+      "imports": [
+        "ExactOverlaps.Entropy.ChainRule"
+      ]
+    },
+    "ExactOverlaps.Entropy.MixtureGoodComponents": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/MixtureGoodComponents.lean",
+      "sha256": "02fb58260c9eb662d780ed13c1a9afdbcca5e425a07f48f00c6eb30760e9a083",
+      "imports": [
+        "ExactOverlaps.Entropy.MixtureUniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.MixtureUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/MixtureUniformity.lean",
+      "sha256": "c1f930805c28f5daf495b6bc6d326afa2631a4d807c25f6ed9c4d3e9f77a764e",
+      "imports": [
+        "ExactOverlaps.Entropy.DyadicMixture",
+        "ExactOverlaps.Entropy.Uniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.NearGaussian": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/NearGaussian.lean",
+      "sha256": "1174da116d7acf193a634df6bb9aba2ddc060f36dc52de4304e6b768f7741af0",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianComponentMass",
+        "ExactOverlaps.Entropy.CentralCellApproximation",
+        "ExactOverlaps.Entropy.ComponentAtomBounds",
+        "ExactOverlaps.Entropy.FiniteComponentCertificate"
+      ]
+    },
+    "ExactOverlaps.Entropy.NearGaussianUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/NearGaussianUniformity.lean",
+      "sha256": "deeb1eef15ccb73074ebd5426472e58c3a5a0ae961081c72cabb3458ef07e109",
+      "imports": [
+        "ExactOverlaps.Entropy.NearGaussian",
+        "ExactOverlaps.Entropy.AtomicVariance"
+      ]
+    },
+    "ExactOverlaps.Entropy.RareConcentration": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RareConcentration.lean",
+      "sha256": "9b4c91442ea1add39dee0d38f2b1744beefe5831a89d70815b4b07900f6a60d7",
+      "imports": [
+        "ExactOverlaps.SelfSimilar.RareEventEntropy",
+        "ExactOverlaps.Entropy.Mixture"
+      ]
+    },
+    "ExactOverlaps.Entropy.RawTupleConcentration": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RawTupleConcentration.lean",
+      "sha256": "c834681b5926c6cbf41a6495be86ca5e3484b3707abf53375bbe636304788072",
+      "imports": [
+        "ExactOverlaps.Entropy.RawTupleConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.RawTupleConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RawTupleConvolution.lean",
+      "sha256": "ac92c788f9f905ef0cc393d25b34eda127185acda4aea23e644d7d49540b9ccc",
+      "imports": [
+        "ExactOverlaps.Entropy.TupleConvolution",
+        "ExactOverlaps.Entropy.ComponentMixture",
+        "ExactOverlaps.Entropy.ComponentVarianceSampling"
+      ]
+    },
+    "ExactOverlaps.Entropy.RawTupleUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RawTupleUniformity.lean",
+      "sha256": "495ca638d3ebb0963232b28a509fd691c23bf5f2d9e50f0551e4aca833ee6e41",
+      "imports": [
+        "ExactOverlaps.Entropy.ConvolutionUniformity",
+        "ExactOverlaps.Entropy.RawTupleConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.RealConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RealConvolution.lean",
+      "sha256": "c13f3a81cc17be9083ee0482ee4755f493c18c55cec3bf29bad800d636eab551",
+      "imports": [
+        "ExactOverlaps.Entropy.Convolution",
+        "ExactOverlaps.SelfSimilar.QuantizedCoupling"
+      ]
+    },
+    "ExactOverlaps.Entropy.RealConvolutionVariance": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RealConvolutionVariance.lean",
+      "sha256": "4ed6f3bceebe6460903f8f7c25b253bd465a537aa83c4cd64d594d294238ad25",
+      "imports": [
+        "ExactOverlaps.Entropy.RescaleConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedCoarseBounds": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedCoarseBounds.lean",
+      "sha256": "ce49196697d046c77545d83ea8d9442c84768cf8f506f3d03dfe873784ef7f62",
+      "imports": [
+        "ExactOverlaps.Entropy.TupleConvolution",
+        "ExactOverlaps.Entropy.RepeatedGrowth",
+        "ExactOverlaps.Entropy.ConvolutionAveraging"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedComponentUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedComponentUniformity.lean",
+      "sha256": "113a98f0e7ad0b71d64a4b673fdff09233b6db3f4e86e02f4f23cd5faf95f17b",
+      "imports": [
+        "ExactOverlaps.Entropy.RawTupleConcentration",
+        "ExactOverlaps.Entropy.MixtureGoodComponents"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedConvolution.lean",
+      "sha256": "71451687961bbd39d9a4e3a317db1f9214325a6b06ff92cba4ea65351cd1666e",
+      "imports": [
+        "ExactOverlaps.Entropy.KaimanovichVershik"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedGlobalGain": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedGlobalGain.lean",
+      "sha256": "0a0f65d8d607c8b1769cc8cbe1cc22de61ef0467f48fbae39be91679b1747cc9",
+      "imports": [
+        "ExactOverlaps.Entropy.GlobalConvolutionGain",
+        "ExactOverlaps.Entropy.RepeatedCoarseBounds"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedGrowth": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedGrowth.lean",
+      "sha256": "3b5df21fcc61ae111204d9d93614b1e68f99a3a6051dcfcdd60cc7654bd69fdf",
+      "imports": [
+        "ExactOverlaps.Entropy.RepeatedRealConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedRealConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedRealConvolution.lean",
+      "sha256": "db5145f130c453963b8f4d0c3843aa66ca78b88da82502b4b706aef8c1a472e2",
+      "imports": [
+        "ExactOverlaps.Entropy.CarryEntropy",
+        "ExactOverlaps.Entropy.RepeatedConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.RepeatedUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RepeatedUniformity.lean",
+      "sha256": "4ec9cf33fa786e94af5bf0ed3ea6ad0e3f2db4e0814db939255b9b5e45308a05",
+      "imports": [
+        "ExactOverlaps.Entropy.RawTupleUniformity",
+        "ExactOverlaps.Entropy.RepeatedComponentUniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.RescaleConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/RescaleConvolution.lean",
+      "sha256": "ffd5b2c62f3d96ca84a63d0900c18b77ba897717547ad6ac58be500e2b77b4ef",
+      "imports": [
+        "ExactOverlaps.Entropy.Components",
+        "ExactOverlaps.Entropy.RealConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.ShiftedLevelSets": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/ShiftedLevelSets.lean",
+      "sha256": "8b19378a6c42bf17524b84779af4bd3723ebb20ca0f02b4c5e2de4fe49284127",
+      "imports": []
+    },
+    "ExactOverlaps.Entropy.SmallSummandUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/SmallSummandUniformity.lean",
+      "sha256": "85752a3a2482a270243f3faf7cd508eb61ddade8237a7d3f086ff86864e9e202",
+      "imports": [
+        "ExactOverlaps.Entropy.DilatedSumGaussian",
+        "ExactOverlaps.Entropy.DilationUniformity"
+      ]
+    },
+    "ExactOverlaps.Entropy.SmallVarianceEntropy": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/SmallVarianceEntropy.lean",
+      "sha256": "0c9f4323398c1626d981f3d0e3b7bfbd07fd6806dd307fb5ba21e841585281b0",
+      "imports": [
+        "ExactOverlaps.Entropy.VarianceConcentration",
+        "ExactOverlaps.Entropy.DyadicConcentration",
+        "ExactOverlaps.Entropy.RareConcentration"
+      ]
+    },
+    "ExactOverlaps.Entropy.Submodularity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Submodularity.lean",
+      "sha256": "d685084ea13856fc578e03c44a884a66afe6ddacd51c731bb738266114c56da9",
+      "imports": [
+        "ExactOverlaps.Entropy.ConditionalConcavity",
+        "ExactOverlaps.SelfSimilar.EntropyComparison"
+      ]
+    },
+    "ExactOverlaps.Entropy.SufficientInverse": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/SufficientInverse.lean",
+      "sha256": "c4d2e5b8b35b73e258c3d5b4fc931c96076b618747ae1b1367eb59813c111660",
+      "imports": [
+        "ExactOverlaps.Entropy.ManyUniformLevels",
+        "ExactOverlaps.Entropy.InverseGainEstimate",
+        "ExactOverlaps.Entropy.InverseScaleThresholds"
+      ]
+    },
+    "ExactOverlaps.Entropy.TupleConvolution": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/TupleConvolution.lean",
+      "sha256": "c166da1ee39f37f03ffed78ba5d47b1a8b374381428a905ec7eea5c0d0b36efa",
+      "imports": [
+        "ExactOverlaps.Entropy.FiniteProductLaw",
+        "ExactOverlaps.Entropy.RealConvolutionVariance",
+        "ExactOverlaps.Entropy.ConvolutionMixture",
+        "ExactOverlaps.Entropy.RepeatedRealConvolution"
+      ]
+    },
+    "ExactOverlaps.Entropy.UniformMass": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/UniformMass.lean",
+      "sha256": "7b909bae249c1e95f8110fc4eb636348deef438c648e95c4fe2e9339dbced634",
+      "imports": [
+        "ExactOverlaps.Entropy.Dyadic"
+      ]
+    },
+    "ExactOverlaps.Entropy.Uniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/Uniformity.lean",
+      "sha256": "eb714e9f433f4807be1b85c5d9bf8fee1f3f45edbba4d1f819135f6ba555f15e",
+      "imports": [
+        "ExactOverlaps.Entropy.Atomicity"
+      ]
+    },
+    "ExactOverlaps.Entropy.VarianceConcentration": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/VarianceConcentration.lean",
+      "sha256": "62e243df75ae52158ddbe1c0f67646dd90bb88b29571d5d39ca50996203fbdd7",
+      "imports": [
+        "ExactOverlaps.Entropy.Concentration"
+      ]
+    },
+    "ExactOverlaps.Entropy.VarianceEntropyMean": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/VarianceEntropyMean.lean",
+      "sha256": "7219de1c9bc2a36af1016031e440af817f485923ef5124c36bf228ade4695598",
+      "imports": [
+        "ExactOverlaps.Entropy.ComponentVarianceSampling",
+        "ExactOverlaps.Entropy.SmallVarianceEntropy",
+        "ExactOverlaps.Entropy.Averaging"
+      ]
+    },
+    "ExactOverlaps.Entropy.VarianceLevelDensity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/VarianceLevelDensity.lean",
+      "sha256": "b91b93b730776c2866b364f94650956fe57bcedc51226ef46da791726be2e6a0",
+      "imports": [
+        "ExactOverlaps.Entropy.VarianceEntropyMean",
+        "ExactOverlaps.Entropy.ConvolutionAveraging"
+      ]
+    },
+    "ExactOverlaps.Entropy.WassersteinTranslation": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/WassersteinTranslation.lean",
+      "sha256": "ec701db0eb5e5376aafba7aced8989a9775ec665e9753ae3fc7f8a29df9fbdd7",
+      "imports": [
+        "ExactOverlaps.Entropy.GaussianCDF",
+        "ExactOverlaps.GaussianApproximation.WassersteinTests",
+        "ExactOverlaps.GaussianApproximation.GaussianScaling"
+      ]
+    },
+    "ExactOverlaps.Entropy.WassersteinUniformity": {
+      "upstream_path": "vendor/ExactOverlaps/Entropy/WassersteinUniformity.lean",
+      "sha256": "72e3acbc3809651a68d04c12ffbb6ff0e0daf0a550f15ac00d0d4df0c2d96dad",
+      "imports": [
+        "ExactOverlaps.Entropy.NearGaussianUniformity",
+        "ExactOverlaps.Entropy.GaussianCDF"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.BoundedSumApproximation": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/BoundedSumApproximation.lean",
+      "sha256": "b78f9caedb2caf90638da153b661e90d62d81a28874db9e75edc88c6588f03df",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SumApproximation"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.CDFDistance": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/CDFDistance.lean",
+      "sha256": "13b25ced4cddde57dde30e46895791cd275a03e78352b4c4f23fdb838d8ec267",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.WassersteinTests"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.GaussianCentering": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/GaussianCentering.lean",
+      "sha256": "7f880331aed138dc4fb8d67ea2208dfcaa137ba0d2c6085810df55040c06e17a",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.Wasserstein",
+        "ExactOverlaps.GaussianApproximation.SteinEquation"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.GaussianScaling": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/GaussianScaling.lean",
+      "sha256": "e1216ca16688740e07790a1128917e0ea47f6439f5d50644698f7bbf3d2e28f8",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.GaussianCentering",
+        "ExactOverlaps.GaussianApproximation.ScalarTransport"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.HalfOpenCDF": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/HalfOpenCDF.lean",
+      "sha256": "e18f924362b45a1cc8362c44a750e72912250b9b13853e7f3bc37a8fa8c85226",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.CDFDistance"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.MillsKernel": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/MillsKernel.lean",
+      "sha256": "80307017f11298291730a8e88b8145aa2f7bb94de78384d89d39839a966973e1",
+      "imports": []
+    },
+    "ExactOverlaps.GaussianApproximation.MomentProducts": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/MomentProducts.lean",
+      "sha256": "0e35232fd3bf4d25ea41b7242a7aaa6911883414b66f0c5a2e1795e1fc320e47",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.Moments"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.Moments": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/Moments.lean",
+      "sha256": "7d3df03e78a2330a0c7d410c9844cf7055d5cd5e95b28325c11907f8b031d3cc",
+      "imports": []
+    },
+    "ExactOverlaps.GaussianApproximation.NormalizationMoments": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/NormalizationMoments.lean",
+      "sha256": "df10746124a8388fdc3e6b2e814d8aaadf5aaaf72ba2302edfa48b6a459f9de3",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.Moments"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.NormalizedCLT": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/NormalizedCLT.lean",
+      "sha256": "7fc5cb25d703ff5b12144456a923085992415b2838de52078fd20075e257468c",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.GaussianCentering",
+        "ExactOverlaps.GaussianApproximation.SteinRegularity",
+        "ExactOverlaps.GaussianApproximation.SteinSum"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.NormalizedWasserstein": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/NormalizedWasserstein.lean",
+      "sha256": "0602ad2b6e91db1c789c8154158536bbbaf60c039f8e3373390cb76fc9a86d91",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.NormalizedCLT"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.ScalarTransport": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/ScalarTransport.lean",
+      "sha256": "02cb0b1760fc238ee89b1b435eb68f9ad2c9c5f9acf1e0e133e1aae00d8059b2",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.Wasserstein"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinCentralBound": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinCentralBound.lean",
+      "sha256": "ba66e3c67abc85ae54e730716aaeaff39c1e4ef5c03fb281611d52cdbd4079ac",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinEquation"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinEquation": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinEquation.lean",
+      "sha256": "ad2bfd8f09a64aade5bc32ff90171990dce2b88845ddced38958a8d9abbb7dff",
+      "imports": []
+    },
+    "ExactOverlaps.GaussianApproximation.SteinGlobalBounds": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinGlobalBounds.lean",
+      "sha256": "851106c93d3db3aaf2743ae3beb931338eab53cc8b633f118997bcb28a2423d7",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinPositiveBounds",
+        "ExactOverlaps.GaussianApproximation.SteinReflection",
+        "ExactOverlaps.GaussianApproximation.SteinCentralBound"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinOneSummand": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinOneSummand.lean",
+      "sha256": "76dc3d2223555b45d88c4a7b4b355fad3ddb7057965ef6c67979319323d1b682",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.Moments",
+        "ExactOverlaps.GaussianApproximation.SteinTaylor"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinPositiveBounds": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinPositiveBounds.lean",
+      "sha256": "bbcc85fa30e8952884849a74432d846fd90714da9cc831101d3fe93dd440d384",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinTail"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinReflection": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinReflection.lean",
+      "sha256": "cd5065d22fdd55643f347c994e8b25df363b02b8f64baf1f454505c511818318",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinTail"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinRegularity": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinRegularity.lean",
+      "sha256": "8d919e89cf042f418d59dad8bc7dbe5585f3a5410b63ac31b016d8f0f0644895",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinGlobalBounds"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinShift": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinShift.lean",
+      "sha256": "ae96814d4f6c3e3e59ea6fe3f657f69ef26fb0b014d92f53198d4259ad4c88a7",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinOneSummand",
+        "ExactOverlaps.GaussianApproximation.MomentProducts"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinSum": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinSum.lean",
+      "sha256": "4d9fc1fc89f4bbb488d1dee3a4e98919097b6876f2fa54f4735cf5413458f4ad",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.SteinShift"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinTail": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinTail.lean",
+      "sha256": "1f5c7d064cd4958dfb254096d4f35037cd9738770e527944f4341493467eb6e4",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.MillsKernel",
+        "ExactOverlaps.GaussianApproximation.SteinEquation"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.SteinTaylor": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SteinTaylor.lean",
+      "sha256": "ce6597613aa1e66c1cf23db422ee6e865802c5ff2647d09e1ce480b3cff328ec",
+      "imports": []
+    },
+    "ExactOverlaps.GaussianApproximation.SumApproximation": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/SumApproximation.lean",
+      "sha256": "7241c50e22b1ac8abab7d73029ab89d227dd2ddc1ff14a7ad2597ee886f04efc",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.NormalizedWasserstein",
+        "ExactOverlaps.GaussianApproximation.NormalizationMoments",
+        "ExactOverlaps.GaussianApproximation.GaussianScaling"
+      ]
+    },
+    "ExactOverlaps.GaussianApproximation.Wasserstein": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/Wasserstein.lean",
+      "sha256": "31a6fde0758bbce46836ecd399c5b12269f5edbb029317554c74cec559b76dc2",
+      "imports": []
+    },
+    "ExactOverlaps.GaussianApproximation.WassersteinTests": {
+      "upstream_path": "vendor/ExactOverlaps/GaussianApproximation/WassersteinTests.lean",
+      "sha256": "ec932c0b3b7dd3e47dc14994f35e76e30ba662592188b3e90963b0275f65058a",
+      "imports": [
+        "ExactOverlaps.GaussianApproximation.Wasserstein"
+      ]
+    },
+    "ExactOverlaps.Probability.FiniteMoments": {
+      "upstream_path": "vendor/ExactOverlaps/Probability/FiniteMoments.lean",
+      "sha256": "51da2d75c811bd0186360c1aae392f972461fa6e9dc6b945c5b2b31a38b7ef68",
+      "imports": [
+        "ExactOverlaps.Entropy.Bounds"
+      ]
+    },
+    "ExactOverlaps.Probability.IndependentExpectations": {
+      "upstream_path": "vendor/ExactOverlaps/Probability/IndependentExpectations.lean",
+      "sha256": "ffe197f775a25541202bf19efe472fb5210af78f31de4b2474e7a63d77733b02",
+      "imports": [
+        "ExactOverlaps.Entropy.IndependentPair",
+        "ExactOverlaps.Probability.FiniteMoments"
+      ]
+    },
+    "ExactOverlaps.SelfSimilar.DyadicStability": {
+      "upstream_path": "vendor/ExactOverlaps/SelfSimilar/DyadicStability.lean",
+      "sha256": "ad597be111852ce23129224ccd81f19c9e1ded9e9fbe962f3aca4acf8715d66e",
+      "imports": [
+        "ExactOverlaps.SelfSimilar.PairEntropyComparison",
+        "ExactOverlaps.Entropy.Dyadic"
+      ]
+    },
+    "ExactOverlaps.SelfSimilar.EntropyComparison": {
+      "upstream_path": "vendor/ExactOverlaps/SelfSimilar/EntropyComparison.lean",
+      "sha256": "63469a9e56b10bc98ecc3ad3bf3cc572f70fe5d63e1b47b6571db1b0dc20f224",
+      "imports": [
+        "ExactOverlaps.Entropy.ChainRule",
+        "ExactOverlaps.SelfSimilar.EntropySupport"
+      ]
+    },
+    "ExactOverlaps.SelfSimilar.EntropySupport": {
+      "upstream_path": "vendor/ExactOverlaps/SelfSimilar/EntropySupport.lean",
+      "sha256": "de6986cac8ab5cf6b3feda344bf2caa5d42033b86a8a3a6653f2ab8bad9de585",
+      "imports": [
+        "ExactOverlaps.Entropy.Finite"
+      ]
+    },
+    "ExactOverlaps.SelfSimilar.PairEntropyComparison": {
+      "upstream_path": "vendor/ExactOverlaps/SelfSimilar/PairEntropyComparison.lean",
+      "sha256": "b05d73b778feaf0818fe504b011c4c70ad89817adf87d0b7772894a6965752d6",
+      "imports": [
+        "ExactOverlaps.SelfSimilar.EntropyComparison"
+      ]
+    },
+    "ExactOverlaps.SelfSimilar.QuantizedCoupling": {
+      "upstream_path": "vendor/ExactOverlaps/SelfSimilar/QuantizedCoupling.lean",
+      "sha256": "94de860aad0c26f05d119f30bedf12a7439a4bcb19b4fc3190cf088cf02cbed5",
+      "imports": [
+        "ExactOverlaps.SelfSimilar.DyadicStability"
+      ]
+    },
+    "ExactOverlaps.SelfSimilar.RareEventEntropy": {
+      "upstream_path": "vendor/ExactOverlaps/SelfSimilar/RareEventEntropy.lean",
+      "sha256": "d8496e6e225e4945dbbd81c8a88a64ee735ecae8170866e10ad4fb5d3a54ff18",
+      "imports": [
+        "ExactOverlaps.SelfSimilar.EntropyComparison"
+      ]
+    },
+    "ExactTail": {
+      "sha256": "1439c080c6c4c5da1c58b4314a783c6495a503395bcec5989d18081c00425b36",
+      "imports": [
+        "DyadicComponents"
+      ]
+    },
+    "FiberLaw": {
+      "sha256": "0ca07d3266f39e38a561177838f07ca35e445b6cf46530baefee92681ff280e0",
+      "archived_sha256": "a7504304c8c951bbabb47cda8691d82d0f80a89f68d84f066b761b6ca00ad421",
+      "imports": [
+        "SignedWords",
+        "PrefixEntropy"
+      ]
+    },
+    "FineEntropyLimit": {
+      "sha256": "fba5383602de1e6c53341ca3c4125bfe70012c3f109d3574f3f657634f84f0a9",
+      "imports": [
+        "PrefixEntropy",
+        "StoppingScale"
+      ]
+    },
+    "FourierPairs": {
+      "sha256": "ae3aee0597cf45ae026f00b737080681aa093983cfeee494a3913d6ec968e8c7",
+      "archived_sha256": "e154ca929de9a71673fb2d08785c27acba253a52c558da299a46f5443275d2f0",
+      "imports": []
+    },
+    "FourierSmallBall": {
+      "sha256": "ea0f0f43cbaec3fd15b9789cb9b7e6156bcf31de8f5d5d6a6a0c07f4f00b076d",
+      "imports": [
+        "FourierPairs",
+        "ProductMeasures"
+      ]
+    },
+    "FractalGeometry.Dimension.Exact": {
+      "upstream_path": "FractalGeometry/Dimension/Exact.lean",
+      "sha256": "c5875c2c356523275e31130f4dffb6be5672efbbc05e7896815c38b701579c12",
+      "imports": [
+        "FractalGeometry.Ergodic.Birkhoff"
+      ]
+    },
+    "FractalGeometry.Ergodic.Birkhoff": {
+      "upstream_path": "FractalGeometry/Ergodic/Birkhoff.lean",
+      "sha256": "12800639fc7a20906b271613b71d52a27e4b13c67a02760522ef000ad9ad1fd8",
+      "imports": []
+    },
+    "FractalGeometry.Hochman.Bridge": {
+      "upstream_path": "FractalGeometry/Hochman/Bridge.lean",
+      "sha256": "bab8a37ce862abbf2ad9bbfcd74222d7d66597b6fdc30bb48cc8d8dd76314176",
+      "imports": [
+        "FractalGeometry.Hochman.Cells",
+        "ExactOverlaps.Entropy.SufficientInverse"
+      ]
+    },
+    "FractalGeometry.Hochman.Cells": {
+      "upstream_path": "FractalGeometry/Hochman/Cells.lean",
+      "sha256": "e8f586020590edf38757e9cc8d46a4671b15f61435a5e53ace073c9f351cced3",
+      "imports": [
+        "FractalGeometry.SelfConformal.Vocabulary"
+      ]
+    },
+    "FractalGeometry.Hochman.Entropy": {
+      "upstream_path": "FractalGeometry/Hochman/Entropy.lean",
+      "sha256": "c5ac7d77dbb234f9cd820be8e2e4bebd8ee6155883bfc165ff29844465df0a06",
+      "imports": [
+        "FractalGeometry.Hochman.Bridge"
+      ]
+    },
+    "FractalGeometry.Hochman.Main": {
+      "upstream_path": "FractalGeometry/Hochman/Main.lean",
+      "sha256": "c409cd64863c4903026e0d19fa53877d338358f97a14b8280967c8470b5592d9",
+      "imports": [
+        "FractalGeometry.Hochman.Statement",
+        "FractalGeometry.Hochman.Rescaling"
+      ]
+    },
+    "FractalGeometry.Hochman.Rescaling": {
+      "upstream_path": "FractalGeometry/Hochman/Rescaling.lean",
+      "sha256": "5a82518e9a830c5aed063a5db51dd651cf3746ef32aea05ee5a04f23c8f30060",
+      "imports": [
+        "FractalGeometry.Hochman.ScaleTransfer"
+      ]
+    },
+    "FractalGeometry.Hochman.ScaleTransfer": {
+      "upstream_path": "FractalGeometry/Hochman/ScaleTransfer.lean",
+      "sha256": "14c7f5bd5f8be13ca2439e911226bcb2783a19467bd82ab7f921290a031cfcd9",
+      "imports": [
+        "FractalGeometry.Hochman.Entropy"
+      ]
+    },
+    "FractalGeometry.Hochman.Statement": {
+      "upstream_path": "FractalGeometry/Hochman/Statement.lean",
+      "sha256": "022d63978f10e6c4c4662f6bd0f998b126f890296706f5eae2254f04f09db545",
+      "imports": [
+        "FractalGeometry.SelfConformal.Vocabulary"
+      ]
+    },
+    "FractalGeometry.SelfConformal.Vocabulary": {
+      "upstream_path": "FractalGeometry/SelfConformal/Vocabulary.lean",
+      "sha256": "616cefa4ef109efb889412ae7ef142ccb1443c16944ae49475d26cce6bb51532",
+      "imports": [
+        "AnalyticESC.Dimension.Defs",
+        "FractalGeometry.Dimension.Exact"
+      ]
+    },
+    "GaussianCells": {
+      "sha256": "ca8a14a07473ed73958f4d2d9f933f7ba176052642b302216f8721b79188181b",
+      "imports": [
+        "FourierSmallBall"
+      ]
+    },
+    "GaussianWindow": {
+      "sha256": "619204a733a7d3f23fbc7dc1feb1f32d0234ff935a4f3a2c93e5ddf424b4700f",
+      "imports": [
+        "FourierSmallBall"
+      ]
+    },
+    "GeometricBalls": {
+      "sha256": "c604212648fdb997d2cdb41f50cfbe0f8b63b10dbcf51f58b6d96ba90740a6d2",
+      "imports": []
+    },
+    "GradientSeparation": {
+      "sha256": "c9c8971f2c83647ebe4fa798c264eca03675177d2103dd3d646473aeaa54b9b5",
+      "imports": []
+    },
+    "GroupedPrefixes": {
+      "sha256": "f0e810d73f2601755dab30cc468d50081eacaffa89d486705a40453e4485225f",
+      "imports": [
+        "FineEntropyLimit"
+      ]
+    },
+    "HighComponents": {
+      "sha256": "dc7af467c73ba80782a91372f8a2b4a4ac6a952dbd2a8c2af08ea70eaba082e5",
+      "imports": [
+        "EntropyRate"
+      ]
+    },
+    "HighPrefixLimit": {
+      "sha256": "df62224518547d9a0a698c05381797b5a1c23c09c17df978b3c545aadf0b4f7e",
+      "imports": [
+        "MeanGain",
+        "EntropyBudget"
+      ]
+    },
+    "HistoryMatrix": {
+      "sha256": "be4d11fee3dbe08ea395838432d57e6ea1342e924e66a9f8ec1b61be68db88e3",
+      "imports": [
+        "TickTrace"
+      ]
+    },
+    "HochmanMixture": {
+      "sha256": "bf4a6fb98493b671bde302df90c43e47308d9c5461e7a6a27528e2152e56f34b",
+      "imports": [
+        "PrefixRowEntropy",
+        "HochmanVocabulary",
+        "FractalGeometry.Hochman.Bridge",
+        "ExactOverlaps.Entropy.DyadicMixture",
+        "ExactOverlaps.Entropy.ConvolutionBounds"
+      ]
+    },
+    "HochmanVocabulary": {
+      "sha256": "f685c511fd022e6bf0c2651b03dd5a99c78117adac4efe1aad7bf6cc7796c0d1",
+      "imports": [
+        "ExactTail",
+        "FractalGeometry.SelfConformal.Vocabulary"
+      ]
+    },
+    "IIDZip": {
+      "sha256": "424591e9ade011a1af993d54ed5135715f07140e0d3c107de177ddea7ac5355d",
+      "imports": [
+        "DigitPushforward"
+      ]
+    },
+    "IndependentFamilies": {
+      "sha256": "7bde61ec0949a88441fe0d9e307b017313274189ac7da2b0f3cb5acdf2794f92",
+      "imports": [
+        "IndependentInputMixture"
+      ]
+    },
+    "IndependentInputMixture": {
+      "sha256": "0e0bb3d8c81323c6571fe8a92e0bc309a49374f7797d9040cce630c317caa8f6",
+      "imports": [
+        "OriginalInputLaw",
+        "RealFreshPaths"
+      ]
+    },
+    "JointClock": {
+      "sha256": "2468c8994aa34f902f436c40162ae241430443524e332ecc516c02ee93401b0f",
+      "imports": [
+        "ClockTrips",
+        "OriginalTick"
+      ]
+    },
+    "JointTrace": {
+      "sha256": "549ce5f222faabc2a6b13f29f21d395a8abc15f2365099d68dab06aa5273f3c7",
+      "imports": [
+        "TickTrace"
+      ]
+    },
+    "KeyRate": {
+      "sha256": "8d0a8425d79114df2a6bd48e341d6cd0d1a7cb2f993f596af545ffbf7dc3a885",
+      "imports": [
+        "WordKeys"
+      ]
+    },
+    "LabelStream": {
+      "sha256": "538511eae43d0643dd97f6ce8323d5efa12a20ee62ae39c0ed9b2fc738df3901",
+      "archived_sha256": "b6028792e9d728209144db57a102b1402052cdb3caeabe8e3e245832edd5bb72",
+      "imports": [
+        "TickTrace"
+      ]
+    },
+    "LocalBoxMixtures": {
+      "sha256": "8116701e524c1636ef1a0f60161401e993ce28858b6b64dba338516498c9baa6",
+      "imports": [
+        "PhysicalBoxTools"
+      ]
+    },
+    "LocalChartDensity": {
+      "sha256": "3839ae0c426e19ebb120a0e5aa06c33f05b86ca4d148ba7286ccc1e730868f48",
+      "imports": [
+        "ChartBudget",
+        "LocalGradientBox"
+      ]
+    },
+    "LocalCoefficients": {
+      "sha256": "25b4e4aef2c642e31958ea827bdaaf601bb89a12bcb6b34d59254ca995a0e5cd",
+      "imports": [
+        "OriginalTangent",
+        "ProductCutBounds"
+      ]
+    },
+    "LocalGradientBox": {
+      "sha256": "a7bf228cedbdda20d442a2d33c0137370edf7e125eac1c990f7fba82976d459f",
+      "imports": [
+        "OriginalGradientWindows",
+        "BoxPrefixFaces"
+      ]
+    },
+    "LocalMixtureStep": {
+      "sha256": "890d1c4b4154248e65b2af7aed46424505eb671e0577fa0a80699a6228156b2b",
+      "archived_sha256": "a9c62c0556ab81d807af23f6e89daadb8893eeba7f0467667d035bd7a9d30f44",
+      "imports": [
+        "LocalBoxMixtures"
+      ]
+    },
+    "LogLinearization": {
+      "sha256": "d4c07742124acdc0815d9be4a03f58291ee649562250ec9e7188b9595288e31d",
+      "imports": []
+    },
+    "MacroIndex": {
+      "sha256": "0931f7c59870a686fb53551f96bdf8151168e9c7cf0ced68c38b87a90527d609",
+      "imports": [
+        "VisitIndex"
+      ]
+    },
+    "MarkTable": {
+      "sha256": "d24f4200f76456687bc0d2a7840404f9adefd667e9626a5e953699df1a7c6c53",
+      "imports": [
+        "LabelStream"
+      ]
+    },
+    "MarkedDriver": {
+      "sha256": "954ef8d0d0b16b986fd8d360ea37f6e98fae8efaec2e01ed654d4b0b20f10f11",
+      "imports": [
+        "JointTrace",
+        "MarkTable"
+      ]
+    },
+    "MarkedPeakCover": {
+      "sha256": "0655bbf67615eae8ecbed281902ecc5f89535aa1128319bdf9779942de7c75c5",
+      "imports": [
+        "VariableRoundCover"
+      ]
+    },
+    "MarkedTransfer": {
+      "sha256": "1dc376b8d0198b2be9d3e6bc700ccf3b5fb28422b9613128662e846d8bb094a7",
+      "archived_sha256": "4e6ded95ad5b74b7787aa13d1e8d86a30696b9bb6324c164d8f94cca75b5af21",
+      "imports": [
+        "BernoulliDimension",
+        "RetainedSum"
+      ]
+    },
+    "MarkovExtraction": {
+      "sha256": "8b31049dbed3b2846fa0b5dcb1febdb6da725060ada03c05d4098ddd6585a10f",
+      "imports": []
+    },
+    "MeanComponents": {
+      "sha256": "0f39083984ecfad638e868b4c632313124334b1cdbb67726117d29a052e6dc23",
+      "imports": [
+        "RuleKernel",
+        "BernoulliComponents"
+      ]
+    },
+    "MeanGain": {
+      "sha256": "2a22dbcac24c963fc4cd9aad46f324798eccfb25c2a0e004f15346bbabbe8ae9",
+      "imports": [
+        "StoppedGain",
+        "PrefixStatistics",
+        "MeanRateLimit"
+      ]
+    },
+    "MeanRateLimit": {
+      "sha256": "403c79338d8828ac730295f495d0eea927125b3fc747f8c6e15b0f65743ecdd5",
+      "imports": [
+        "HighComponents"
+      ]
+    },
+    "MeshLevels": {
+      "sha256": "47573d8e26b8b41cd88a2f44da2eab50d7c308acbd7e517efbca8ccc9ebd4b6d",
+      "archived_sha256": "f6bda071f8abb09b5d1d957d7e4fbe32a6bdae920bd73fb326602c0ceff96b93",
+      "imports": [
+        "ScalarComponents"
+      ]
+    },
+    "MovingAffineCut": {
+      "sha256": "61c13e62fc6f42c3533122dc9b25a90b38c0e5e96933b861aea7c1b8bf359551",
+      "imports": [
+        "OriginalInputSplit",
+        "RealAdvance",
+        "RealCutBound"
+      ]
+    },
+    "MovingPeakWindows": {
+      "sha256": "eba4a9ed20df864b5fc4df0499bcc9046f2d9f9e501a8a3bd4398f066a0405c4",
+      "imports": [
+        "OriginalPhysicalPeaks",
+        "DyadicPhysicalSchedule",
+        "RealAdvance",
+        "RealCutBound"
+      ]
+    },
+    "NaturalEntropy": {
+      "sha256": "ddcb93efa1bb64e3fdbeff8ad83ce087009140aaf32e34c29f0598e6779cf872",
+      "imports": [
+        "ScalarDimension"
+      ]
+    },
+    "NaturalPrefixLimit": {
+      "sha256": "7fb1a0093065d2e6ff549dac18c2bbb77df39eab458f9e4b9429e2b356d397c7",
+      "imports": [
+        "HighPrefixLimit"
+      ]
+    },
+    "NonlinearPrefixGain": {
+      "sha256": "fb08a1080be4396e817db70e211ff6c27355142ad09de0c2d7648ffffbb9adc2",
+      "imports": [
+        "LocalCoefficients",
+        "PrivateBoxSample"
+      ]
+    },
+    "NormalizeWindow": {
+      "sha256": "af1c2c8e55d9127d62c33ac5d2e96da8a8ef3fe94ae030bfad393f6ac89ee8e3",
+      "imports": []
+    },
+    "ObservedRate": {
+      "sha256": "fc1a08020506831c72e2f53d56cde1076ea63819492a30a33b71339198a6d7d0",
+      "imports": [
+        "UniformDeficit"
+      ]
+    },
+    "ObservedReward": {
+      "sha256": "a87ee1e25778037fd782c05dacf4e7094a8477ece53ce2fe3b4566f050c5f69d",
+      "imports": [
+        "StationaryReward",
+        "ErasedAlphabet"
+      ]
+    },
+    "OriginalAffineSeries": {
+      "sha256": "db8bf848c4e6872f74c7c084db4028a975454532d0f2a719f66c13b63b3b3124",
+      "imports": [
+        "ThinCoefficients",
+        "OriginalWordLaw"
+      ]
+    },
+    "OriginalBadPrefix": {
+      "sha256": "6c64b084fea402821bf8d4c8b9912b073262f4ccb30252913adad154f28951da",
+      "imports": [
+        "PrivateBoxSample",
+        "LocalCoefficients",
+        "TwoSwapPrefixMass"
+      ]
+    },
+    "OriginalBuffer": {
+      "sha256": "1ec618a25396bf1bb7719bb700f4161a7b85dbdc1195aa08144f0956f6284f38",
+      "imports": [
+        "ClassMinorant",
+        "JointClock"
+      ]
+    },
+    "OriginalChunkPeaks": {
+      "sha256": "30c931b5d0f582678025d60d7ce36ed7750beef658c746a158c1a0ddc403f1d4",
+      "imports": [
+        "SparsePhysicalCover",
+        "SparseAnchorGeometry",
+        "SparseRateBudget"
+      ]
+    },
+    "OriginalComponentRate": {
+      "sha256": "e94e810f41fbf10ccfc7e7209cdd67545f8709d246d74740d16fc244a7edf819",
+      "imports": [
+        "RealComponents",
+        "RealSlopeObservation",
+        "RealSupercritical"
+      ]
+    },
+    "OriginalComponentWindows": {
+      "sha256": "64b315409b74157e2cc30c8481649c6c03b2cf3bf259f82686c742ce341ecd7f",
+      "imports": [
+        "OriginalComponentRate",
+        "PhysicalSlopeWindows"
+      ]
+    },
+    "OriginalCoupledRows": {
+      "sha256": "3465bdb20621657e1fbbd451b2deb059a95bd5d37e05ea0a98bc357f521cdf8a",
+      "imports": [
+        "SignedPairSources",
+        "ThinRedraw",
+        "IIDZip",
+        "RuleKernel"
+      ]
+    },
+    "OriginalGradientWindows": {
+      "sha256": "901905f8ddba26c3e95428b3dd53cddd111335a87b9c4a81d62da40169047625",
+      "imports": [
+        "OriginalComponentWindows",
+        "OriginalThinPresentation",
+        "OriginalInputSplit",
+        "CommonIntervalPower"
+      ]
+    },
+    "OriginalGroupDimension": {
+      "sha256": "7936e24b703f86d02c98c16c88fd0299f24218b20b74a5d3f3948200744a6b41",
+      "imports": [
+        "ClockDimension",
+        "DimensionLimits"
+      ]
+    },
+    "OriginalInputLaw": {
+      "sha256": "604e75d875e9754bbe43c4e8d2463b91320207300c438b1e9efa6473ff80ebc5",
+      "imports": [
+        "OriginalCoupledRows",
+        "OriginalAffineSeries",
+        "ThinGeometry"
+      ]
+    },
+    "OriginalInputSplit": {
+      "sha256": "de4253a8283e8271a2b2dca284d6351a328891efbbbcb17e702f9f66cedf4a4d",
+      "imports": [
+        "OriginalInputLaw",
+        "OriginalThinMarks"
+      ]
+    },
+    "OriginalLattice": {
+      "sha256": "8d8f2a6e3b36b1c50d41c77c56a1ba05d3401cb19c1a3d2db14b5326a1a50209",
+      "imports": [
+        "PhysicalRenewal"
+      ]
+    },
+    "OriginalLogEndpoint": {
+      "sha256": "258f7b9c68d872e32fb5d1ed38d4cf16d37d8140349a2813a9191affe5c2e5df",
+      "imports": [
+        "ActiveFactors",
+        "LogLinearization"
+      ]
+    },
+    "OriginalMovingWindows": {
+      "sha256": "1d401d70900f566d74bb6a81bd6cc82f61e2b6774db44a656077d0dba63d8725",
+      "imports": [
+        "OriginalRationalChart",
+        "ChartFiniteInformation",
+        "ChartAverages"
+      ]
+    },
+    "OriginalPathDensity": {
+      "sha256": "908af960ec2ef0b599e33ec1dd1099fce3cc2a4e953c2e18ddaa12272467997e",
+      "imports": [
+        "LocalChartDensity",
+        "OriginalGradientWindows",
+        "OriginalPhysicalPeaks"
+      ]
+    },
+    "OriginalPhysicalPeaks": {
+      "sha256": "adbad29aed450432e9237f6efc98463134c3cf231f0284bdadbfd0f66d54e698",
+      "imports": [
+        "OriginalSparseChunks",
+        "OriginalThinPresentation"
+      ]
+    },
+    "OriginalRationalChart": {
+      "sha256": "f637a723ea720c62c94b6a5dbfdd1718573446e2d046283f861bcb333bdefa38",
+      "imports": [
+        "ChartDirections"
+      ]
+    },
+    "OriginalSparseChunks": {
+      "sha256": "4cea6bfadf21fe44ce3c6b38fbc1f7860aeb2c00d8ff217ae454bf5b2cce875c",
+      "imports": [
+        "OriginalChunkPeaks"
+      ]
+    },
+    "OriginalStopEntropy": {
+      "sha256": "ed3f62dd09cb22dec8b39772379f84a6a6cc3046410e5affc7fd5352d039945a",
+      "imports": [
+        "NaturalPrefixLimit"
+      ]
+    },
+    "OriginalTangent": {
+      "sha256": "fec213e22ffaf7122f957a0381afe97173bc2bc7c02e04422455557a7beb14a3",
+      "imports": [
+        "PhysicalPrefixGeometry",
+        "LogLinearization"
+      ]
+    },
+    "OriginalThickSeries": {
+      "sha256": "f69663a7ab68ecaf54b9e4ebbbf5dd699f96c0b820204f1f8b03403cf8632b61",
+      "imports": [
+        "OriginalInputSplit"
+      ]
+    },
+    "OriginalThinMarks": {
+      "sha256": "1ac3ef71e678795b7322e4e1d1ccabcd0dedbc21a19819911427f39a8596b0ed",
+      "imports": [
+        "ThinGeometry",
+        "ThinCoefficients",
+        "RealTypical"
+      ]
+    },
+    "OriginalThinPresentation": {
+      "sha256": "09a1849bea86b4f8f1dc722e4b84e7f8e55271f78f83136fed4753a6628cb4d7",
+      "imports": [
+        "OriginalThinMarks"
+      ]
+    },
+    "OriginalTick": {
+      "sha256": "90bb70a6020f8af9dd62c033aa0508349264eadd220ddacd33d257071d310747",
+      "archived_sha256": "62c7f94fff756622075a3a62aacf13b2733c8b04d5551e8416f7eabbe2d79784",
+      "imports": [
+        "TickPath",
+        "OriginalLattice"
+      ]
+    },
+    "OriginalWindowBands": {
+      "sha256": "3eb14f2f187c8f152af6797c63c6a255a1b695bd82905fe5ad335bb6e22b1090",
+      "imports": [
+        "PhysicalWindowSplit",
+        "NormalizeWindow",
+        "SingleScaleBand"
+      ]
+    },
+    "OriginalWordLaw": {
+      "sha256": "37b1ab89d7748254df14653310aef923501ed02bb5581af98c3d2f5e757cf307",
+      "imports": [
+        "OriginalLattice"
+      ]
+    },
+    "PalmBalance": {
+      "sha256": "4ee23621169655279d09217cfb7bbd1c678abad5aed272bf31aa9375227e05db",
+      "imports": [
+        "RealMeasurable"
+      ]
+    },
+    "PalmInvariant": {
+      "sha256": "730d6c1fda0bd312854ec774b8b39286ba8868cf9d99d9b3fd45b6378a72c26c",
+      "imports": [
+        "PalmBalance"
+      ]
+    },
+    "PathFrostman": {
+      "sha256": "a7622289e87c4869c0bbbf09ee21370916cf9d1e9eff3e89ebe0e600aad49135",
+      "imports": [
+        "PathInformation",
+        "GeometricBalls",
+        "CoupledPrefix"
+      ]
+    },
+    "PathInformation": {
+      "sha256": "4cfdee8a45fc2e94c62a63be0b96e1a6b9d9096b40f20a6de1f73df801992c2b",
+      "imports": [
+        "TailInformation"
+      ]
+    },
+    "PathReward": {
+      "sha256": "b2fb156fb456d47e14f3f08821c83585da82dd21988de1df6c3ffdfda86808ed",
+      "imports": [
+        "BufferedMacro"
+      ]
+    },
+    "PayloadDigits": {
+      "sha256": "d9ba57000adb672b4febc6d11a4ec205bd07f3201717a59a71325fa591ae825a",
+      "imports": [
+        "TickCoding",
+        "ObservedReward"
+      ]
+    },
+    "PayloadRow": {
+      "sha256": "ba1243b5d2971cf478bbf425863d90a08701b0453d34eb21cf2ed8d0394cf504",
+      "imports": [
+        "DigitPushforward",
+        "ErasedAlphabet"
+      ]
+    },
+    "PhaseBlocks": {
+      "sha256": "541d35abf8a8308807f3d9d4935cd88b587293588b9f7149d702d8d6935ea241",
+      "imports": [
+        "PhaseKernel",
+        "StationaryBlock"
+      ]
+    },
+    "PhaseKernel": {
+      "sha256": "d6467e1814d159fe41a2857fee06252e6f7448f800564c2fab2b4bbd963f4659",
+      "imports": [
+        "RuleKernel",
+        "BernoulliBlocks"
+      ]
+    },
+    "PhasePhysical": {
+      "sha256": "870d310501527b14a13c7b39385a3a1bb1b5565f3776332f74e5c7a1409cd4ad",
+      "imports": [
+        "PhaseProjection"
+      ]
+    },
+    "PhaseProjection": {
+      "sha256": "ba37ab86dbb0d5d86f2852f3a36d139a894f1d31ac7bf8d9e9aaf02180b4ea04",
+      "imports": [
+        "PhaseKernel",
+        "PhysicalGap"
+      ]
+    },
+    "PhysicalAffineLaw": {
+      "sha256": "7238b9dd639ee511d3cb881aec41d67b09a2de3ad545c08e7b2ca6287ec16f17",
+      "imports": [
+        "IndependentFamilies",
+        "PhysicalThickLaw",
+        "ThinFourier"
+      ]
+    },
+    "PhysicalBandDecay": {
+      "sha256": "5c2e450bdb1f83f2765c118027ca39f31e0d3aa6715a21632638ddc6625e8a12",
+      "imports": [
+        "ThreeBandTransfer",
+        "DyadicPhysicalSchedule"
+      ]
+    },
+    "PhysicalBoxTools": {
+      "sha256": "b570cdd7d04ce741786c98c4fba59b810557de23402dfda7900afe096cbbe9d0",
+      "archived_sha256": "cf543285659813571bb0dafb27cfdf1982d512beca36f703424393cb32b3bca5",
+      "imports": [
+        "BoxSpatial"
+      ]
+    },
+    "PhysicalGap": {
+      "sha256": "c5382856a727daf177da7fd126b5f2fec184add98ecbaec1f9b73c375f0aa64c",
+      "imports": [
+        "ClockProjection",
+        "PhysicalMarginal"
+      ]
+    },
+    "PhysicalGroupTrace": {
+      "sha256": "ebaaab89c0546db06565b5e734cb7e006c8425b7a5e025e7ee8e6841be6f7391",
+      "archived_sha256": "727126adf5623350016d952f871ff7b27246b7c2ce27d3b323924934f6b11327",
+      "imports": [
+        "SlotTrace",
+        "HistoryMatrix",
+        "JointClock"
+      ]
+    },
+    "PhysicalMarginal": {
+      "sha256": "86adea71b86a336f62ae83d682e175259bc065e9e5b832bbfe9868a7af1b0b9f",
+      "imports": [
+        "FourierSmallBall"
+      ]
+    },
+    "PhysicalPrefixGeometry": {
+      "sha256": "ca64c756248578c6c08e61282abe09e08e8b0fb025426a27753ac260b5074aa8",
+      "imports": [
+        "ProductCutLaw",
+        "PhysicalAffineLaw",
+        "PhysicalWindowSplit"
+      ]
+    },
+    "PhysicalRenewal": {
+      "sha256": "b11bf147e0bc200b442bf071fea9d61c8a4c6d6b2273fc7e574335d158596765",
+      "imports": [
+        "PhysicalGap",
+        "FiberLaw"
+      ]
+    },
+    "PhysicalSlopeWindows": {
+      "sha256": "ff9fd68faf7af3dd5f32c9f4092dfd0199f9873f8ef12df950a9a72bfbcbb6cc",
+      "imports": [
+        "OriginalMovingWindows"
+      ]
+    },
+    "PhysicalSource": {
+      "sha256": "999e090886b41509afd3059a09a0ad8cdfb10f403e53d7a0602f5c189fd57e04",
+      "imports": [
+        "MacroIndex",
+        "PayloadDigits"
+      ]
+    },
+    "PhysicalTableRows": {
+      "sha256": "5989edae05c02f26511f036920342d0ecbc9f428dd5497e12dc35a697c9f1e3f",
+      "imports": [
+        "RaggedProduct",
+        "OriginalCoupledRows",
+        "RealReindex"
+      ]
+    },
+    "PhysicalThickLaw": {
+      "sha256": "0ac059895a84b4668719379034d6e044c344c797088ba61c835f57256f04d1c6",
+      "imports": [
+        "PhysicalTableRows",
+        "OriginalThickSeries",
+        "OriginalRationalChart"
+      ]
+    },
+    "PhysicalWindowSplit": {
+      "sha256": "cf36c1817ac3c2f34bcac745bc4322746950fcc45a4296ff6299789c6d4f0469",
+      "imports": [
+        "PhysicalThickLaw",
+        "PhysicalSlopeWindows"
+      ]
+    },
+    "PrefixEntropy": {
+      "sha256": "3321ae05dc0c3fe13002b23aa85cdc0a665b757435341b66cb4400b18c137824",
+      "archived_sha256": "fab5a21aca5b12f7f63b806ad39a86b5b9218896c78505cab9e8cc8f16b38c43",
+      "imports": []
+    },
+    "PrefixRowEntropy": {
+      "sha256": "4daeb07b99af83514baa3882d12fac1411f5a6c945701f8ef7bcbd906f2a2710",
+      "archived_sha256": "ea2f40c1dc7259d7030600aa8f823bf1e5d863e9ac4ce2ec45c14b73be860d66",
+      "imports": [
+        "CoarseMixture"
+      ]
+    },
+    "PrefixStatistics": {
+      "sha256": "d1ce46958eaab4b6a59a88e9bcd5913a1740b65a05919e359125d4d0eee90b4d",
+      "archived_sha256": "9c6fffa4b1707509e4bb1c0c69b846731f035b16dc6cb041990e64f9fac089e1",
+      "imports": [
+        "PrefixRowEntropy"
+      ]
+    },
+    "PrivateBoxSample": {
+      "sha256": "ccaff2717d72ef3ade5bc841eaee234c0f1dd8102c8171b1c92cf6822ae04b41",
+      "imports": [
+        "OriginalTangent",
+        "OriginalLogEndpoint",
+        "BoxPrefixFaces",
+        "LocalMixtureStep",
+        "AffineBoxGain"
+      ]
+    },
+    "PrivateCutLaw": {
+      "sha256": "dea50219b4649869c42b95c72e59500af6c0332f0f93027d71830807e80fd247",
+      "imports": [
+        "MovingAffineCut",
+        "SeriesCut"
+      ]
+    },
+    "ProductCutBounds": {
+      "sha256": "8d68704189ee24b1a889071741c4f5153063d533f6456d5cf1d212dd54a1705e",
+      "imports": [
+        "ProductCutLaw",
+        "SparseRatioCoupling"
+      ]
+    },
+    "ProductCutLaw": {
+      "sha256": "447e910084e68f74e9b9d804691c2c64caa69b880c4f8aa02661ad5ca7862c5d",
+      "imports": [
+        "PrivateCutLaw",
+        "IndependentFamilies"
+      ]
+    },
+    "ProductMeasures": {
+      "sha256": "55ad03efde21601ad3b729cba068c5e324c02b21837e620c0a90fbcbb914f00b",
+      "imports": []
+    },
+    "RaggedProduct": {
+      "sha256": "247a79d521c2e5e22f2d17bab8d34d6a87db145f4aafa615c2fdffb7f46a9487",
+      "imports": [
+        "DigitPushforward"
+      ]
+    },
+    "RankCost": {
+      "sha256": "12bc56d19cb9db81d6fc371b20fd9e25749ed3afe7bedf7f9c8f1e82ff869493",
+      "imports": [
+        "NaturalEntropy",
+        "BranchThreshold"
+      ]
+    },
+    "RankInformation": {
+      "sha256": "8cc5450ae0395cdde1c020218b7d44f1eff818a24c28adb680602b5309137028",
+      "archived_sha256": "6e36bf0777dc056dc7407251bcf6af5c37481e97ee1660fca7a56595a0a1cae0",
+      "imports": [
+        "RankCost",
+        "TailInformation"
+      ]
+    },
+    "RankWords": {
+      "sha256": "fba053ec120d6611feb421404954a69530a089e29c7a5b6f8968abd8473a0550",
+      "imports": [
+        "RankInformation",
+        "OriginalWordLaw"
+      ]
+    },
+    "RawAverages": {
+      "sha256": "14e012c4e2544f52c1e9fe31d04e34f6b4dcc93104e07abbb37ba011c6cedee6",
+      "imports": [
+        "WordDuration",
+        "RealSource"
+      ]
+    },
+    "RealAdvance": {
+      "sha256": "ca283919961588f8b00a6e61678f5a6ef57e3c377216528197f6f7a0fc255d76",
+      "archived_sha256": "e9c868081f747edd370efce3ff3a86eed495a8f6f02a1d88fdceff55b4bcf7ce",
+      "imports": [
+        "RealEndpoints"
+      ]
+    },
+    "RealAlphabet": {
+      "sha256": "2f0692eab8dd7ecdfd63f385086edb59d36613b6a26cbb2f53f6f4c4355738ab",
+      "imports": [
+        "RealPrefixes",
+        "RealMeasurable",
+        "RealCutBound"
+      ]
+    },
+    "RealBorel": {
+      "sha256": "ee6ad83134db0dc6b7cfbbb41e5a38ccd9c1c8230423f9cb0b9800b9d411d608",
+      "imports": [
+        "RealEntrance"
+      ]
+    },
+    "RealCalibration": {
+      "sha256": "68b37596df77feb724d8303cdc461ea22e0bd06ed184ec45b5e77c9bb1743c75",
+      "imports": [
+        "RealSource"
+      ]
+    },
+    "RealComponents": {
+      "sha256": "7c44c1b817afbcc6042b1b907a716e36bd14bcd9ec391d442981decef0e2dc6d",
+      "imports": [
+        "CadenceComponents",
+        "RealBorel",
+        "RealTypical"
+      ]
+    },
+    "RealCutBound": {
+      "sha256": "b9a2a13df8936047b9b4d89c87f0b4671db4af87143fbca806385e7b8ba4bbae",
+      "imports": [
+        "RealRoofs"
+      ]
+    },
+    "RealEndpoints": {
+      "sha256": "c0122df50583c714f60de7a518bb9e73a201ba63d438bccb554af001e72ec6be",
+      "imports": [
+        "RealRoofs"
+      ]
+    },
+    "RealEntrance": {
+      "sha256": "8b4cb4dc700d31b6c834f102b48826a77832f787b074def5f689f9757226adb9",
+      "archived_sha256": "8e9b7c2102bb37c8e3aa7d66a3da25d57205aa0e5eac7a19a3dc6f3b55d0582e",
+      "imports": [
+        "RealStationary"
+      ]
+    },
+    "RealFreshBox": {
+      "sha256": "ee80bb40a0e83236d2cecd68b42a993363528a6bc24cf251d125458f15f9bb77",
+      "imports": [
+        "RealTypical"
+      ]
+    },
+    "RealFreshPaths": {
+      "sha256": "8685123f01ac8dcb0bf7af6fcf6ba58fc958fa88b523cf01a397cadc22313a2b",
+      "imports": [
+        "RealFreshBox"
+      ]
+    },
+    "RealMeasurable": {
+      "sha256": "bc99781103aa1afb38cc5c5e010cff1c9b0ac528c609a453f241a110294137df",
+      "imports": [
+        "RealAdvance",
+        "PhysicalRenewal"
+      ]
+    },
+    "RealObservation": {
+      "sha256": "0a4f13fc402725cbfdb0b660fb45edb8b120787dade6a479ff7c495da3a70c40",
+      "imports": [
+        "RealVectorGap",
+        "StationaryPhysicalRate",
+        "SingletonEntropy"
+      ]
+    },
+    "RealOrbit": {
+      "sha256": "c903e7a965695530f0f2b7bff7d336eb0821182a3689bdf2bab1945ed48d55f4",
+      "imports": [
+        "RealMeasurable"
+      ]
+    },
+    "RealPrefixes": {
+      "sha256": "c4e831fdda6f1340c048bc6f5b2c856a2c7e7bd5fedf2f6640806c42173c9293",
+      "archived_sha256": "73576be47062c42e96a82fc3fb9445edfbcf79fdb99df8160b499ec12744e1c9",
+      "imports": [
+        "RealEndpoints",
+        "StridePrefixes"
+      ]
+    },
+    "RealPresentation": {
+      "sha256": "2e4c52e490d6d22ee94e65823974790ed7672aa8c3ef8c2af9f5dbf7299d59be",
+      "imports": [
+        "RawAverages",
+        "BranchRate",
+        "RealCalibration"
+      ]
+    },
+    "RealReindex": {
+      "sha256": "e982bf792f3c1bf361fb9e3b7fa392e1cced7eb2ac281240846eac8aafe8982c",
+      "imports": [
+        "RealAlphabet",
+        "PhaseProjection"
+      ]
+    },
+    "RealReward": {
+      "sha256": "8ec3c6c6101bdbbb0d7efd6665698ed0f4ac865335ee900e146280ef8692c15c",
+      "imports": [
+        "RealObservation"
+      ]
+    },
+    "RealRoofs": {
+      "sha256": "75f0d79324536e66ac8f410b4ede7d9f318bda14e156aa42c33139aa9172e33f",
+      "imports": [
+        "SignedClocks"
+      ]
+    },
+    "RealSlopeObservation": {
+      "sha256": "96613f5ef424011bb7ee448f8a1d24c6efcd4dc3eed4cdb10e19525c65da1065",
+      "imports": [
+        "RealCalibration"
+      ]
+    },
+    "RealSource": {
+      "sha256": "d6c77a3daaf934f15c7e6560504b646aac2affaede9d0966c51934b08d72381a",
+      "imports": [
+        "RealReward"
+      ]
+    },
+    "RealStationary": {
+      "sha256": "6c6bce03cf719866d1502400e2e01aa549efd6dd4943a4e7808f071a0334db5b",
+      "imports": [
+        "PalmInvariant",
+        "SignedSource",
+        "RealSource"
+      ]
+    },
+    "RealSupercritical": {
+      "sha256": "69b5e8e612f46befc61d0d7b64ba1f0ffda245f7e96b0f37647751bd75320ae8",
+      "imports": [
+        "RealPresentation"
+      ]
+    },
+    "RealTypical": {
+      "sha256": "b157a264d2afa43c80fc8095b0832ed0a4257dade7ed992eff787f39b74ba2df",
+      "imports": [
+        "RealEntrance",
+        "BernoulliScalarRate"
+      ]
+    },
+    "RealVectorGap": {
+      "sha256": "ada9f0502775b2fdb30d6f71e1da7cac722a643c54b9decb8afa110e7dcbf316",
+      "imports": [
+        "RealReindex"
+      ]
+    },
+    "RenewalLaw": {
+      "sha256": "906a8fcbdf5074132a782b9b081bd8e6ec057f71b371d2d80f991b35fab9ba06",
+      "imports": [
+        "GroupedPrefixes"
+      ]
+    },
+    "RetainedCoding": {
+      "sha256": "f6fd5c3298ecab239a3398c76eb086e97ffef00f0aa68f8a1a545de0ceb14826",
+      "archived_sha256": "41338493da78db5d051f86c21538a90e6139189e75d2379e4757121666c89487",
+      "imports": [
+        "BlockSeparation",
+        "PayloadRow"
+      ]
+    },
+    "RetainedDimension": {
+      "sha256": "38f86936a80f95171e50861877689d811282849ee1524ecbe3a435e4da7cac7d",
+      "imports": [
+        "RetainedCoding",
+        "MarkedTransfer"
+      ]
+    },
+    "RetainedSum": {
+      "sha256": "cc6f77331240dae9299f4bb48502e9567696c9e4abeb7eb6f52047a7f3a2bd62",
+      "imports": [
+        "CoupledPrefix"
+      ]
+    },
+    "RuleKernel": {
+      "sha256": "d7223ef1c0f21637592f330d6f3650ab57a2f245b6a467e6835e81e63dc2805f",
+      "archived_sha256": "cae917826b9947eb796ae9a0cf3c1a6af967c4c500091caeca9822b76d88af52",
+      "imports": [
+        "EntropyBlocks",
+        "MeshLevels"
+      ]
+    },
+    "ScalarComponents": {
+      "sha256": "fa13833377429255f5400b436197c2a06248c01eeebe23c5278b66509baaecb8",
+      "imports": [
+        "TailInformation",
+        "ComponentEntropy"
+      ]
+    },
+    "ScalarDimension": {
+      "sha256": "a912d71bb4812988b144a85b1814a8321da57467d3cc6457793b2141e8aa189d",
+      "imports": [
+        "FineEntropyLimit"
+      ]
+    },
+    "SeriesCut": {
+      "sha256": "81d637a5e9fb501ab0ef0c2a182d2ecf017ff0291d1d7e50b3fec1aacd2a2048",
+      "archived_sha256": "32ac2af072fc3e2e6be92282c10df13610263d89ca1dbfc75b744129aba28926",
+      "imports": [
+        "ScalarComponents",
+        "RetainedSum"
+      ]
+    },
+    "ShiftTailGain": {
+      "sha256": "3e9395e9d54b89995413666cb24823d14fc037f34e085ff873669e45d087561e",
+      "archived_sha256": "745427b07cff03aa584c7e368fbb5e3a23848e63a2509fdc9a04ea9093507032",
+      "imports": [
+        "TailEntropyGrowth"
+      ]
+    },
+    "SignedClocks": {
+      "sha256": "f9347af332f7ec2e4bcfa03692a51658ac7efbcac1194e4df7ab1d8661687ab7",
+      "imports": [
+        "SignedWords",
+        "GroupedPrefixes"
+      ]
+    },
+    "SignedPairSources": {
+      "sha256": "bacd28a81c0f854594f266e105ee177156cfbdf815381729163ca3e0aa9281c7",
+      "imports": [
+        "OriginalWordLaw",
+        "RealRoofs"
+      ]
+    },
+    "SignedSource": {
+      "sha256": "e819dde488db39d8473ab9d04babd50a97aa1d189b47934f3e10a765fcf886d4",
+      "archived_sha256": "8d56a729632c29b156caaf25b34d242a472a416d5fab24bd16203eec4a35ccbb",
+      "imports": [
+        "RealOrbit",
+        "ShiftTailGain",
+        "UnitLaw"
+      ]
+    },
+    "SignedWords": {
+      "sha256": "fe1f8507acb9a5b61e949e6c3e1f42ba1b08248fe8861ae569414f51fb456b97",
+      "imports": []
+    },
+    "SingleScaleBand": {
+      "sha256": "87182be85abea0abaab663ba2f9d3620f5e55ffde9a33e9cf28b4531fa445196",
+      "imports": [
+        "GaussianWindow",
+        "GaussianCells"
+      ]
+    },
+    "SingletonEntropy": {
+      "sha256": "3b4456ad73ffea4014e4580a2c30dfe41ea9fe5d5de981c767dd9a2b7f076c9c",
+      "imports": [
+        "PhysicalRenewal",
+        "NaturalEntropy",
+        "CoupledPrefix"
+      ]
+    },
+    "SlotTrace": {
+      "sha256": "10142618a1aefeaa6a9bd4caf61e3a9d43f9d64a3db1c496c38890c4171f4442",
+      "archived_sha256": "e94b035abd0f4e7a167b142a81fec1306eb31bfb76bd3e9707ebb222d546eee2",
+      "imports": [
+        "JointTrace",
+        "ClockTrips"
+      ]
+    },
+    "SparseAnchorGeometry": {
+      "sha256": "73c71776c88cc8c86b80d0d8d3a6c7fdc369b552b87ef61baa10282f2825aa96",
+      "imports": [
+        "SparseAnchorIndices",
+        "ThinCoefficients"
+      ]
+    },
+    "SparseAnchorIndices": {
+      "sha256": "790bd4576eddb3afd1349409b1f0f15c5ff22aa314eee8e8b697d3e2c78b2a8e",
+      "archived_sha256": "deda878c37f2c94af8af2f974f54e028fea332ce9bbe8632b1e6676f11010c38",
+      "imports": [
+        "SparseChunkMeans"
+      ]
+    },
+    "SparseChunkMeans": {
+      "sha256": "d2d60428101a80855e9737a152be462afc4ec4691e1e1dd1efc72b2db1678ce5",
+      "imports": [
+        "OriginalThinMarks",
+        "ChartAverages",
+        "DigitPushforward"
+      ]
+    },
+    "SparsePhysicalCover": {
+      "sha256": "cb9a5e10e47cbcf2cb6fa836165c14191eeb384ce7303b74a4c9f365a81800c2",
+      "imports": [
+        "MarkedPeakCover",
+        "ThinFourier"
+      ]
+    },
+    "SparseRateBudget": {
+      "sha256": "a8ef1121320c85c01165e68018f42dde7a118c5c969c20e8b591deef80575393",
+      "imports": []
+    },
+    "SparseRatioCoupling": {
+      "sha256": "254d2bc602a85d0cded4c40567868e798fe5b1a1e1aeef92dd4be56b6eb7371c",
+      "imports": [
+        "IndependentFamilies"
+      ]
+    },
+    "SpatialEnergy": {
+      "sha256": "a9f0f55aece201d0ffc2e878c15741cbedba62a8762efa11501ca11de1b765cd",
+      "imports": [
+        "AffinePlancherel",
+        "DensityFourier"
+      ]
+    },
+    "StationaryBlock": {
+      "sha256": "16beb2db0d9d245968ee5349250f92b8a110f383be007c48534eba2d8964d5c6",
+      "imports": [
+        "StationaryStatistics",
+        "EntropyRate"
+      ]
+    },
+    "StationaryBudget": {
+      "sha256": "ba03e0bc3798ad37f2b1883447bc2337e5a0c7ca0aad1a8d243a0dba613a528a",
+      "imports": [
+        "StationaryMean",
+        "OriginalStopEntropy"
+      ]
+    },
+    "StationaryCoarse": {
+      "sha256": "cded87f8b19036d821ba0f997d494849de08dded9e71338189f52f070359b8da",
+      "imports": [
+        "StationaryMean",
+        "OriginalStopEntropy"
+      ]
+    },
+    "StationaryComponents": {
+      "sha256": "c9d223e6b4678f09a07016a58aadea1b6ac1d2c28fdedd25ebba8124610003d4",
+      "imports": [
+        "ErgodicWindow",
+        "MeanComponents"
+      ]
+    },
+    "StationaryGain": {
+      "sha256": "5a147584392a429f0a188463db8e106cded7263ae29da443f3b8185c650dc318",
+      "imports": [
+        "StationaryHigh",
+        "ShiftTailGain"
+      ]
+    },
+    "StationaryHigh": {
+      "sha256": "391656bdf979fa4c9b09da349cb105655d20931c2f1b8f9eb3f39057734204b2",
+      "imports": [
+        "StationaryLevels"
+      ]
+    },
+    "StationaryInverse": {
+      "sha256": "e5d2fb08bfefbca36db181ee8dc5618a880a6057e4b8a19c830cad7e9b5fc7ac",
+      "imports": [
+        "StationaryRows"
+      ]
+    },
+    "StationaryLevels": {
+      "sha256": "6577335a9e58338c243add34bdb70703047d005df24b9616115902c1da2d96ff",
+      "imports": [
+        "StationaryObserved"
+      ]
+    },
+    "StationaryMean": {
+      "sha256": "5aadaf9d53ab7672fc665660e7315569675786a2ec68051f5d806f8a6b17eb4d",
+      "imports": [
+        "StationaryHigh"
+      ]
+    },
+    "StationaryObserved": {
+      "sha256": "083bae9bb9bbe500cb14feaab2bde7cdc72724ef8b5c97b09782f475e701d4a1",
+      "imports": [
+        "PhaseBlocks",
+        "StationaryUniform"
+      ]
+    },
+    "StationaryPhysicalRate": {
+      "sha256": "073ae6ea9021995a6bc663e2218f328368b7f610b0d074222bb76815e8f3987f",
+      "imports": [
+        "PhasePhysical",
+        "StationaryScalarRate"
+      ]
+    },
+    "StationaryReward": {
+      "sha256": "26240c70148408b12d11303c7b739626bbed44473c97af92b7983c0c61a17a54",
+      "imports": [
+        "ClassEndpoint",
+        "ClockReward"
+      ]
+    },
+    "StationaryRows": {
+      "sha256": "fb893b4568dcff5c0309ca10de90d8716a348fdfb0147b65f988e80f658b3541",
+      "imports": [
+        "StationaryBudget",
+        "StationaryGain"
+      ]
+    },
+    "StationaryScalarRate": {
+      "sha256": "128096e925d18610ed76f9c1d18b9e7c768b18559130d24cee98b89e86e77064",
+      "imports": [
+        "StationaryInverse",
+        "StationaryCoarse"
+      ]
+    },
+    "StationaryStatistics": {
+      "sha256": "b67081d266cc8981bc241c25d1d1ef65d8b26765a69e37d921e3f58c5593c1cc",
+      "imports": [
+        "StationaryComponents",
+        "UpperComponents"
+      ]
+    },
+    "StationaryUniform": {
+      "sha256": "353903e4ef7da58e85b05bf053fb1042c46560fefe3dd3cf68c81e97be318126",
+      "imports": [
+        "StationaryStatistics",
+        "UniformDeficit"
+      ]
+    },
+    "StoppedGain": {
+      "sha256": "cf6343eb1af6d8448ce09d94bcdcc830d2ca556695515569746301c49e08fa39",
+      "archived_sha256": "b2359167f573207c8f2c679712e8130b63407bbdbefa73d7ff4a385a4ba29a34",
+      "imports": [
+        "HochmanMixture",
+        "ShiftTailGain"
+      ]
+    },
+    "StoppingScale": {
+      "sha256": "2b8065572b92484d2cd93473c01fa04680cefa2d69822ead1ab49f4f54d50c5e",
+      "imports": [
+        "ConstantStride"
+      ]
+    },
+    "StridePrefixes": {
+      "sha256": "e2284fd51dbfcadd6090ab14e65d2abf223656872c1621abfccee20701142ae7",
+      "archived_sha256": "4ba5548c84cf2289e80f529482c8084010c1a0d1ed985747cc62125ee5f9d535",
+      "imports": [
+        "SignedClocks"
+      ]
+    },
+    "TailConvolution": {
+      "sha256": "5736c08f4de3605e05a8294854d17b5e2677d10c0663ac73ed78b98584a499ef",
+      "archived_sha256": "035e45bdd6e4473a9f5997227a2203d63a5f1eecd9a1644c020db2b55a44ff07",
+      "imports": [
+        "AffineEntropy"
+      ]
+    },
+    "TailEntropyGrowth": {
+      "sha256": "17c3e21cefd9c4e935ccbe3a91a9190ef7cea0f8d5de795a0aca726e5141405c",
+      "imports": [
+        "HochmanVocabulary",
+        "FractalGeometry.Hochman.Main"
+      ]
+    },
+    "TailInformation": {
+      "sha256": "868b9bcba34f6f7b3540390a260f84cc7051e79b624d9cf685dc585147fcc9b3",
+      "archived_sha256": "c3c891e005c2d91c021bb7f31f145b2521e4245f653867d9c36f702eff33047c",
+      "imports": [
+        "TailMass"
+      ]
+    },
+    "TailMass": {
+      "sha256": "465887bc9214250d10cd0ccce0ffab9dfd8485b8e6957b4cb8b783f2382afca9",
+      "archived_sha256": "e80f4080b3608cdcc054df674dfacb63ada2f089148d28a4fb7c7f3f4733d81a",
+      "imports": [
+        "CoupledPrefix"
+      ]
+    },
+    "ThinCoefficients": {
+      "sha256": "9e00afc44bf074cac4a20de7bed49f3454139321df431a103a40022dc07cd897",
+      "imports": [
+        "ThinConditionalPower",
+        "ThinRedraw"
+      ]
+    },
+    "ThinCommutator": {
+      "sha256": "9ff5da9c5d68e01ac5e69888d0b2b4a4a25f7ca70bc9bf2c6a5a2f2460eeedfe",
+      "imports": [
+        "RealPresentation"
+      ]
+    },
+    "ThinConditionalPower": {
+      "sha256": "49c59c988fef52b8239c4d0e4edde3becccc4e4f01b04d0b0534116f92549c40",
+      "imports": [
+        "ThinPower"
+      ]
+    },
+    "ThinCylinders": {
+      "sha256": "e7d67c1da516e1b7f317a8b792521b1e7c741f5e46a92bf2e8156e27f86042df",
+      "imports": [
+        "ThinSeries",
+        "CoupledPrefix"
+      ]
+    },
+    "ThinFourier": {
+      "sha256": "c56d4531c8c8e16a91b98a0c073588897cb9f89ba59f37c7f7a06c247df9717b",
+      "imports": [
+        "ThinConditionalPower"
+      ]
+    },
+    "ThinGeometry": {
+      "sha256": "8d359df0c115f53f76543c1329b2f80bb6bfa53f47a478c346510d05be88e399",
+      "archived_sha256": "2cd35404908ac204c21e4e0ae90f795bda1e7996dbf4d848cf0f19b35b39bc38",
+      "imports": [
+        "ThinRedraw"
+      ]
+    },
+    "ThinPower": {
+      "sha256": "a2486d4393f8e103253c906386fba98d1897eb4c99311021dae14e8755be930e",
+      "imports": [
+        "ThinCylinders"
+      ]
+    },
+    "ThinRedraw": {
+      "sha256": "f2ebdf25b1b4cc22141dea31367f9e2115030d7ec80dbd1e82e998af4fbab93d",
+      "imports": [
+        "ThinCommutator"
+      ]
+    },
+    "ThinSeries": {
+      "sha256": "ed42428c273d322982555a0d8134ae2fbf10a9495a94b6849378ec6ac22505cb",
+      "imports": []
+    },
+    "ThreeBandTransfer": {
+      "sha256": "0b46d80e2dd828321da0dc6aac491ac0a83815e4e36beeee05247aa01a1b7f77",
+      "imports": [
+        "SingleScaleBand",
+        "BoxBands",
+        "BoxSpatial"
+      ]
+    },
+    "TickCoding": {
+      "sha256": "3c3f03a96aef882a382fc766899b7013d19c7f53531c2cf8a92a31bbd4a1ff0d",
+      "imports": [
+        "TickLetters",
+        "PhysicalGroupTrace"
+      ]
+    },
+    "TickLetters": {
+      "sha256": "3fb282d90feeab2b0db8b20db5da8b7155bc9186cf6970adeae37975cc9e77bf",
+      "imports": [
+        "UnitRetirement",
+        "FiberLaw"
+      ]
+    },
+    "TickMatrix": {
+      "sha256": "7cbf392cef4b199e98fafb7473cbb61003705d7c5c216b0ad2ca06a17c1a43ef",
+      "imports": [
+        "TickStationary",
+        "CommunicatingClass"
+      ]
+    },
+    "TickPath": {
+      "sha256": "f40d78bb4d371d3eb324f5cea7f9f4b155d3fa3dbdb3ec292ae5b140e0041e2e",
+      "archived_sha256": "439780f00ae1e0b2150e7f1bf2a21dda9c765b3791acea408d320f72a8c83487",
+      "imports": [
+        "TickStationary",
+        "SeriesCut",
+        "PhysicalRenewal"
+      ]
+    },
+    "TickStationary": {
+      "sha256": "62bf6c93c0f136b180f8f354833651e847c85af2d29473afebd81d4db4ccac63",
+      "archived_sha256": "b5f4a7f4c18848f58f97e5c11004ae56dd00631a238b187824bb10ba812bf06e",
+      "imports": []
+    },
+    "TickTrace": {
+      "sha256": "49b7c3b356e1d36a3f1b465aaa40c7a184eacaee779b00057fc0f7c27ceebaac",
+      "imports": [
+        "TickPath",
+        "TickMatrix"
+      ]
+    },
+    "TwoSwapPrefixMass": {
+      "sha256": "f1986c3aa63fd9640aed89fb2b4fee44a562a873b61f92eb7b0e364cc35b5f64",
+      "imports": [
+        "ProductCutBounds",
+        "BoxBands"
+      ]
+    },
+    "UniformDeficit": {
+      "sha256": "f92b3d454f846f084305fe71c53f9bf69cdd0cc7855232dd3b7ebc15facd5c2a",
+      "imports": [
+        "BernoulliBlocks"
+      ]
+    },
+    "UnitLaw": {
+      "sha256": "6dfa92a344d2dc13afcac9c10e77c5921b8a9184457b785d5b253740a649ec08",
+      "archived_sha256": "51e617f5ca53622c3ad714220f6b709a7bcf88376f5e94fbcae9aadd0d2f1a17",
+      "imports": [
+        "TickCoding",
+        "SingletonEntropy",
+        "DigitPushforward"
+      ]
+    },
+    "UnitRetirement": {
+      "sha256": "59719987d1f69c457c9ee379b87ee4c0289f85cbd12dd1fde4afb99deafaee07",
+      "archived_sha256": "b7d1a1d548481d34ae1dfc702b98012d1a6d8230e9bc32103d45857acb37922a",
+      "imports": [
+        "OriginalTick",
+        "SlotTrace"
+      ]
+    },
+    "UpperComponents": {
+      "sha256": "ce6a789d8905880c008828d58bb330e5fd5a2210cf5b233efb3c6fe07a773deb",
+      "imports": [
+        "MeanComponents"
+      ]
+    },
+    "VariableRoundCover": {
+      "sha256": "7c887edc880551e2ab5f0bdc1b648cf462021f121cb4e2332a37378c33ce7ef8",
+      "archived_sha256": "023b2631c98439cea76092ebb86b1a777ee5201d8ab5d63d7d3756bd7dda164e",
+      "imports": []
+    },
+    "VisitIndex": {
+      "sha256": "bf2e06cabc12a4e857859ffb1d86f2e92115a50cd354e9993d1d8dc1c6894026",
+      "imports": [
+        "ClockExtraction",
+        "UnitRetirement"
+      ]
+    },
+    "WordCollision": {
+      "sha256": "7683a34c3163a573b0192acb7aa8782199263e71b02eb53315890cb725e99179",
+      "archived_sha256": "ac12912d61bfdc7606e6d2399f1c80a0a68639949d9e9096ab2ef3f14c56ecc2",
+      "imports": [
+        "WordPair"
+      ]
+    },
+    "WordDuration": {
+      "sha256": "a0a563a99c74f0f5656f8e0f19a0431e9f1637af027df2ff4d43faff48c57717",
+      "imports": [
+        "RankWords",
+        "CoupledPrefix"
+      ]
+    },
+    "WordEnergy": {
+      "sha256": "86329ab0a5e051cdec540ae4903f342fa88cf071b8c9684fdc3c74cc9b65ab4f",
+      "imports": [
+        "WordCollision",
+        "WordMassLimit",
+        "CollisionEntropy"
+      ]
+    },
+    "WordKeys": {
+      "sha256": "57304f7572c20c331b07ca8b3d08060f2bc49ead4135df692664ee87690fce9b",
+      "imports": [
+        "RankWords"
+      ]
+    },
+    "WordMassLimit": {
+      "sha256": "81927a07475faed94a45d5c3bd4fd76c6bb4ff1896ceb65cacba919178b4411c",
+      "imports": [
+        "WordDuration"
+      ]
+    },
+    "WordPair": {
+      "sha256": "22b6ef5980183e9d3507d6bbeaad588115ece905c3efcebd55966b9a9fd46f33",
+      "imports": [
+        "RankWords"
+      ]
+    }
+  },
+  "controls": {
+    "controls.py": "9f5641e0a5a6a52a5bf8b2328fa2aa4d88e3b38ceba12322c3a847d4877d9c64",
+    "tail_controls.py": "e72f4d286afd31c748f7a239effd2d79d4022ab5c1ccc930d5bb42eb72e90d1c"
+  }
+}

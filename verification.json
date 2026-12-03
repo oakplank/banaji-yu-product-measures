@@ -1,0 +1,6417 @@
+{
+  "result": "PASS",
+  "lean": "Lean (version 4.35.0-rc2, x86_64-w64-windows-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "manifest_sha256": "a341da9c9494db25d7fb6018af21e5bbe59092e9fa6c6a2053559f2fe9d7274e",
+  "verifier_sha256": "dbbd22bd71cae88f6bed3190f126e0e14c05ab4859ca4d805474fa5c926e24ed",
+  "statement_sha256": "c77452ac5c36a0954d00a6df384f294e92f74fe145a6e027350c7de5d9191755",
+  "upstream_commit": "2f3f2589cf364811ba240b2195a583cd2228f870",
+  "local_modules": 283,
+  "local_named_audits": 670,
+  "upstream_modules": 155,
+  "upstream_named_audits": [
+    "ExactOverlaps.Entropy.exists_sufficient_inverse_entropy",
+    "FractalGeometry.Hochman.entropyGrowth_of_offset"
+  ],
+  "theorem": "BanajiYu.conjecture46_proved",
+  "final_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "expanded_type": "PASS",
+  "leanchecker": "PASS",
+  "finite_controls": [
+    "controls.py",
+    "tail_controls.py"
+  ],
+  "frozen_archive_sha256": "e2ba06947fa186ed3d38de987dcda9224887b484dc5e681c511dd7600aac732f",
+  "frozen_upstream_source_subset_sha256": "26a49888377bb31e614a51b79fb94c52029883302e0bce07944cc1dfe7c80370",
+  "canonical_definition_sha256": "55ad03efde21601ad3b729cba068c5e324c02b21837e620c0a90fbcbb914f00b",
+  "build_inputs": "Empty project object directory. All local and external modules rebuilt from source. Existing pinned Lean and mathlib package cache used.",
+  "source_comparison": "Each of the 155 external module inputs matched the original public repository at the pinned revision.",
+  "local_sources_with_archive_compatibility_rewrites": 46,
+  "final_import_closure": {
+    "local": 249,
+    "upstream": 155
+  },
+  "compile_history": {
+    "first_pass_completed": 330,
+    "first_pass_workers": 4,
+    "interrupt": "OriginalMovingWindows reached the 600-second wall-time limit.",
+    "isolated_retry_seconds": 55.1,
+    "completed_after_interruption": 108,
+    "completion_workers": 2,
+    "method": "The same initially empty build was resumed. Successful objects and logs were frozen by SHA-256 and independently re-audited. Every remaining module ran through the original compiler and audit function."
+  },
+  "compiled_object_sha256": {
+    "ActiveFactors": "0b9320dcc421e66d4b90481c0fbb7839c111c257a0c63fdeeee8f05d1505c9e3",
+    "AffineBoxGain": "8e0e3a85c19a619a9d17298228c2b0fa15d238367bcc0d65de3e82b0a632a985",
+    "AffineEntropy": "ffc87cd4db128f9bd6a56a4ad4354c7aa8e7e0028bb52f358c674d93d7abcd7b",
+    "AffinePlancherel": "4e42d8bcef0fe1fb15a5ce1b7d042a8c210fb81cd4b4d4c8238bdc5cab531368",
+    "AffineWindowBands": "d93f768008a491c2b3872b0d597ae4138e67b970699c3d6501e35c93fea59a4a",
+    "AlternatingExample": "973e24857c1ee0f348d95353336565471a7b5ba7a0547a32ba3afbfdd5b3ac9e",
+    "AnalyticESC.Analysis": "ea2accb491f8e54ff3d0e93a67a4a3916e1451d949e9ffecb84efb937bcc1211",
+    "AnalyticESC.Basic": "2012bf4c5a881a4271177b974ba91ab5527ac7872d27a0b3246dbf127a84e0d6",
+    "AnalyticESC.Defs": "43abeefc55527aee4f1e3bf40645bb95368301733fac17c3843634a341f95db6",
+    "AnalyticESC.Dimension.Defs": "fe4a201df70b5930a1a950f5e0fc631399f54642159cf9d3cd87eeba86ecda30",
+    "AnalyticESC.Dual.Attractor": "6579284bcc8ab1c676216de20970fd4a4ade5aaee5339e979d8d54f37898931b",
+    "AnalyticESC.Dual.Derivatives": "ad7e7d90b95ee0b9a919b33d0590a327fb6caac93e3858dc5997c84bf33414c2",
+    "AnalyticESC.Dual.HigherDerivatives": "532473f37f297be0590d53876567529e1e5ba3846d58977a75a8688ac6985f27",
+    "AnalyticESC.Dual.Hutchinson": "9b4aa9f89b5b402f9d051d85792368219a30eba3ac0321f7bb80aa773f95fdd0",
+    "AnalyticESC.Dual.Projection": "0a9c63169f2c7f1008073638eae27cc286af325304b8239ebdb49b02a6fb98d6",
+    "AnalyticESC.Main.Closeness": "cf748d0e95d2ea30a25b3b66d8aed494d18f120be1bbd7feb6e9a3b7d035c9a0",
+    "AnalyticESC.Main.Criterion": "3a19d614031d716ec9851f2cc6e1e8d6617a00e5efbb7cfcc2e56f9cdfa80fbd",
+    "AnalyticESC.Main.Dichotomy": "8646c5ecdae3460b229ffc68e79bfc0ad64625659ebe6f6f9e4e29c4bdbcf807",
+    "AnalyticESC.Main.Example": "56ea9226e47e4f73aeee4e867c645a4ab6e3a31c7316ac75b4f72664497d6c51",
+    "AnalyticESC.Main.LocalDimension": "e7ba9ab4928675072110cf36b29b444ecbffbfd25ad9a2a4548228993c6afed6",
+    "AnalyticESC.Separation": "b03e4b7fdfaae1fb009c0bd4dc45d29184f148a88abf75331a96dda5d3b3b9f8",
+    "AnalyticESC.Words": "0e518371025c2a819d3b2b1063e4b2ce67faeefc306fca975ca19aefa7d07339",
+    "BernoulliBlocks": "1a118a42ea9b3787294305c513e0020a9deb531e13175b8c18f9dfd37d9b4aad",
+    "BernoulliComponents": "a3028e2274d94bc51092ed3eb7a55680bc6848c906a0f07b05e2b15da943cdec",
+    "BernoulliDimension": "142b35dd255ae9f545a89ae13ecf2f5515789300213e35f652f7f7827cad8685",
+    "BernoulliScalarRate": "edb31b0632f04aa774f55b9d9551efc4d18039cc6ab4393c81dafecec98514f3",
+    "BlockObservation": "eb35c143010f28a62d7d0f2c4fe67e57ab3c95712ee966d00cbf17a827749f84",
+    "BlockSeparation": "3db5286b52bd636af1c4a2a7fe5a3a65d9f8f40ef2ccdee77a243617027f8d52",
+    "BoxBands": "91bbae2d4eb8fbd6b9c2c80faa7bfc53424b4eacf91db03e00e9fe0291c08c40",
+    "BoxLimitAC": "1f5e6ba606b81c35d9dd6c8e89517e5fc09291d7bb454072e18ba11e08b90222",
+    "BoxMultiplier": "f068e111fd825dc632d2795c97c0aac753a1e22d4b2952d980fbea350d99b849",
+    "BoxPrefixFaces": "5dd7781fcbbd3159fb77fe4e8dc8be26ab1d1b7050bd2fa29edfefc50ea83998",
+    "BoxSpatial": "6bdea6007dda9a3c3fd0e7748a86d94e7bcfc2a19342acac55d1b345ee6f3fca",
+    "BranchRate": "f760d5b296f0dac090c8154eace26aac2069dcb8554dc34ee83f860720e06284",
+    "BranchThreshold": "976aea05fce5e5423d3a80e5fc504c4fa2c455651e6aa3d97859f5a5c8c99a71",
+    "BufferedMacro": "22113dbe52cbd0536d68a7da6819224ec3b8e5ebb7293fd419802c9b4981f922",
+    "CadenceAverages": "b3cd1094056dd6610c84b3aff9f634dc04d99b995c7f459437ac02cc1c44de04",
+    "CadenceComponents": "57addee6b437dff01d55f6691ce15d4aeef2282b1efec75a690d8684fe01c1f9",
+    "CadenceCorrelation": "a12014f273e99954c1f213329f0b9ba877582e43bf7e4f77cd56a3f45f4d51cf",
+    "CadenceDilation": "65eedf77009f647551e4e29d31a29120ad356051398fdf965f261ea068fa5e84",
+    "CadenceDisintegration": "ddf37ac90d48e729ab9489a910f2d7878b95677ff76f5f17f24b56eb2627f0b7",
+    "CadenceGenerators": "38e8ea9c1a42f6554326f40cd869bbaf0b814fd761e9f4ebb2d042568abd3599",
+    "CadenceGrid": "4b9f4015f3d7d24710486fe48828b6986f51dd7b10eb04535d1c630303d2f403",
+    "CadencePairs": "835cf025218b5bfe7424ee8b0078288975515f6706bbcfbfa6e24878dac0d897",
+    "CadenceSamples": "ba3ac65743ccf28636d6b9c47f1ad2dfd26224c35a072c49d82ef7e27b33c9a0",
+    "CadenceSquare": "7a70783893be3e73b773482447ed6a70c7aa54528ff5feffb3119f3fa0068db1",
+    "CadenceSubsequence": "87b3863a23b684404b1f3909f590fe885f5a1732f599d77817140928027fd851",
+    "ChartAssembly": "ae025c13e505ddba00d38f96046190997b1acb01ab80dfec6fac74f4aab23904",
+    "ChartAverages": "e0dee423a08cb39e1916751b71580faebbb3c88575afd70054afc356d5c10562",
+    "ChartBlockLength": "5864b1a7d4f4e7e7fac8cfdf06bb902609e1358fb8a671abdd24fa3f207bfeba",
+    "ChartBudget": "28736b3554eeb85b1a2922ba3998df2d658459cd44c548fd38812b287e5551e7",
+    "ChartConcentration": "7a5967787289947a6d1bd389e7bb35d1d439de3ebee3d3047b87d8220798ddb1",
+    "ChartDirections": "3a60b32db2bf558b94d48d3b493fd355891bfb441ef32e943c1e7c2dbc6967b2",
+    "ChartFiniteInformation": "a2b601f7208100663d6024ae3902a82a52a2fe042c758c782f824115dc686d8a",
+    "ChartInformation": "c45551b75dba13f1e9a952c625159ba65400dec0d5bf119503c6b1c74d3a0c90",
+    "ChartRestriction": "28b99f07abf0c13a851fa5e1f5476510572aa427c125085f24a68b3feb64f1a3",
+    "ChartSchedule": "771de6dc89f6dedfaad5e76d10a2434e730526063bee780373999ca14de797e4",
+    "ChartStability": "5b604b8fb83c45a034441a38c2e1969ca6019c4ee46cd9ac0451213f1a0ef8c5",
+    "ClassEndpoint": "2793192dafbe2faa34399268dc0968a7d368eaa9723f839737848bf1fbe0d2a9",
+    "ClassLaw": "3228f7413899647346b7cd78a68649cb1ba4aae58173d5fa13cf738ad29465fe",
+    "ClassMinorant": "0c7144483622ffc9773a54b46111758d5dbf6197aaa2e502755b1aec3cf901ac",
+    "ClassStage": "4f16d18b3803a76e2e71e19014a29e9e7e7ba6ed13cc344b4ae0bb2bd405f670",
+    "ClockDimension": "a380be8c6e0c6b1bc8ab27c7702a3da1b54ce6c739638e189c5166523bcf4c7b",
+    "ClockExtraction": "2e1555ca85ef70dfaf5fc185a490ce9be67c4a4fd59d6ec0b492ba0ac9edc5c9",
+    "ClockProjection": "95672382d1633431bab7636dd8bc702946945444754f1e04a931e37045bff0bf",
+    "ClockReward": "f1fcbf7bcff8b3919d0a73986c8f14aa5ee6c81913efaed09e767695c536f7b9",
+    "ClockSupport": "f7d7fd84c919b842c6bc3d6f3b79e7631a436302430f0ecdd09d46915ea1fba4",
+    "ClockTrips": "e655f20ae38579301b215febda616e60ed9274e4c33951d2e5c54cc0f283cb0f",
+    "CoarseMixture": "2c75c1cf662aa329083bc04550d7a6f6bc8f08b065217c93985d58f3fe98a3d8",
+    "CollisionEntropy": "0e693aab9200efdad7d54dd8da12ec2a027d8d93c1bbbcda1078a37ad423f0d2",
+    "CommonCadence": "dabe477d3f75fba73681a2f20849bed79e8bbb1736a86fd31f2a8d7625d2150c",
+    "CommonIntervalPower": "4ddf821dadae7afbce4afdbe2bc163e1004eb19d2c9f7cb033eaf6022f4610d5",
+    "CommunicatingClass": "fc43c6ba0ce9408852a4d7faf1d9f1e3f9818062f1d68a5f0e9109eefc4a6dd8",
+    "ComponentEntropy": "729053df78d31f33c7ea040a5365e55efb3205179ea951d4fe28b6439419e02d",
+    "ConditionalReciprocal": "ff5d66cc1d1dca979acfcfa3b0ad8660404b67164f5f109b05040c60e94dc668",
+    "Conjecture46Proof": "f47a858a58c1852b4b490f0792816eb3d1751bae8c25d288b902fa11cd017e92",
+    "ConstantStride": "46d7b0918a9cd707287a93ed9aeacb54479cd7dcc96f93dbecd8c28213f8c869",
+    "CoupledPrefix": "68f8d6f8b565f9751dd7f58a7e883e7de64ab6dd4b14ddf40a647f7d7ad572b7",
+    "DensityFourier": "97db1610a72865b67c666de4a0eff3b758c3913625b6c1517da4fe0c1873168e",
+    "DigitPushforward": "91ac77db678d6687792299c98b69e7f2b61d7ff68d9cc0e8be404627db009446",
+    "DimensionLimits": "3ac98871375e3be977f338242e9ffc20c17e710ed0576e42dddc61593d70b6a6",
+    "DyadicBoxAC": "5482fe15b294e47d43591807f79578c81a4d920ccb648082de6e86f437eed98e",
+    "DyadicComponents": "67fdcbdfbc845b25995acbe0c40e69e30fc243c4d6b981493fa2147040de7de6",
+    "DyadicEntropyStability": "e9e4abd30f2fbf48d0c4d2772d9ad2ddd057fb67ab548bba1a3bc29622d85e3a",
+    "DyadicPhysicalSchedule": "96ba449bb3a133cd9240c7db0832b37b7ea55aa2f5e8cd5b5e26ae3d709f2368",
+    "EntropyBlocks": "e6b81bd925bd6804adac453126c9d11e50f853cacb6791a28d6e32c269702e9b",
+    "EntropyBudget": "9329ef2533771b907710e1e9c8c634380d93e73cab8e7916beb044a9909d8480",
+    "EntropyRate": "499d7dbe11e08c70976468bc4f0380dbe83f7dbb6c95145f7be5f4e38d4b4952",
+    "ErasedAlphabet": "d806aca56ccdfac4f9eb71240caa1a5587a304b78a788e144085129bbc587017",
+    "ErgodicBirkhoff": "1daa148a15f7a7709d139370553ad700cbb55a6fe6ce0ea0564f3af65d5a7918",
+    "ErgodicWindow": "09e8ffc9d99625d928fdade7829875b25de9eb4db3acafb9c03e9c4ee59ff1d5",
+    "ExactOverlaps.Entropy.AtomicVariance": "a2b23bd02727843d87efbe715f8dd9b3267f83346b597d8746b2b423067d935d",
+    "ExactOverlaps.Entropy.Atomicity": "fb58bea2c922ebf78621560f9ea21a0b662c1d786636e56a9049125170f0bbd0",
+    "ExactOverlaps.Entropy.Averaging": "a8820abc843d558c935119964dbd9292d26ca34d74e9207db3dda5693f189ae5",
+    "ExactOverlaps.Entropy.Bounds": "19834b3a4f82c8680d18e9869a9bb38fcbf47430507ec2a69b2fb555159fd23e",
+    "ExactOverlaps.Entropy.CarryEntropy": "3f69835f18b83329a639a0c92fbce3aa8597e0a82ad6eead6710eeffb47c2eac",
+    "ExactOverlaps.Entropy.CellApproximation": "1e957659f3df76270883f74ea6976ababc2346aa0134ce6eb30fa1bef02fd92b",
+    "ExactOverlaps.Entropy.CentralCellApproximation": "6c47dab497a1c8d475d95732320dcae86633b9950a0d07be0d2dabe9eccd476a",
+    "ExactOverlaps.Entropy.CentralCells": "34a9adce6b9f07530a5d4d228e4a090fc17044c4161c97fce35fe4f0282f3c43",
+    "ExactOverlaps.Entropy.ChainRule": "c673b19deb6f1b508c1a01981807c444008600c9cbf7449ab65fe46b73cdbd1d",
+    "ExactOverlaps.Entropy.ComponentAtomBounds": "d90cf131b18de35a158666ba91b937422ed9fd2425e39f3898c12d1b9202c3eb",
+    "ExactOverlaps.Entropy.ComponentConvolution": "4282b0671d828c38641385234d0287b3e721d582e25e80183080e21e4102d520",
+    "ExactOverlaps.Entropy.ComponentMixture": "8db56b07bc0b1ab55e8b4fda2992d47ea3744567f113abf7b1a220c0f752f3ca",
+    "ExactOverlaps.Entropy.ComponentVariance": "9fc4da59a12a0340719dff0fea7944cca9fc654f00d5320465fb90a9f06937b6",
+    "ExactOverlaps.Entropy.ComponentVarianceSampling": "c776eab690b12a300de938da7a5bc9d169ff00e79f1aa78d143ba7181ae8684c",
+    "ExactOverlaps.Entropy.Components": "792a3b8543cb252a5ed3a0d5f75c9a0e567436e2731a9ffff9646edcc06cc32a",
+    "ExactOverlaps.Entropy.Concentration": "310efbf3b2ac6815c76908162ba1de2400cba6deab44767345b34cb6b216153e",
+    "ExactOverlaps.Entropy.ConditionalConcavity": "b294f0e2eaf40e084e34f5a72643f9c14d10ae6cd113c4c76f365485863789df",
+    "ExactOverlaps.Entropy.ConditionalMixture": "990fdf04de9e53e6e492206626fbbed1b91db24dfa58a417d8d0c54e64adcd79",
+    "ExactOverlaps.Entropy.Conditioning": "4a46c3861fc741614cd152edb8c2930adc19b055cb1a1c97ee6582e9f04d9009",
+    "ExactOverlaps.Entropy.ContinuousProductBounds": "c449bd6b29fb78be1ef4349db24984806971e018006167e20eb0a76f133f7afe",
+    "ExactOverlaps.Entropy.ContinuousProductLaw": "100c0d2999a6ea6013ec625e5255330ace85c82188334a5b16db924a751d4d18",
+    "ExactOverlaps.Entropy.ContinuousProductMoments": "6eb07e7aa7d1e01eb88badb9909057dfc71271c4ec466a8a6e02147a8af27eb5",
+    "ExactOverlaps.Entropy.ContinuousSumDilation": "e7f978bdfbea8aaae4966171ad8460dbdb07960e6bbbdf7d8e411171c499d82b",
+    "ExactOverlaps.Entropy.ContinuousSumGaussian": "56146f1d2567080b225f6f5f96d01a37a1081a9b6dca7679035b1afdfabf1894",
+    "ExactOverlaps.Entropy.ContinuousSumMoments": "8c3d901178d787f1e6be2697b698747d26f47412dd5e91c6cf8d376e0dca3f20",
+    "ExactOverlaps.Entropy.Convolution": "f8ebf85880ae885271447a5740b0a421a449f240c8d641e01795349250ecbbc8",
+    "ExactOverlaps.Entropy.ConvolutionAveraging": "f2ca94ebacab58bf4df29e842617ca2998238fe1dbee2a32c7a8a7c65081ff59",
+    "ExactOverlaps.Entropy.ConvolutionBounds": "b496af05efb0c62926e6edcc0a0081849a89065d4bb32376450c9188446d2ef8",
+    "ExactOverlaps.Entropy.ConvolutionCoupling": "429a433f11d1b8f545a125400c38ac25e8b509908e7ae2ddc07fbaa87ff35fe9",
+    "ExactOverlaps.Entropy.ConvolutionMixture": "397e90dc7ce044cd47a4f6591fb78b645b21ffe9079ecbe6465ea1e61b50a8c6",
+    "ExactOverlaps.Entropy.ConvolutionUniformity": "2253dfdc4b7bb1e103fe273d8280e7e50610ec6d1b0e447026f8c5bc54e85398",
+    "ExactOverlaps.Entropy.DensityBounds": "bf08d67551d20f49d9cbc5d28e152bdbcb4be0e49952a5704d0f5784af413faa",
+    "ExactOverlaps.Entropy.DensityComponent": "42cdcf60495b1fa3a8ae138c2517568592a9d069b7355d5313b2f0d71b8790b7",
+    "ExactOverlaps.Entropy.DilatedSumGaussian": "69496238e2074c26e5c106d1ad2ca1c312d956dde713371c0f1bb54ba81eaf5a",
+    "ExactOverlaps.Entropy.DilationUniformity": "1402e0b50696abc8f460007f82a898dfdcd430274c4c82bac4b5852d6e8ceb6a",
+    "ExactOverlaps.Entropy.DiscreteMeasureConvolution": "13a0cc38a7cea265973809972d59427100075bcaea6db7140000e0c32f852759",
+    "ExactOverlaps.Entropy.Dyadic": "2701fb2c7384bd7e576c6f6f45610f78a6c1fbf748c83c8344947cf383425f38",
+    "ExactOverlaps.Entropy.DyadicBounds": "26492c4d99aabba2a3768ac78c47bff9526727fbd85f7581668c6eb51a1bb04b",
+    "ExactOverlaps.Entropy.DyadicConcentration": "ecb8136c89f289dc0b3f80485731990fc0910b35e763f28118a67fc0c1812e94",
+    "ExactOverlaps.Entropy.DyadicConvolution": "389b671350f626c422577d0ed2ba37398a251a162c4cb3eee424fd08ccc4a74d",
+    "ExactOverlaps.Entropy.DyadicDilation": "aa6fed7c678c0f74cd52d6790849e71e1380ed14029a4f63ca5d832ade1a1a61",
+    "ExactOverlaps.Entropy.DyadicMixture": "5d76c98021084bd19c37f457611c0ed98661330b53acd90cbedc56917093d838",
+    "ExactOverlaps.Entropy.DyadicSqrtScale": "0ec73d6a1669aeb91594120ffb5c44a39c8d5a72700c5e4fdff9a2b2718a9346",
+    "ExactOverlaps.Entropy.Finite": "c9881d4d0ba458db247be69c5f2d5d819da3df48c39786e7ed5ccbc415331198",
+    "ExactOverlaps.Entropy.FiniteComponentCertificate": "539f51eeebca63baab88e8bb2d93ee2c84c4d86b86213935186cc274e3baff47",
+    "ExactOverlaps.Entropy.FiniteProductConcentration": "ad1113def14fa53a5e026ec5eedc8005afa9141074feff2a66b1cb224d6efe66",
+    "ExactOverlaps.Entropy.FiniteProductLaw": "224a98ca48cc2685c5d999f705de0b0de1799d731b738398651bfadd3715bf25",
+    "ExactOverlaps.Entropy.FiniteProductMoments": "f4bf53a37509193acc313b9a49c3cb75f8a752a633be0f875ef0db532c99092e",
+    "ExactOverlaps.Entropy.GaussianCDF": "0ce5b6661745267b36a5cc8140bfbc4552e03861681ee3d89635734f173603f3",
+    "ExactOverlaps.Entropy.GaussianCellMass": "523f0fa40559e7d54705ec3e21d4339935d786689aac47d3cdde1619795f81aa",
+    "ExactOverlaps.Entropy.GaussianCentralMass": "ed017a29624e1112d5a97b4f0fd4b88aea74b5950e5b130bba388f84886cc4c4",
+    "ExactOverlaps.Entropy.GaussianComponentMass": "5df60b28c3857b09c179aeb13d42e0b486a201492835c3423792e0ae5232b9a3",
+    "ExactOverlaps.Entropy.GaussianComponents": "3f6566cfe5608039cc13a3d182fbb0c3273de15a197bd1486bc1f738ddf382b6",
+    "ExactOverlaps.Entropy.GaussianDensity": "935441f50cea0abd6012dfab4818782c3793ba5cb735ad3ea0bed19012b56f5d",
+    "ExactOverlaps.Entropy.GlobalConvolutionGain": "67ab3c2faf545d1a2f9cc4442a7564c751b514dcc0f69d11fe6ccca1190109ed",
+    "ExactOverlaps.Entropy.IndependentPair": "4e69e8e1ae275f98a4e2cccca960eab72a1e809aff75f8551d46ce1d008753c3",
+    "ExactOverlaps.Entropy.InverseGainEstimate": "79403f2d2f273d48b52aedefa75f8813142e020c6132d0cd88425a8411eacab9",
+    "ExactOverlaps.Entropy.InverseScaleThresholds": "6570e05805f8a8379b1a32be45087a6d5151c72e5409c28600df31d9c3731e71",
+    "ExactOverlaps.Entropy.JointMixture": "653dfe0ad90e4c7f43c644809f5503d1eadd40066a299ece12be3a6a4356ddf2",
+    "ExactOverlaps.Entropy.KaimanovichVershik": "3c3e3d2c734447bec05c16fdb0142c2ba83eab5cff4e63b1ae48a8701d40f75e",
+    "ExactOverlaps.Entropy.LocalConvolutionGain": "4a048b4c3f4d849533685eccdfb6bb466a7a655ae64836ac08be9c699d33db48",
+    "ExactOverlaps.Entropy.LocalEntropy": "f01bb659b5084d97f5be844479bb9b9576d10b0ca71f9e1d214986c2810c91a1",
+    "ExactOverlaps.Entropy.ManyUniformLevels": "fd5d4458c3a46bcea260709f4facc4f191960f4d63e7106173c5e62d93f49493",
+    "ExactOverlaps.Entropy.Mixture": "c865b87ba4fecd14531c36ed42ed741d3fbd1aee956c52b98867dc920b76fd59",
+    "ExactOverlaps.Entropy.MixtureGoodComponents": "ba15311004dee2c209157d87b5121cfa872f84e0f8d97b3effc5b8c66c5fa036",
+    "ExactOverlaps.Entropy.MixtureUniformity": "07856f98bbbf384fb06925f9683f83fa7c1f1fd4e634bb0ae19ee136391c8d04",
+    "ExactOverlaps.Entropy.NearGaussian": "f9d92b8fc01bac48ee65b7e944b45e4f792d8017520aefec30ba6ea0268316c4",
+    "ExactOverlaps.Entropy.NearGaussianUniformity": "d789ba145f3a26c52f05c4ace271a6fe8bd4f4b41d9f7ad560164fcd6a357241",
+    "ExactOverlaps.Entropy.RareConcentration": "94d5bfef752395a85821841936f3cde8000872399394866c991484620c11f794",
+    "ExactOverlaps.Entropy.RawTupleConcentration": "388d4631cf8cdf055c8f0dd5433b529e727bd0ffbdf2dbdf1dbb94e178c76767",
+    "ExactOverlaps.Entropy.RawTupleConvolution": "2bdb8e4a14564a8e4a362231cdd61e9399fe6bd024ce15902c7e5cfd651598ab",
+    "ExactOverlaps.Entropy.RawTupleUniformity": "e0f50c0532f349673c754606c1c31afd2202bce5441084e185375dc7119e0bce",
+    "ExactOverlaps.Entropy.RealConvolution": "6b1f87ef752b2874799325ffc7c6e27861885677f203706fbca80856099107b9",
+    "ExactOverlaps.Entropy.RealConvolutionVariance": "22cc69c3569275485fa7dbf0f89b20a46b6080c467db870d5bb73f79869817a5",
+    "ExactOverlaps.Entropy.RepeatedCoarseBounds": "c7bd5158da27d32c902f504a47921423598016fa1aa44b8575e5a16c4fbe83c9",
+    "ExactOverlaps.Entropy.RepeatedComponentUniformity": "084d39e799ca989323e1c2b3b092d1be7e7b1a64211fd36ed0cf1525cc42df79",
+    "ExactOverlaps.Entropy.RepeatedConvolution": "f93a30d0b493e8ee421afdbfe22e313ab939e6850ff32e4a95907765feda0ce1",
+    "ExactOverlaps.Entropy.RepeatedGlobalGain": "8dc95c532de35083382c301f905b4a164db21f803239f5acd1227e2bf5339483",
+    "ExactOverlaps.Entropy.RepeatedGrowth": "0e68378024f9d141dd5c48077228555e1262b97289ff45ef3a61cc417ecd2cba",
+    "ExactOverlaps.Entropy.RepeatedRealConvolution": "0fdf4c5677fbf1d0d9e1f0f658693b7510b3ffb1d51c6098de40b9d5d4a8d96c",
+    "ExactOverlaps.Entropy.RepeatedUniformity": "148ed290777df5e9392475e85736bf3ea602293225b37434272c0b2a2dd3c8dd",
+    "ExactOverlaps.Entropy.RescaleConvolution": "243595d8302ee6135f956f6881be21594795000f2f7eea0594a8fc42640a2cb9",
+    "ExactOverlaps.Entropy.ShiftedLevelSets": "1f98cf69a9cb71acd47153263b84532adbc7b70b8555d656a6214a99099984b2",
+    "ExactOverlaps.Entropy.SmallSummandUniformity": "5eb6bbc042839c3065b86785947e9e58c164a5455430d242be641fac40915a53",
+    "ExactOverlaps.Entropy.SmallVarianceEntropy": "91c1c8b8c5461b00b3b1030e4fc9f67460799d742c9cc809d9bf71aab1d430ea",
+    "ExactOverlaps.Entropy.Submodularity": "3ab219234f358fbe4de43fef810bfe48ebd645cf9bedbb1c8402ecafc739335c",
+    "ExactOverlaps.Entropy.SufficientInverse": "3bba36e445c4fc0b1d5c3f205491eb0952c126e959b9f8f583ea0fff74b5a2d8",
+    "ExactOverlaps.Entropy.TupleConvolution": "0f06253144de48ae504e720157904bc1f9e60bc552ad96738f3535669fd8fd88",
+    "ExactOverlaps.Entropy.UniformMass": "10229750f525f692ca6e8f628ab1b94590fd0bd9486a5eed03add2fc9eb1a7ea",
+    "ExactOverlaps.Entropy.Uniformity": "7ad8bcc807475eebde5f8fd8ea53b7ee4e8136979e476b28160d79d5a2d6df9b",
+    "ExactOverlaps.Entropy.VarianceConcentration": "ceb68460dc88c65aaec02bc09991f314405cecf815c36151f4f3abe63e58a576",
+    "ExactOverlaps.Entropy.VarianceEntropyMean": "e29ac8aa0c05757a0d0aadb98978c7762cca5c48be00acff10c389e2265b35cd",
+    "ExactOverlaps.Entropy.VarianceLevelDensity": "4d0bac00661fd813baac4a047ca33aa7856a7f07a5cde049b92eff05a0f236d0",
+    "ExactOverlaps.Entropy.WassersteinTranslation": "bbe96c0103332e8d11640325738cd3d78d1611e4f4a685311bb32e9fc19b77df",
+    "ExactOverlaps.Entropy.WassersteinUniformity": "c6c33733faa3a297f1f02072357d25b886f8252624e4b8ec477f4c5b16c263f3",
+    "ExactOverlaps.GaussianApproximation.BoundedSumApproximation": "e88dd6114d1659a02d580b4e2e6f44a1db004976015e157c150c5871e8fa62a4",
+    "ExactOverlaps.GaussianApproximation.CDFDistance": "5b04dfb709cf6b5bc80581f9dac9bacde6d5ffd351f0dba19661eed4739fd132",
+    "ExactOverlaps.GaussianApproximation.GaussianCentering": "98e8f0475e03361bb7e634a7889ad289ddebe259a573dceabd5665ebc5d472bf",
+    "ExactOverlaps.GaussianApproximation.GaussianScaling": "2b9af0c0e763b342590110a72c6ab86d04c3ea5f3901449b2ecf84a25b4b86fc",
+    "ExactOverlaps.GaussianApproximation.HalfOpenCDF": "7534853a1a192a8e68ba02e9557583eb3ba065454617aedbda1311c41c3e638c",
+    "ExactOverlaps.GaussianApproximation.MillsKernel": "dd76ef1126a0e91fdffef3ec0c718169de60c2f02e0c723fd53e82b5b8886395",
+    "ExactOverlaps.GaussianApproximation.MomentProducts": "427f07d4baa023db18144705441a6e285db22678f6f73386786aaea1f51adcb9",
+    "ExactOverlaps.GaussianApproximation.Moments": "79b0c7432802a4bbe9cc2c8cdda76817b9b40a9f330bb6a58bb31b12dea0de23",
+    "ExactOverlaps.GaussianApproximation.NormalizationMoments": "dbf0358090a514fb5a73bdacf3072c8612606d5cae0302302a388e1ee8e88b3c",
+    "ExactOverlaps.GaussianApproximation.NormalizedCLT": "4591aa55822c1689d726dfde46750a297a0ff20bf887a1efdca17c9a121a1bc3",
+    "ExactOverlaps.GaussianApproximation.NormalizedWasserstein": "cc300633273e744dd4fc621837044d19384e49bd7b53e93057412c4f9f7819ef",
+    "ExactOverlaps.GaussianApproximation.ScalarTransport": "d2d4dbf913549ac52de75d349f725bead13d808007f6cb89d95274c4f28ceaaa",
+    "ExactOverlaps.GaussianApproximation.SteinCentralBound": "0bceee8e8684b91bbcda2caf289c0d73da30c6b5d339ebdcc4480b3b1e7a72a5",
+    "ExactOverlaps.GaussianApproximation.SteinEquation": "9b08d3cfef7cbf2f9dd57d07574b6c1fb2a30fc6e0f88cbb090011aaa49b202f",
+    "ExactOverlaps.GaussianApproximation.SteinGlobalBounds": "2fcff84d05b8738bee5948c3af96f97727a57801031ef658e99719829623f950",
+    "ExactOverlaps.GaussianApproximation.SteinOneSummand": "5a77310f16905f2bc258bdac8555a64fc9727c75480cdb12be9d39b459ea9394",
+    "ExactOverlaps.GaussianApproximation.SteinPositiveBounds": "0fb4334e5d09079dbd93ea1a58a6b93f080c4da7af716a3a79d4074e75ebfe4a",
+    "ExactOverlaps.GaussianApproximation.SteinReflection": "77fa052d28c3bc68e4b7333f151faf82eadb780bde8b8b8784df6573dba56f17",
+    "ExactOverlaps.GaussianApproximation.SteinRegularity": "8468ef9175fdbdf841104aa287ad4eac02a38963922d709502ed21840f1d9201",
+    "ExactOverlaps.GaussianApproximation.SteinShift": "694db552f957c90d662babbb8843795c9fa6232451564f6a55bd6be92a5487fb",
+    "ExactOverlaps.GaussianApproximation.SteinSum": "5cb0b10fd9f372021b9296242ddf5bde33f2b0ae2981c3b9a80deb6efee3c3f0",
+    "ExactOverlaps.GaussianApproximation.SteinTail": "977e77d5be7252332d4fdf38ae7b36b1cee90683fe7a7cfa5fce7e35b8d72cc5",
+    "ExactOverlaps.GaussianApproximation.SteinTaylor": "fe7d48641cfa48d4e531f002a42749d5247cc6f92c98ef686444d1dbbbfafd8c",
+    "ExactOverlaps.GaussianApproximation.SumApproximation": "0f745b574bb54034aec83446b327b8bf28e23ab978b79cea56355bdff4b2d461",
+    "ExactOverlaps.GaussianApproximation.Wasserstein": "f9f1b78233380c41b8fd149b83080ca706a08a37903413cb5063fcb1416d76cd",
+    "ExactOverlaps.GaussianApproximation.WassersteinTests": "1e61732c0add0cc1999ab0d352fbff070901251ac5798369819508971c944cb1",
+    "ExactOverlaps.Probability.FiniteMoments": "894314a73895d7f8b94ebc5057591be3a832a61d7b71ca53079ef4c6981eca18",
+    "ExactOverlaps.Probability.IndependentExpectations": "4741b88215aabea146565fce6947f790def49bb126926fdbeaeb26a3bb11f193",
+    "ExactOverlaps.SelfSimilar.DyadicStability": "143d97feed92b205753b49c15b4138cd64c5b71d4abde4c7bb7916e738529878",
+    "ExactOverlaps.SelfSimilar.EntropyComparison": "65552b6840e0942bbacff7b8e2397f85f62c0bd82bb16286a563c9de1be2c21b",
+    "ExactOverlaps.SelfSimilar.EntropySupport": "febc1201b636379087b71646aee3a8946c4d467e620b9c5da52d3f00eaa20616",
+    "ExactOverlaps.SelfSimilar.PairEntropyComparison": "4e83d7c3fc4bc39be06eb410321d84b31a92bb0886dcd14075599004ad665f51",
+    "ExactOverlaps.SelfSimilar.QuantizedCoupling": "df8280dadbff40813be5ced714ba9a302d3099f927a763aeca03a83e8e196e37",
+    "ExactOverlaps.SelfSimilar.RareEventEntropy": "f51df661faeba0ea37e8eb37765fe48e9700f72d162fc8e50af2af8498b6b08c",
+    "ExactTail": "a2f955f7d98e87c25c59e270160c9c187c15052394e88be325cc1adb16fdaae5",
+    "FiberLaw": "f658a352c467ec5d633ff1477d0e23f47089191cef1997cfbff7fe4a1fa08e8b",
+    "FineEntropyLimit": "6b131442a0940e1886dfc8a7c83f83cbd7846b2b8f8fe59d0496ff76eb09a9ba",
+    "FourierPairs": "975d7dd5ba1a940866a5d1422894d6dfdc74a8be479aeaa76f274502f7dc7bd6",
+    "FourierSmallBall": "7e291fd43dba6c5dcf4c12cdf7b882b4c029a4691a1ae84de5fbb1fc74695afb",
+    "FractalGeometry.Dimension.Exact": "269f2d177aef06fc07c288fa5eacdc1c4a6e59a1358d7f944b6239ba1d3fe8e3",
+    "FractalGeometry.Ergodic.Birkhoff": "d045b8c6bceb4758ca8c34d6c7af6b4043ca39fe856f3c1995a84e28261eea52",
+    "FractalGeometry.Hochman.Bridge": "101fd8752274a091e6e11890a17b4f7169e2f7c859e37577763252603a1f8349",
+    "FractalGeometry.Hochman.Cells": "8d5336fa820d48a5b0f45d6e15dcf109f14e0916cf8d0bac705463257ce22e41",
+    "FractalGeometry.Hochman.Entropy": "c5d41dfb6db3b806d93e1b8bca4bf1ed2ee3d343db11056ba07b7a8f900e9dfb",
+    "FractalGeometry.Hochman.Main": "402212765819e5e7f68a4f193726efa060c245073353ed91e55dacd0846304e6",
+    "FractalGeometry.Hochman.Rescaling": "40fb5baa6e4e6f292debce0c317cde48ba8b344aab77072d486e05b1372e231d",
+    "FractalGeometry.Hochman.ScaleTransfer": "5a2ec4159526eac9b0202710e6cf3bb540017c2f92b2301ca41995c5fbbf3882",
+    "FractalGeometry.Hochman.Statement": "0c577444bc544deb0f416659055d7ecc3eac8f1d6163a81858d7d827d2e9a2bb",
+    "FractalGeometry.SelfConformal.Vocabulary": "46c89948c7837bc6a4112f6a61897ace85dac1eec0236a857716517da0da35e5",
+    "GaussianCells": "b458c119fafb7429e4b5de4fe6d0d59a71bee2d47f33b13321060d830f79f7bb",
+    "GaussianWindow": "f9b7052e6883ac2ff8dea1416a4fd15983d1f06eb353536b71bb3b889db1f304",
+    "GeometricBalls": "306b67e1c2801459077614742c8a7d37643eaa2e61ef8ada52be7146a594c51d",
+    "GradientSeparation": "75dc11d845b9ca318301ed2440131ee5ae7a5d89cb29c6d9693e5c35bf7a94ab",
+    "GroupedPrefixes": "03cf8a480ab77b1598cfe256713d42fd0a55f05f6021d7f80d19ed9025cf4b92",
+    "HighComponents": "3bcd77ae905c63512f77a26c5d623b7c7a8244c3660eed47ec516bae470abd51",
+    "HighPrefixLimit": "e99ba5c323c5b9c01587f24b8735386399881b74188903b1f0b1c523b66aaaee",
+    "HistoryMatrix": "cf157a981f9ab8297aaa496822b3704e3c2029b67e1f40a930205fd3ff78624f",
+    "HochmanMixture": "6788ad7b58fcd31f037c7bad6816589a59268118d8711e8258fbd2fc615f4a13",
+    "HochmanVocabulary": "9e60bc69d2c8713099db5679a497eb5779397863380cd2277544440b480df1c9",
+    "IIDZip": "17231c50bb828a30841f6f1ea88e79b85a1601bfe7c2ca409c9ba1720b9bddaf",
+    "IndependentFamilies": "65affc02bb0b6f275c21862ce60482a588bf67e04c1cffd3f7c29ef4c6d15ce5",
+    "IndependentInputMixture": "66b9b8a375a58dfac605553bde1f06fa9908677c4977352c83f746cf9e427f17",
+    "JointClock": "53a15699b1f05c59df45493c05a67885e072c49d0efaaf454a1aebf270004503",
+    "JointTrace": "dfb9fb6f130203a77ac07faf4a473e23e8caa2e106bdbdf8d3719dc4ad72ea6d",
+    "KeyRate": "7291a75573d225fc723195ce6e61169987cb40e4be24861c118f3ecf517f1527",
+    "LabelStream": "42b9a722cde17e90747c6b401402304fb518289365aba130d07115db8ecb3d64",
+    "LocalBoxMixtures": "01710b8b3f29793f630cba888a5df47f57eabb185c25657ee9dcc9beef75d03e",
+    "LocalChartDensity": "2100529a640ca0f5dcaf03732f679b6bdd98eca77c38ed34e78cff2249626d01",
+    "LocalCoefficients": "51c03d063f315a49917b973b13988034c34d997b05c7312adbfa1f463cc3ffa9",
+    "LocalGradientBox": "bf658e8cacfa15fbf61cfa950f235ce71f9b9f79b56460df4cba014e877a1a37",
+    "LocalMixtureStep": "1912744a77710b924f143522774997a9671bd3574214ca8f610a312c387bb60e",
+    "LogLinearization": "1163b425174bc9ed96bffee8bbdc2d1da2c3071a56645f7eda6e0523c93df0c7",
+    "MacroIndex": "4aa246057da3573ca75042ae2924f2b41162c81a6580a93fb99e356dea16b613",
+    "MarkTable": "3add32e107c803c7fb53f224ffe6342a14880aacc58f1b89fcc3ae485380d066",
+    "MarkedDriver": "6ec5a2b965b9b2796a5a5b85fdc61949753e41f3648c5b9e710185b78cd8a301",
+    "MarkedPeakCover": "5336089f7a5dc07ec0185252bce73d82b72ce880ef968422ad64d0ae6574f8be",
+    "MarkedTransfer": "a7bf5914565f7890a3ee2c41d8e25ab7f41896e97eb639ab80e9958bc11581e4",
+    "MarkovExtraction": "69406ef0065bb939610f8f5917cfb6b98a1a0c411669713432f1621eb423f9cc",
+    "MeanComponents": "50118e93061e9337f395ebccc682ce6e60b404fe40c509b894998d79caa1b0aa",
+    "MeanGain": "3cc27be17c97bd9b70c68f9cf6791c04636f424fe764575463ac1d692b972068",
+    "MeanRateLimit": "2765585c8fe77612b98a9585ac55c5343969589d686c91fb4013e58e9af3cf86",
+    "MeshLevels": "a6b8ebec5442ddc6d64a026c490bd20bee7deefee64c58975943c743aa367246",
+    "MovingAffineCut": "51c52d1f322f91f9751014c372deb48e7d735657efb4bf3abebdf14b9c2a8979",
+    "MovingPeakWindows": "f469b5e5f0002c190fbe173d9971e6875ec94792076718af748034ca94708906",
+    "NaturalEntropy": "2cfb7551de0d7f329ef38bbbf37d60980215e99838959ad0a00ecb81710c0cab",
+    "NaturalPrefixLimit": "a71429b1d55b2a3561b12213f4f649c3d083501b9f352c5ffcad6dbcf9ddb6df",
+    "NonlinearPrefixGain": "9edf9735df4cafe7f755eee3b381e2737d0d7dcc4f03484ec35751ccedadd0ea",
+    "NormalizeWindow": "f9747d8aea53b31d2f87ddca864df922eba0d8fb0eef18c4daac61c0677a969b",
+    "ObservedRate": "80590db7ef8f0e023808b83bd7ad515a8aaa758dccae87f4caacd2b404e99479",
+    "ObservedReward": "54c152d2ab5738b42d0f241b823a13d291a8b014ef32bfea8dc9ed8449097f15",
+    "OriginalAffineSeries": "692a2ea82cebc6be971ff5e759e7ab42edccbdef928aaf64256ee394e2d6164d",
+    "OriginalBadPrefix": "92b394d0184e43eb3c1dde3bf90a865d5e8d596f9e23ebd479d589326c23abb4",
+    "OriginalBuffer": "1d9f51264820e7836519c1e4775ed9b2a5b5561cc191f0e4c3a9359a4abfb5b8",
+    "OriginalChunkPeaks": "7b2b842bffac13ca9109c2117e52dc65f677005018c04f11b712ba240f6b5205",
+    "OriginalComponentRate": "9d299ef57083315bd94a572a2842b2184d4ab1b4cb7a6f188ed89eac1fa891e6",
+    "OriginalComponentWindows": "3c19b78fbf250434120f9aac34275534b89427369de7dd446fd7e3410e76eec6",
+    "OriginalCoupledRows": "41d19060b21b8dc6937a2da12bf00625f7bb034a63bc09e316a293b32caa896b",
+    "OriginalGradientWindows": "eff0c88118a71ce90609db8a03ccfa85226291b560277057d5bab726e31cd7fc",
+    "OriginalGroupDimension": "e6127bec820b74ba524e1fe1ecee209b71db37103087a65ddbbb516c70e0b9d6",
+    "OriginalInputLaw": "6b817d731cbab5f10b20d274bb7e3d4068d0d102b8e7446fe42d94f5d5652b15",
+    "OriginalInputSplit": "e8fc6608925bcc40b5fc769311cf45339183cf9a1e0a0bdbac0c0677560d58c3",
+    "OriginalLattice": "d58df7810022c3b06fada457d6af4f57e5d4e82acb50ccd7320d2e5247db11c0",
+    "OriginalLogEndpoint": "2abb28e083a045149fa5f3268c88c536ee169020e6794bdb7080a7ffc7aaab4d",
+    "OriginalMovingWindows": "1dd2b2ff1b835743ec8b733cd8497e415d98b19fadd890240369cd1ea146d036",
+    "OriginalPathDensity": "951f45d61bece46f6cbca0c329bccd421946a1aa64d09cf81fef7064849b618a",
+    "OriginalPhysicalPeaks": "6bd7ca7f8bf8cf1f1027915f58f907b2fb1c9c2e7ae08e781c5aed29830ea9ff",
+    "OriginalRationalChart": "23a359a8efa1f3ae063fb630eeecbeeb9c5e6cff6188aaef857bcd82815162a2",
+    "OriginalSparseChunks": "02c11c72f7f624acd93fe03b7b7a7e08250fb04ceeeb497c1fa9fe5bef74d38d",
+    "OriginalStopEntropy": "9dbb6ef656de142dcc14c89cab0ec35a02a6549b5a123297cc19cac11c07622b",
+    "OriginalTangent": "f08e407e8a30a648e6bc52cb0d87fad0327888f27146191e5f725358e4f7dbed",
+    "OriginalThickSeries": "57f9e42c7d64af9e33b511518951b556003b449fafc4f50fe52a2c0ab2232251",
+    "OriginalThinMarks": "8faa87dd6a778de884f9143274dd15b41bc40ebc5e2cec1a1523a4a9d152b447",
+    "OriginalThinPresentation": "8769f92cb6b32584442d7541a4b40d275f2813a6c6eb4c2d0ff85486022efec6",
+    "OriginalTick": "21ca82222259749478a36855a9ebb131789aac4be1881f4088e6077ade398026",
+    "OriginalWindowBands": "cea338d2476f068e0844fd040cd8e198d97d364f69548d905cfaebcf22036f91",
+    "OriginalWordLaw": "2ea529202509f326f639ef4c0a747338d14473980ec3474dbeb7f056c61fe901",
+    "PalmBalance": "f0ccbe5998910992b1f40150fc0645fd9fa0a20270f481f4ed8af9d454b070dd",
+    "PalmInvariant": "24ac491abfb7a7b4ad1ed8b9f5894b2b5dbead52c932e5331b5a03a133173d6e",
+    "PathFrostman": "1a5ecdd3a30f5fc987b1185f38c427380838d7aabdf1fd7149df34e72e9362cd",
+    "PathInformation": "ea0a6f29f3103d43286139e684327fd84905d358cfd02be78a745447689ac536",
+    "PathReward": "a5eb05c91fd0570ec2de8a6b6d5c0de8cb8a43cba3903b675575a9592ee16227",
+    "PayloadDigits": "ee58c613b0f95cde14d2785ff4167b715165dbb0473e65851e5cee5901ece8b8",
+    "PayloadRow": "05b3dd04307049f8c47828e6c46202cde8a69a35d8987c64693772ebc4fdc489",
+    "PhaseBlocks": "4f702492c30dddfc03779fc2dbbe624833c70973a38e7d224004a978a2731d94",
+    "PhaseKernel": "ed07acfe24688c40a80945a3069c521f9c6e18d8cbe1e0354cafa640d339fef6",
+    "PhasePhysical": "a3cdaeb77b123e1e7c1699e2209d6bf6fb16ab4d5d5fe200be8517e00394d5fd",
+    "PhaseProjection": "20daa5e48f2a9a6771c230e001532f8870286bf151a88c32e188b05e353b2ab1",
+    "PhysicalAffineLaw": "1d0972a9eecd6ad19c5ac91a790d5067a2644bed1c6d7d9caf0db64bdbcccb1b",
+    "PhysicalBandDecay": "faba2206ddd7eab042a0b6038c3dd001711dd297860e85a7cb922433e2973b2e",
+    "PhysicalBoxTools": "53f4a8613a1fa447a3ccec93bb76456154a7da94cf6eaa3340603d28a522d8fc",
+    "PhysicalGap": "cb9dbe73e20976ca31b734db13f6b9a5419b9018a0abf6e76fc82ab70b45a8e3",
+    "PhysicalGroupTrace": "954eb469611b28cf4870412cec1c839a6cf6cc008129c23df70ffce4930d4c3e",
+    "PhysicalMarginal": "469ba55cd3ac834fcc86f83e97128495bf9f790a7f264123aafc9c857c8c4df5",
+    "PhysicalPrefixGeometry": "cdca98ec653c3bfe49ee963c051be9987fa4a9939f7a51d1fc5d968a9859a5ed",
+    "PhysicalRenewal": "abc7a18b8012bdfee1dbb3c23ed3ef74e8bc98804f18ee0c17d901a3e6e48d44",
+    "PhysicalSlopeWindows": "2491c3166751c43f0c0757da137f35297838b77c69dc4175bedf1c43543011e8",
+    "PhysicalSource": "604f0503081758dfd91fe3fb6e092b117a042f64f1cf546fdfdeb781b3a1040f",
+    "PhysicalTableRows": "0b103c27977609149e91eb84f20d73a7deb3111453523f88626b89d2f4a7b961",
+    "PhysicalThickLaw": "c127c15ebc8d31ba8908ebb5b5da3f66e68c519e7205efcda5e50c3f61a22812",
+    "PhysicalWindowSplit": "73021dee98e97b1bda54c9b762ab128e4a860f06d0d2c065201c94765de3ec7d",
+    "PrefixEntropy": "1a14d07f17d61c54af262e68510e48f3c7d26fa83cd3ea55559d7dcb37abdf85",
+    "PrefixRowEntropy": "05ca9580dfe9ae9b953eb2c0f5bc9c05f35b311a527a723250fbf3c414fbb4fe",
+    "PrefixStatistics": "2272a5e0850e354f2178e891b810a73e455ffc847116b834a5125903e1e12505",
+    "PrivateBoxSample": "cdb9e00aafc9501179c0b532ea55393ab6ae630e57fcca441b0891e7c475f2c7",
+    "PrivateCutLaw": "7b568e1ef48510f07f7f307c82b97ca22d31e5751e3c72db74904119a2a421d1",
+    "ProductCutBounds": "092d2a780f291fe7317c82f68de20dfcfe545904b5fbbc684ac4ecceba04d57e",
+    "ProductCutLaw": "8a65d31ff7eee0cf8c0eaee44a55c08600a3404ab3badb0dc9809f3e3b92e142",
+    "ProductMeasures": "5e4bbbed559e7bd7bbe5d806e9f5dda46f6b9e6455394ff462361403730df33a",
+    "RaggedProduct": "0b00b385275b759d588c426ead9d2d65ff3fabe42f881d2d8187d682a1e29212",
+    "RankCost": "0abb6382f3ee8c9b63f3df5095e4ead7c8748dcab213c8150811e3076c737d1c",
+    "RankInformation": "bff2e8749d19003bd2cbcea984089bd6cb9f99a473264d7adaf4650a37670cd7",
+    "RankWords": "61bfe964d32e7acb8f9b8c4aeb69ac0bd34ccfff03fef73f2620ad43e48b5ca5",
+    "RawAverages": "48067cf6df8ac80b513d5318b68c579a935cdd494e6c6340327601f50fa9dcee",
+    "RealAdvance": "d3514412cc45f93f19d06b00b4c8a3593223b1c2ebd886707caf85e59a396c5e",
+    "RealAlphabet": "d7db12e1721f210877845b520f2f42916ae8ed1650a0ec8f4a667115252d14ff",
+    "RealBorel": "a8fbf9a908c29dd743d54b1d4eb85e9bf4b2b180ad578df5f30332569b8ea7ad",
+    "RealCalibration": "5abf84128426afe7d098af3055e3c026a14d293d9346a7d4bff4d4f36eb5838c",
+    "RealComponents": "d06aba08b4c5dc8b8653e1fcbacc8772a28ee3da3be945f934fbda416dd7d4a1",
+    "RealCutBound": "521af0137b77d202294d6e6bc4661dfd610a00547d44c8e05966d1d04314fa39",
+    "RealEndpoints": "2be1b4c0b17f3caaa9aeab12644621aedf20294c731ae40dba53961a786f6391",
+    "RealEntrance": "f58f80a3efcd83a6df20b4767f06691d0fc9b86dc61ae817d3da27e63ac45150",
+    "RealFreshBox": "f777d3fbd8cf59adad8d01d60343d55b95506a5c3d09fcc61765cd6a329ee8bb",
+    "RealFreshPaths": "52e163f3513c4336984c4aaaf8a537cc0a9b97db385f96230b79eb0c4981cdcd",
+    "RealMeasurable": "45510eecb429661e934fbdb132b254864d47460a93cdcd8665ed2ebc50ee5cb4",
+    "RealObservation": "cdd5b97ddc7b14543349d210112b5bbc0206ac5145bc0a38bb4181a619484106",
+    "RealOrbit": "d25976018aa3519dd4a3c5a443bda14a2e132db050a1ca674840a7eceab9f4b2",
+    "RealPrefixes": "88099902972c917b3803bbf0adcbff038fdaf23c02b4debec5178f626b2d8744",
+    "RealPresentation": "b07b67e548e8764bcbc95aa5f3ac380cf1ec43fb8c5639a476e327af68c8477a",
+    "RealReindex": "5ba4ab57f6d48645bebd6eeee0a339216b96cbeb8fe4ff12ff3b51098cea4c0a",
+    "RealReward": "bc582b344b83aa1ec188c1b868c1c8382020a3fa97eb6e659df6ab24474a57cf",
+    "RealRoofs": "97924f2e23223cba4c66507cc66c686c40845090560bdb9398d1451bc2c31869",
+    "RealSlopeObservation": "c7257abd3f939e1f265dfb649799360589256c408ad5be5ca3b5fb66c4abdad0",
+    "RealSource": "e41794973a8e72b28c35916dd58614e67a20a9c0d4ecccf96e6ceed269f547b4",
+    "RealStationary": "216804f3d36d8f964344bc10432efd2556815d9e3597369e2f6a441d6ee6b2ec",
+    "RealSupercritical": "45a3e10a03be0f0ba9fcda3d0df3528a20b9fb77e0cac84ce111e32cc23c7d4f",
+    "RealTypical": "bcf7c2228de1a09cfb755c072ddb0c6c83e2282fb80baaf47a2feb1c77383fe6",
+    "RealVectorGap": "f1eb747529c18232824f7d3f1b17d9b9d28cf458596b18824cc997c72d076e42",
+    "RenewalLaw": "0d463401189b7637df3e50eba0c9729ea3070ec8941fe7309ebc6154ec56bba5",
+    "RetainedCoding": "169df62d22ac5eea4b41a0c59a99260b3de916d9265f7aa375a15b3b42fc5cf2",
+    "RetainedDimension": "61eee824b8a38d671dd7ddc6610476c6ba6b82a7093660b2e5f9de8f719c1aef",
+    "RetainedSum": "b235fcc367932d72ebd4e1bb3fe5f6370824ef82953165bd4d26f76b93d9fa12",
+    "RuleKernel": "ef03a010fc9c82ef7297cf05290d8b829f0eb20364014c5ece83d9b2eca560eb",
+    "ScalarComponents": "f1eb5cf485a2466270101e770853369bc0e2f58de157316ff266b5ee70abea03",
+    "ScalarDimension": "1b7176bf215c95d92036c9a26d373b21ed975188f299be2e0879775d71095306",
+    "SeriesCut": "40631e40ba1f668fbe44fc7f7e49647745d4e93e5a4b94f983766743f4a8f52c",
+    "ShiftTailGain": "07cf01fd32ec16019ea1fd6dac39f1a06377ae86b277f352d0c81a43bc9820f9",
+    "SignedClocks": "a9d539220a61df4c8c8165449b93eb7b8142ba9598ba109db1ab98d9310238c1",
+    "SignedPairSources": "1b8387eb451260b275b5db5c7b4ee9acf0e5f3db5398aae3b6338c9aa0dca1ec",
+    "SignedSource": "ccb4d9ff13289a73dd6be0c7cc6e1f91fd5f1ec729dd4fdf97b782339e657a0e",
+    "SignedWords": "ff28d5edd8a8555dbf0e058cfd0673b9d494a5d7c2e4fc8c804421340a142606",
+    "SingleScaleBand": "4c9bb43f25efc66827146046dab25c279ddbd19cc33fe9464e880bfce378cb36",
+    "SingletonEntropy": "e2b41d46a1dff955e2392ddc38f4400e7c8f7576ef386630a4791ce55f5882d8",
+    "SlotTrace": "109912915b315ac23339883c7a3488afaa121d0cd6827d87aa1a523d94d3d485",
+    "SparseAnchorGeometry": "bff889a6e8bdbdbe1be925c7bd0997fcb5d8e488ed2f9027ece4433981b74304",
+    "SparseAnchorIndices": "fa70077f5109a4cc85663aa5725a7c5ca49e223c6ef9e3e8ef281b4d3c7dbf3a",
+    "SparseChunkMeans": "1817a2553425d1eb925caae0dc25a874270cd98e6866d8f709ed393157d1f96a",
+    "SparsePhysicalCover": "ee395d406f7dbca8952a1f9a2ee44445e9abd7b8daaeb0772ab152bf24bce600",
+    "SparseRateBudget": "ee2bb3da80dd23241675682fea776240f0269323f2906342f90378ad8709d6f2",
+    "SparseRatioCoupling": "d27c61060d688f718b5e4e93dc69da599b8343c89b11ff3ee6ddb2b127680cb5",
+    "SpatialEnergy": "07689f39056afa91a495350c19c71bc67839a09c14b7871a091cbc52b5796cd0",
+    "StationaryBlock": "eab9462aa35e3b7f7af74c0cbf7304a1fc54b1d38fd12a9eaae1838b1b3f9ffc",
+    "StationaryBudget": "ee1fb0bd2822d562e263618e0603cfa1c2115ea3a1350b1e2a31383e8b718a98",
+    "StationaryCoarse": "a1965d2544cc6d855e5b1a58028714a89e541842a7dd45aed52139d4bf218e12",
+    "StationaryComponents": "91e66d734a8858174547e2a6fa88dc366c5df201b8ce0d0aac39f892195d40e0",
+    "StationaryGain": "02e8491db027d9cbe14b1d400a96ac0da0eae0375df6566115e69a8261b49712",
+    "StationaryHigh": "baf764714b3a1c19b0e62af8d74a19a66a5e8fe718c1847ff194f635f015faa7",
+    "StationaryInverse": "50f29616631190249a11b703881187f40148f92386bdbcc5e1f2bb942c1fdfff",
+    "StationaryLevels": "9f498af2dd93b5d17fcd0b31b3889c2760f9db3d3a25fe8ce363578bee1aafc6",
+    "StationaryMean": "786bc660469113615c659f8636c096543ac901605d5960efee11af775ab7dd91",
+    "StationaryObserved": "37bfd85f5bf8cd7d33d15eb305b5a4cffe432ef5b6aa7e72a8e99204e3022d38",
+    "StationaryPhysicalRate": "351eb8d13784b97a8006e2ed397bd9b87f7dd5d19ccdf92f457c8b08f953171b",
+    "StationaryReward": "1f71c4266cc1e1f6abc085be6f58c33be4ab790f72f7666d222afd359f2a4bd4",
+    "StationaryRows": "a238ce79e99c11c82d4e22133a7ad58700476523403d60a940cbb5563125ac1a",
+    "StationaryScalarRate": "1f6137cb33a2b4392ba60ab6ea4b626a201464416738004864390a0a1f979f50",
+    "StationaryStatistics": "74264790f0cbe0ea88232ccd4a7d7de0771df576b54ef224023aad7d35d65046",
+    "StationaryUniform": "dd02d59bd9062743645a4eb73224269837170f569c902023fed0ef40b361a65a",
+    "StoppedGain": "db82962e555f9a69c6574d39858f5ddcdf037cf1a60e6b1dc6573cdf9f0e04a1",
+    "StoppingScale": "716e4da009f10beb4a7d8f39ad5e5ffa625a5a1446cd1c2e8e459b62b816f752",
+    "StridePrefixes": "4f5375d783a05dbe0204373f7067e57409efd345b9d2055b4847858263d117c8",
+    "TailConvolution": "092843424307b302c36f017cce4653089ec443a9dc12929c7ca0eb6c9d13715a",
+    "TailEntropyGrowth": "4222d8d6c507262b430d2df8b159bfa692bb002bf164f19de9b5e2f53ce2900e",
+    "TailInformation": "5d0c66f6ab77139f9711dcdabe33215e0fd77a0a93ead9f9ff4d94d77498e05c",
+    "TailMass": "adf6f685c631155d732aa907f26d7992f2865c4484aa52bfee025017503fa573",
+    "ThinCoefficients": "73b669b862728c0f614b479837e3f3a916a774de796b46cf973017a5f61abc33",
+    "ThinCommutator": "c70f19f6f34cc4078c0e7f0d6442add477ac9f1dda8a1e7266593101b802aa4c",
+    "ThinConditionalPower": "e094756c148aae9d6408d51e8dcebe0b6b3ba33fa9ffd053bf49d51d397344dc",
+    "ThinCylinders": "a043186254808129ef51648e3c902e1a31faa67601a63947fc64f24ed4035912",
+    "ThinFourier": "35eb2547aa367ba0b295cf305a6e1a728ec524d0b024bdea8d909f89ac097abc",
+    "ThinGeometry": "c4c6b89e2ec20a2d0c4dcfcec39b27341e6477d35384256c3bd9982b8c65d6bf",
+    "ThinPower": "ff683d251934434086aac313d046e234311211f79128318fcb793fd2911feda0",
+    "ThinRedraw": "c1da852a4d7e0923cef74fe4c51591fbfe66c5a5817cf26ecec5aaeb35145c08",
+    "ThinSeries": "b6b618430862170338d8dd77776d34836fee7d91fca14ac67848898fa823e04b",
+    "ThreeBandTransfer": "a234d87d0bf4b88f98e5dcf510dcc3f44c3ae7774aae31b2c5ec797f97e083be",
+    "TickCoding": "d94e2fa3b42ae2f512d7fbcb7d7a0214e8ae7642f77e4fa3921f444147df9234",
+    "TickLetters": "9bfbcd7860a79f8dfcfe9e7b1324c486fb5e15d8d1ade25ff38c9dd49c7f6a39",
+    "TickMatrix": "6c46b1488a322cccbbd1ccf1c94a24eb4b31b496685464733d9d072885be6426",
+    "TickPath": "bdaae9f1054c52f57dc966965d91490b49a71280e3b7f93eb43fa8574f909c1b",
+    "TickStationary": "4d3f1d69784388b8087111f1aad2b343eb97a258d292bdb5c80f87cfbb040ec5",
+    "TickTrace": "1b1b9d215e148f5fb288d564d2f9c0fe61a7543e3630c99bba5f970324b07f1b",
+    "TwoSwapPrefixMass": "dbe526a94cee2d0acba3a8c1f9c5a7016b522d148fc965f6b2d95592aa7d85c2",
+    "UniformDeficit": "adc586c02e0cd31b3b4f0d41fb63ecb4c4b6abbb688e114d750279f8396646ff",
+    "UnitLaw": "068a0ea80f2b337aae0c269d9319a25de3cdea728b5f119929a6c761e97a093d",
+    "UnitRetirement": "1d462f50d54eb3b72ae475c9796de4eceeda1fca55ee4a45b2e042c9393608c5",
+    "UpperComponents": "bf6729867289f0f5b47135de9597707c1ad04412bc07b9b9734bf5783048a380",
+    "VariableRoundCover": "8b170e8b04cddf952457de0899a7e74c5e1a6fd0238e7bc7f8d1f85f2f432749",
+    "VisitIndex": "c3631d75bb6e3e011cc4c3715332572be2a2cf8e161ec3989ff1d8064d3bb65d",
+    "WordCollision": "6b33c1a22c33cb7f7703227a162763fbb4c625b1033029f9f13df56006a79b5e",
+    "WordDuration": "4df338cec071c8c05669fd35700cab2169127c7d76eec6c042bffd7ab2995d5b",
+    "WordEnergy": "962ea1b6bc289bf773c4fc862c4ed28a864e3600e2e5dde2adb4cf798da0fdaa",
+    "WordKeys": "7a8fd75863fbabcd39969e7735a6fe804fc442a491649bce26df5b4443c88b2d",
+    "WordMassLimit": "b8f0e9e27f5811db3a76bb7dca2dfe1421e7c73e302ce82bcb08b6a6d493d580",
+    "WordPair": "de7b3ca827558a61e9f8a200bdc82c9d359726e492361fa6dd7ac5c502d64302"
+  },
+  "upstream_report_details": [
+    {
+      "declaration": "ExactOverlaps.Entropy.exists_sufficient_inverse_entropy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "declaration": "FractalGeometry.Hochman.entropyGrowth_of_offset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "local_report_details": {
+    "ActiveFactors": [
+      {
+        "declaration": "BanajiYu.Signed.productLaw_ac_of_delete",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.conjecture46_iff_active",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "AffineBoxGain": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.affine_box_gain",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.local_tangent_step",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "AffineEntropy": [
+      {
+        "declaration": "BanajiYu.Components.affine_mesh_upper",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.affine_mesh_error",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "AffinePlancherel": [
+      {
+        "declaration": "BanajiYu.Continue45.integral_fourier_toLp",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.integral_plancherel",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "AffineWindowBands": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.one_swap_bounds_noise",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.affine_window_bands",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "AlternatingExample": [
+      {
+        "declaration": "BanajiYu.Prefix.Example.alternating_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.Example.alternating_fine_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BernoulliBlocks": [
+      {
+        "declaration": "BanajiYu.Components.grouped_rule_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.grouped_rule_scalar",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.block_entropy_from_observation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BernoulliComponents": [
+      {
+        "declaration": "BanajiYu.Components.iid_window",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.bernoulli_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BernoulliDimension": [
+      {
+        "declaration": "BanajiYu.Components.scalar_null_below_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.ae_scalar_null_below_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.bernoulli_lower_hausdorff",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BernoulliScalarRate": [
+      {
+        "declaration": "BanajiYu.Components.iid_reward_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.original_coarse_probability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.bernoulli_rate_formula",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BlockObservation": [
+      {
+        "declaration": "BanajiYu.Components.observed_first_block",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BlockSeparation": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.flatten_value",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.blocked_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.section_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BoxBands": [
+      {
+        "declaration": "BanajiYu.Continue45.box_high_frequency",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.box_three_bands",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BoxLimitAC": [
+      {
+        "declaration": "BanajiYu.Continue45.volume_pos_of_smoothing_steps",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.ac_of_summable_boxes",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BoxMultiplier": [
+      {
+        "declaration": "BanajiYu.Continue45.centeredBox_probability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.charFun_box_difference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.boxMultiplier_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BoxPrefixFaces": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.mismatch_near_face",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.face_error",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BoxSpatial": [
+      {
+        "declaration": "BanajiYu.Continue45.box_convolution_bounded",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.box_convolution_carried",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.box_set_difference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BranchRate": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.finite_information_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.original_branch_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BranchThreshold": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.low_branch_fraction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.small_cover",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.covers_of_correlation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "BufferedMacro": [
+      {
+        "declaration": "BanajiYu.Signed.Mark.bind_probability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.buffer_payload_minorant",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.buffered_iid_labels",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceAverages": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.discrepancy_average",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Cadence.condExp_fixed_of_ae",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceComponents": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.component_powers",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceCorrelation": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.two_time",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.physicalFlow",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceDilation": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.neighboring_averages",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceDisintegration": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.fiber_mixture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Cadence.on_fiber",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Cadence.fiber_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceGenerators": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.cylinder_generates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Cadence.ergodic_of_test_averages",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceGrid": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.square_grid",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadencePairs": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.pair_average",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Cadence.difference_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceSamples": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.pairValue_far",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceSquare": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.actual_squared_discrepancy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CadenceSubsequence": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.cadence_subsequence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartAssembly": [
+      {
+        "declaration": "BanajiYu.Chart.map_ac_of_chart_disintegrations",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartAverages": [
+      {
+        "declaration": "BanajiYu.Chart.countable_moving_birkhoff",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartBlockLength": [
+      {
+        "declaration": "BanajiYu.Chart.high_physical_block",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartBudget": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.taylorCharge_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.gainAt_summable",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.faceCharge_summable",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartConcentration": [
+      {
+        "declaration": "BanajiYu.Chart.low_information",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartDirections": [
+      {
+        "declaration": "BanajiYu.Chart.rational_direction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Chart.block_direction_change",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartFiniteInformation": [
+      {
+        "declaration": "BanajiYu.Chart.finite_near_information",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartInformation": [
+      {
+        "declaration": "BanajiYu.Chart.near_information_cost",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Chart.nearby_bin_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartRestriction": [
+      {
+        "declaration": "BanajiYu.Chart.nearby_prefix",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Chart.physical_chart_window",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartSchedule": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.scheduled_swap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.late_chart",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.combined_peak_count",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ChartStability": [
+      {
+        "declaration": "BanajiYu.Chart.near_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Chart.nearby_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClassEndpoint": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Stage.exact_atom",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Stage.end_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClassLaw": [
+      {
+        "declaration": "BanajiYu.Signed.Markov.class_pmf_weight",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.class_identity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.atom_domination",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClassMinorant": [
+      {
+        "declaration": "BanajiYu.Signed.Markov.class_rows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.class_normalized",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.class_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.class_iterate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.buffered_class_weight",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.outside_class_zero",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClassStage": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Stage.measurable_read",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Stage.read_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Stage.true_finish",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Stage.buffer_atom",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClockDimension": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.clock_fraction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClockExtraction": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Extraction.clock_iid_extraction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Extraction.original_iid_extraction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClockProjection": [
+      {
+        "declaration": "BanajiYu.Signed.encode_displacement",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.exists_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.ae_all_paths_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClockReward": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.duration_pos",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.mean_correction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.one_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.block_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClockSupport": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.slot_move_positive",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.visited_positive",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ClockTrips": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.positive_renewal",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.fresh_stride",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CoarseMixture": [
+      {
+        "declaration": "BanajiYu.Components.weighted_row_convolution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.row_input_support",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.row_conv_support",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.row_coarse_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CollisionEntropy": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.entropy_of_restricted_collision",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CommonCadence": [
+      {
+        "declaration": "BanajiYu.Signed.Cadence.common_cadence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CommonIntervalPower": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.common_interval_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CommunicatingClass": [
+      {
+        "declaration": "BanajiYu.Signed.Markov.no_incoming",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.return_to_hub",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.iterate_nonnegative",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.iterate_add",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.positive_length_of_reach",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.common_buffer",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.iterate_pos_add",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.iterate_rows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.iterate_preserves",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ComponentEntropy": [
+      {
+        "declaration": "BanajiYu.Components.row_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.heavy_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.upper_exception",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ConditionalReciprocal": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.conditional_reciprocal",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "Conjecture46Proof": [
+      {
+        "declaration": "BanajiYu.active_product_density",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.conjecture46_proved",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ConstantStride": [
+      {
+        "declaration": "BanajiYu.ConstantStride.exists_depth",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.ConstantStride.firstDepth_spec",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.ConstantStride.stopped_event_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.ConstantStride.dimension_of_entropy_limits",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "CoupledPrefix": [
+      {
+        "declaration": "BanajiYu.Prefix.component_test_at_stopped_tail",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.dyadicBits_of_sample",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.first_word_measure",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.prefix_measure",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.coarse_prefix_error",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.coarse_prefix_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.scalar_dimension_of_full_and_inverse",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DensityFourier": [
+      {
+        "declaration": "BanajiYu.Continue45.bounded_complexDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.fourier_complexDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.setIntegral_complexDensity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DigitPushforward": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.product_subsequence",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.product_word",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.scalar_push",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DimensionLimits": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.lower_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.exhaust_fraction",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DyadicBoxAC": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.dyadic_box_ac",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DyadicComponents": [
+      {
+        "declaration": "BanajiYu.Components.cell_interval",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.conditional_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.upper_eq_conditional",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DyadicEntropyStability": [
+      {
+        "declaration": "BanajiYu.DyadicEntropy.entropy_le_of_adjacent",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.DyadicEntropy.meshEntropy_stability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.DyadicEntropy.meshEntropy_rate_of_close",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.DyadicEntropy.scalar_tail_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.DyadicEntropy.scalar_prefix_entropy_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "DyadicPhysicalSchedule": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.physical_schedule",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.chart_frequency_scale",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "EntropyBlocks": [
+      {
+        "declaration": "BanajiYu.TailMass.blocks_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.TailMass.block_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.TailMass.blocked_scalar_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "EntropyBudget": [
+      {
+        "declaration": "BanajiYu.Components.mean_increment_budget",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "EntropyRate": [
+      {
+        "declaration": "BanajiYu.Components.mesh_envelope",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.rate_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ErasedAlphabet": [
+      {
+        "declaration": "BanajiYu.Signed.Mark.entropy_erase",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ErgodicBirkhoff": [
+      {
+        "declaration": "FractalGeometry.Ergodic.birkhoff_ergodic",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ErgodicWindow": [
+      {
+        "declaration": "BanajiYu.Stationary.lower_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ExactTail": [
+      {
+        "declaration": "BanajiYu.Components.actual_tail_test",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "FiberLaw": [
+      {
+        "declaration": "BanajiYu.Signed.nats_choiceLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.iidWord_eq_of_type",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.redraw_recovers_iidWord",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "FineEntropyLimit": [
+      {
+        "declaration": "BanajiYu.Prefix.eventually_fine_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.fine_entropy_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "FourierPairs": [
+      {
+        "declaration": "BanajiYu.charFun_differenceLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.fourier_band_eq_sinc",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.fourier_band_le_of_pair_energy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.no_atom_of_ball_growth",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.integrable_inverse_power_of_ball_growth",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.close_pairs_le_of_ball_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.dirac_fourier_band",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "FourierSmallBall": [
+      {
+        "declaration": "BanajiYu.two_copy_fourier_duality",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.close_pairs_le_rescaled_fourier_band",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.close_pairs_le_fourier_band",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.close_pair_growth_of_lt_correlationDimension",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "GaussianCells": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.difference_cell",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.gaussian_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "GaussianWindow": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.gaussian_test",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.gaussian_band",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "GeometricBalls": [
+      {
+        "declaration": "BanajiYu.TailMass.null_of_geometric_balls",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "GradientSeparation": [
+      {
+        "declaration": "BanajiYu.projected_interval_le_of_coordinate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.ae_projected_separation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.ae_exponential_projected_separation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.diagonal_difference_mass_one",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "GroupedPrefixes": [
+      {
+        "declaration": "BanajiYu.Prefix.renewal_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.prefixValue_eq_physical",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.stride_entropy_telescope",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.grouped_fine_entropy_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "HighComponents": [
+      {
+        "declaration": "BanajiYu.Components.high_components_vanish",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.random_tail_components",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "HighPrefixLimit": [
+      {
+        "declaration": "BanajiYu.Components.mean_high_vanish",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "HistoryMatrix": [
+      {
+        "declaration": "BanajiYu.Signed.Trace.history_endpoint",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "HochmanMixture": [
+      {
+        "declaration": "BanajiYu.Components.conv_bits_baseline",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.bits_increment_mixture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.stopped_increment",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "HochmanVocabulary": [
+      {
+        "declaration": "BanajiYu.Components.bits_vocabulary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.conditional_vocabulary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.level_probability_vocabulary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "IIDZip": [
+      {
+        "declaration": "BanajiYu.Prefix.independent_zip",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "IndependentFamilies": [
+      {
+        "declaration": "BanajiYu.Prefix.pair_families",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.apply_family",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "IndependentInputMixture": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.measurable_inputProducts",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.fresh_product_integral",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.stationary_null_lift",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "JointClock": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.group_rows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.group_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.natural_group_buffer",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.original_group_buffer",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.raw_positive",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "JointTrace": [
+      {
+        "declaration": "BanajiYu.Signed.Trace.collect_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.regroup",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.group_clock_trace",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "KeyRate": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.key_cost_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LabelStream": [
+      {
+        "declaration": "BanajiYu.Signed.Trace.measurable_labels",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.label_prefix",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.iid_label_stream",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LocalBoxMixtures": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.masked_smoothing_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.selected_prefix_sum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LocalChartDensity": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.local_chart_density",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LocalCoefficients": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.multiplier_budget",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.coeff_at_center",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.ratio_placement",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.coordinates_near_center",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LocalGradientBox": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.gradient_rectangle",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LocalMixtureStep": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.finite_singletons_real",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.local_mixture_step",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "LogLinearization": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.log_remainder",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.sum_log_remainder",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MacroIndex": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Extraction.stage_end",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Extraction.macro_end",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Extraction.payload_index",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Extraction.marked_index",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MarkTable": [
+      {
+        "declaration": "BanajiYu.Signed.Mark.lookup",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.chance_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.acceptance_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.tagged_row",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.terminal_unchanged",
+        "axioms": []
+      }
+    ],
+    "MarkedDriver": [
+      {
+        "declaration": "BanajiYu.Signed.Mark.measurable_emit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.kept_is_original",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mark.original_iid_marks",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MarkedPeakCover": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.marked_sparse_cover",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MarkedTransfer": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.measurable_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.marked_scalar_transfer",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MarkovExtraction": [
+      {
+        "declaration": "BanajiYu.Signed.Markov.restores_every_transition",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.splitting_nonnegative",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.iid_cylinders",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.payload_minorant",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.mean_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Markov.amplified_minorant",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MeanComponents": [
+      {
+        "declaration": "BanajiYu.Components.mean_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MeanGain": [
+      {
+        "declaration": "BanajiYu.Components.rule_stopped_surplus",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.mean_stopped_surplus",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MeanRateLimit": [
+      {
+        "declaration": "BanajiYu.Components.mesh_lower_deviation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.mean_abs_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.observed_rate_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MeshLevels": [
+      {
+        "declaration": "BanajiYu.Components.meshH_in_bits",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.mesh_chain",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.level_sum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.rows_total",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.high_component_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MovingAffineCut": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.value_after",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.private_after",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.address_distance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.calibrated_weight",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "MovingPeakWindows": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.cut_multiple",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.moving_peak_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "NaturalEntropy": [
+      {
+        "declaration": "BanajiYu.Signed.uniform_loss",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.multiplicity_le_of_mesh_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.natural_coarse_loss",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "NaturalPrefixLimit": [
+      {
+        "declaration": "BanajiYu.Components.prefix_extra_nonneg",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.mean_prefix_extra",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.mean_prefix_surplus_vanish",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "NonlinearPrefixGain": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.cut_linear_support",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.nonlinear_prefix_gain",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "NormalizeWindow": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.normalize_window",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ObservedRate": [
+      {
+        "declaration": "BanajiYu.Components.deficit_from_observed_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ObservedReward": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.observed_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.label_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalAffineSeries": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.word_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.original_series_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalBadPrefix": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_bad_prefix",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.outside_peak",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalBuffer": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.fresh_weight",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.group_class_buffer",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.original_class_buffer",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalChunkPeaks": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.raw_chunk_cover",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalComponentRate": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_component_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalComponentWindows": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_component_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalCoupledRows": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.original_coupled_row",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.original_coupled_stream",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalGradientWindows": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.path_gradient_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_gradient_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalGroupDimension": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.rate_in_physical_time",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.clock_dimension",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.original_group_dimension",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalInputLaw": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.input_mix",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.input_mem",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalInputSplit": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.input_split",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.conditional_interval",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalLattice": [
+      {
+        "declaration": "BanajiYu.Signed.original_presentation_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.original_presentation_fine_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.thin_order_invariant",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalLogEndpoint": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.correlation_dimension_le_one",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.original_product_of_log_null",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.positive_null_of_local_ac",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalMovingWindows": [
+      {
+        "declaration": "BanajiYu.Chart.original_moving_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalPathDensity": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.scheduled_cover_of_raw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.path_positive_log_null",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalPhysicalPeaks": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.physical_peaks_of_chunks",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.actual_peaks",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalRationalChart": [
+      {
+        "declaration": "BanajiYu.Chart.real_regular",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Chart.original_rational_block",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalSparseChunks": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.original_sparse_chunks",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalStopEntropy": [
+      {
+        "declaration": "BanajiYu.Components.original_stop_comparable",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.in_measure_of_mean_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.original_prefix_inverse",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalTangent": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.all_tail_hulls",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.place_close",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.tangent_rescale",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalThickSeries": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.summable_weighted",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.input_components",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalThinMarks": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.iid_visits",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Thin.original_thin_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalThinPresentation": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.actual_thin_coordinates",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalTick": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.advance_atTick",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.iterated_cut",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.physical_orientation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.presentation_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.retire_cut",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalWindowBands": [
+      {
+        "declaration": "BanajiYu.Chart.original_window_bands",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "OriginalWordLaw": [
+      {
+        "declaration": "BanajiYu.Signed.word_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.original_word_sample",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.original_disclosed_sample",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PalmBalance": [
+      {
+        "declaration": "BanajiYu.Signed.Palm.occupation_apply",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Palm.cycle_balance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PalmInvariant": [
+      {
+        "declaration": "BanajiYu.Signed.Palm.occupation_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Palm.occupation_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PathFrostman": [
+      {
+        "declaration": "BanajiYu.TailMass.scalar_null_of_path_information",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PathInformation": [
+      {
+        "declaration": "BanajiYu.TailMass.eventual_bin_product",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PathReward": [
+      {
+        "declaration": "BanajiYu.Signed.Trace.bind_real",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.finite_bind_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.history_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PayloadDigits": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.nats_weights",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.tagged_payload_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PayloadRow": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.suffix_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.suffix_value",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.extend_value",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.physical_row",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhaseBlocks": [
+      {
+        "declaration": "BanajiYu.Stationary.finite_info_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.phase_block_regular",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhaseKernel": [
+      {
+        "declaration": "BanajiYu.Stationary.measurable_phase_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.measurable_phase_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhasePhysical": [
+      {
+        "declaration": "BanajiYu.Stationary.physical_phase_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhaseProjection": [
+      {
+        "declaration": "BanajiYu.Stationary.projected_value",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.phase_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalAffineLaw": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.affine_convolution",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.noise_modulus",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalBandDecay": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.retainedRate_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.physical_band_decay",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalBoxTools": [
+      {
+        "declaration": "BanajiYu.Continue45.centeredBox_scale",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.affine_box_rescale",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.centeredBox_translate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.coupled_box_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalGap": [
+      {
+        "declaration": "BanajiYu.Signed.coordinateOf",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.ae_physical_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalGroupTrace": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.measurable_group_visit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.group_visit_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.group_visit_endpoint",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.group_step_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalMarginal": [
+      {
+        "declaration": "BanajiYu.Signed.bounded_of_selfSimilarLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.ball_square_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.uniform_ball_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.reciprocal_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalPrefixGeometry": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.multiplier_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.macro_shifted",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.macro_gradient",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.conditional_hull",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalRenewal": [
+      {
+        "declaration": "BanajiYu.Signed.physical_fine_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalSlopeWindows": [
+      {
+        "declaration": "BanajiYu.Chart.physical_slope_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalSource": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.source_start",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Payload.physical_source",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalTableRows": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.tableIndex_injective",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.tablePicks_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalThickLaw": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.table_projection_value",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_thick_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PhysicalWindowSplit": [
+      {
+        "declaration": "BanajiYu.Chart.window_value_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Chart.split_window",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PrefixEntropy": [
+      {
+        "declaration": "BanajiYu.Prefix.dyadicBits_eq_cellLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.nats_map_injective",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.cell_injective_of_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.wordLaw_apply",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.nats_wordLaw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.nats_uniform",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.fine_dyadic_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PrefixRowEntropy": [
+      {
+        "declaration": "BanajiYu.Components.prefix_row_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.restore_row",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.row_input_fine",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.prefix_input_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PrefixStatistics": [
+      {
+        "declaration": "BanajiYu.Components.prefix_statistic_integrable",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.rule_prefix_support",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.prefix_high_integrable",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.prefix_high_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PrivateBoxSample": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.cut_sample",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.cut_close",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.true_local_step",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "PrivateCutLaw": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.private_input_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.prefix_sample",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.conditional_prefix_mixture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ProductCutBounds": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.bad_prefix_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.ratio_error",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ProductCutLaw": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.product_prefix_sample",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.product_prefix_mixture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ProductMeasures": [
+      {
+        "declaration": "BanajiYu.productLaw_ac_of_factor",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.arithmeticProduct_positive_of_ac",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.set_conjecture_of_measure_conjecture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.zero_atom_not_ac",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RaggedProduct": [
+      {
+        "declaration": "BanajiYu.Prefix.regroup_tables",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RankCost": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.group_cost",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.rank_cost",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RankInformation": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.mapped_info",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.entropy_count_budget",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RankWords": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.original_rank_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RawAverages": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.original_word_length_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.raw_roof_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealAdvance": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.cut_add",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.sign_level",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.advance_add",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.iterate_advance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealAlphabet": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.shape_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.measurable_shape",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.vectorDigit_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.iterate_step",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealBorel": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.standardBorel_state",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealCalibration": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.calibrated_original_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealComponents": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_path_components",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealCutBound": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.cut_le_capacity",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealEndpoints": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.difference_sum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.completion_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealEntrance": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_entrance_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_entrance_box",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealFreshBox": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_fresh_box",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealFreshPaths": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_full_stream_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.fresh_streams_ac",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealMeasurable": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.measurable_cut",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.measurable_advance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealObservation": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.coordinateOf",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_real_observation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealOrbit": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.measurable_orbit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.orbit_return",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.orbit_advance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealPrefixes": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.exists_realization",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.prefix_difference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.coordinate_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealPresentation": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.present",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_coordinate_branch",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealReindex": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.unpack_injective",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.step_coordinate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealReward": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.shape_total",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.shape_reward_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.stationary_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealRoofs": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.roof_pos",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.cut_spec",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.weight_abs",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealSlopeObservation": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_slope_observation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealSource": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_typical",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_reward_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealStationary": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_occupation_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_paths_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealSupercritical": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_supercritical_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_supercritical_scalar",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealTypical": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.stationary_rule_ae",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_stationary_typical",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RealVectorGap": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.coordinate_value",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.original_real_vector_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RenewalLaw": [
+      {
+        "declaration": "BanajiYu.Prefix.freshTail_of_rules",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.FreshTail.ae_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.ae_grouped_fine_entropy_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RetainedCoding": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.retained_law_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RetainedDimension": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.retained_dimension",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RetainedSum": [
+      {
+        "declaration": "BanajiYu.Signed.Mask.masked_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.lowerBound_sum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Mask.sum_disintegration",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "RuleKernel": [
+      {
+        "declaration": "BanajiYu.Components.seed_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.measurable_rule_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.measurable_table",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.measurable_meshH",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ScalarComponents": [
+      {
+        "declaration": "BanajiYu.Components.affine_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.series_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ScalarDimension": [
+      {
+        "declaration": "BanajiYu.Prefix.nats_map_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.coarse_le_word_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.scalar_dimension_of_coarse_and_inverse",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SeriesCut": [
+      {
+        "declaration": "BanajiYu.Components.cut_joint",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.cut_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.stopped_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ShiftTailGain": [
+      {
+        "declaration": "BanajiYu.Components.rule_shift_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.stopped_tail_gain_sets",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SignedClocks": [
+      {
+        "declaration": "BanajiYu.Signed.cut_spec",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.cut_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.real_cut_spec",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.signed_amplitude",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.endpoints_separated",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.difference_sum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SignedPairSources": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.paired_measure",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Coding.paired_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SignedSource": [
+      {
+        "declaration": "BanajiYu.Signed.RealClock.flip_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.RealClock.signed_renew_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SignedWords": [
+      {
+        "declaration": "BanajiYu.Signed.scale_eq_of_type",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.rank_unique",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.retained_translation_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.full_scale",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.first_difference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SingleScaleBand": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.single_scale_band",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.energy_dominated",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SingletonEntropy": [
+      {
+        "declaration": "BanajiYu.Signed.singleton_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.singleton_bounded",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.singleton_full_entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SlotTrace": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.recover_embed",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.measurable_slot_move",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.slot_probability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.slot_step_real",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.conditional_slot_move",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.physical_slot_move",
+        "axioms": []
+      }
+    ],
+    "SparseAnchorGeometry": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.scaled_anchor_geometry",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.marked_amplitude",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SparseAnchorIndices": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.missing_count",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.reverse_indices",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SparseChunkMeans": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.empty_mean",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.all_chunk_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SparsePhysicalCover": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.sparse_physical_cover",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SparseRateBudget": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.choose_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.count_budget",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.cosine_threshold",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SparseRatioCoupling": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.peak_centers",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Peaks.original_ratio_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "SpatialEnergy": [
+      {
+        "declaration": "BanajiYu.Continue45.spatial_set_energy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Continue45.measure_difference_energy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryBlock": [
+      {
+        "declaration": "BanajiYu.Stationary.blocked_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.observe_block",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryBudget": [
+      {
+        "declaration": "BanajiYu.Stationary.small_events",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.increment_small",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryCoarse": [
+      {
+        "declaration": "BanajiYu.Stationary.coarse_probability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryComponents": [
+      {
+        "declaration": "BanajiYu.Stationary.loss_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.rare_loss",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryGain": [
+      {
+        "declaration": "BanajiYu.Stationary.tail_gain",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.shifted_gain",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryHigh": [
+      {
+        "declaration": "BanajiYu.Stationary.block_windows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.random_components",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryInverse": [
+      {
+        "declaration": "BanajiYu.Stationary.prefix_extra_small",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.bits_inverse",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryLevels": [
+      {
+        "declaration": "BanajiYu.Stationary.obs_bounds",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.weighted_upper",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryMean": [
+      {
+        "declaration": "BanajiYu.Stationary.mean_abs",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.mean_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryObserved": [
+      {
+        "declaration": "BanajiYu.Stationary.loss_from_observation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryPhysicalRate": [
+      {
+        "declaration": "BanajiYu.Stationary.physical_observation_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryReward": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.group_balance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.finish_ae",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Reward.stationary_payload_reward",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryRows": [
+      {
+        "declaration": "BanajiYu.Stationary.rows_vanish",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryScalarRate": [
+      {
+        "declaration": "BanajiYu.Stationary.scalar_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.continuous_phase_rate",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryStatistics": [
+      {
+        "declaration": "BanajiYu.Stationary.mesh_meas",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.loss_meas",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Stationary.upper_meas",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StationaryUniform": [
+      {
+        "declaration": "BanajiYu.Stationary.uniform_loss",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StoppedGain": [
+      {
+        "declaration": "BanajiYu.Components.stopped_surplus",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StoppingScale": [
+      {
+        "declaration": "BanajiYu.Prefix.depth_le_iff",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.depth_eq_firstDepth",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.depth_atTop",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.depth_ratio",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Prefix.fine_mesh_le_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "StridePrefixes": [
+      {
+        "declaration": "BanajiYu.Signed.exists_realization",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.prefix_difference",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.coordinate_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TailConvolution": [
+      {
+        "declaration": "BanajiYu.Components.convolution_to_physical",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.physical_mixture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.actual_convolution_cut",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.series_tail_unit_mixture",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TailEntropyGrowth": [
+      {
+        "declaration": "BanajiYu.Components.random_tail_gain",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TailInformation": [
+      {
+        "declaration": "BanajiYu.TailMass.product_exception",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.TailMass.smooth_series",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TailMass": [
+      {
+        "declaration": "BanajiYu.TailMass.single_window",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.TailMass.tilted_window",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.TailMass.restricted_prefix",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.TailMass.restricted_series",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinCoefficients": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.coefficient_decay",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinCommutator": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.exchanged_shift",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Thin.exchanged_scale",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Thin.original_noncommuting",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinConditionalPower": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.density_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinCylinders": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.coin_cylinder",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Thin.binary_ball",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinFourier": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.bit_char",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Thin.binary_char_bound",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinGeometry": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.original_swap_geometry",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinPower": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.geometric_power",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinRedraw": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.swap_recovers",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Thin.independent_redraw",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThinSeries": [
+      {
+        "declaration": "BanajiYu.Signed.Thin.first_bit_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "ThreeBandTransfer": [
+      {
+        "declaration": "BanajiYu.Signed.Bands.three_band_energy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Bands.three_band_box",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TickCoding": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.unit_digit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.group_digit_eq",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.physical_unit_gap",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TickLetters": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.entropy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.count_cut",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.digit_from_history",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.originalEquiv",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TickMatrix": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.step_prob",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.step_legal",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.matrix_rows",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.weight_sum",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.weight_positive",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.matrix_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TickPath": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.split_preserving",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.measurable_advance",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.stationary_path",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.fresh_rule_path",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.conditional_step",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TickStationary": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.raw_stationary",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.raw_fresh",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.stationary_prob",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.stationary_step",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.stationary_fresh",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.stationary_fresh_pos",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.stationary_legal",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TickTrace": [
+      {
+        "declaration": "BanajiYu.Signed.Trace.lift_product",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.measurable_visit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.history_probability",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.original_trace",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Trace.signed_clock_trace",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "TwoSwapPrefixMass": [
+      {
+        "declaration": "BanajiYu.Signed.Coding.two_swap_prefix_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "UniformDeficit": [
+      {
+        "declaration": "BanajiYu.Components.window_cut",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.uniform_deficit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "UnitLaw": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.original_letter_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.Letters.original_scalar_law",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "UnitRetirement": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.slot_at_tick",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.amplitude_at_tick",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.completed_prefix",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "UpperComponents": [
+      {
+        "declaration": "BanajiYu.Components.mean_upper",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Components.bernoulli_upper",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "VariableRoundCover": [
+      {
+        "declaration": "BanajiYu.Signed.Peaks.sparse_round_cover",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "VisitIndex": [
+      {
+        "declaration": "BanajiYu.Signed.Tick.visit_index",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.visit_end",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Tick.run_slot",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "WordCollision": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.finite_match_mass",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.original_matched_collision",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "WordDuration": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.word_length",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.eventually_short",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "WordEnergy": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.good_energy",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.word_entropy_observation",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "WordKeys": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.bucket_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "declaration": "BanajiYu.Signed.Threshold.key_count_le",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "WordMassLimit": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.short_mass_limit",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "WordPair": [
+      {
+        "declaration": "BanajiYu.Signed.Threshold.matched_outputs",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ]
+  }
+}

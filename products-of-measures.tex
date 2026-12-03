@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.08in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black,citecolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={Absolute continuity of products of self-similar measures},pdfauthor={Jacob Branch}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Leb}{\mathcal L^1}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\law}{\operatorname{law}}
+\newcommand{\src}[1]{\href{https://github.com/oakplank/banaji-yu-product-measures/blob/v1.0.0/proof/src/#1.lean}{\textsf{#1}}}
+\newcommand{\fref}[2]{\href{https://github.com/oakplank/banaji-yu-product-measures/blob/v1.0.0/proof/src/#1.lean}{#2}}
+\newcommand{\proj}{\pi}
+\title{Absolute continuity of products of\\self-similar measures}
+\author{Jacob Branch (\href{https://github.com/oakplank}{@oakplank})}
+\date{Research preprint, version 1.0.0, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $X_1,\ldots,X_k$ be independent random variables with self-similar laws supported on the positive real line. We prove that their product has a density if the sum of their lower correlation dimensions exceeds one. This answers Conjecture 4.6 of Banaji and Yu. The contractions may have either sign, may have different magnitudes and may overlap exactly. The argument reserves two-letter swaps for a Fourier estimate and uses the remaining choices to obtain almost full entropy at the gradient of the logarithm. We use a common time coordinate to compare the resulting distributions at consecutive dyadic scales. The accompanying Lean proof checks the implication from the original probability laws.
+\end{abstract}
+
+\section{The product law}
+For a self-similar probability measure on $\R$, write
+\[
+ \mu=\sum_{a\in A}p_a(f_a)_\#\mu,\qquad
+ f_a(x)=r_ax+t_a,\qquad 0<|r_a|<1.
+\]
+The alphabet is finite, the weights are positive and sum to one, and the maps have no common fixed point. These are the standing conventions in Banaji and Yu \cite[\S2.4]{by}. Put $\widehat\mu(\xi)=\int e^{-2\pi i\xi x}\,d\mu(x)$. In dimension one their lower correlation dimension is
+\[
+ \kappa_2(\mu)=\sup\left\{0\le s<1:
+ \int_{-R}^{R}|\widehat\mu(\xi)|^2\,d\xi=O(R^{1-s})\quad(R\to\infty)\right\}.
+\]
+\begin{theorem}\label{thm:main}
+Suppose $\supp\mu_i\subset(0,\infty)$ for $1\le i\le k$, and each $\mu_i$ is self-similar. If $\sum_i\kappa_2(\mu_i)>1$, then
+\[
+ (x\mapsto {\textstyle\prod_i}x_i)_\#(\mu_1\otimes\cdots\otimes\mu_k)\ll\Leb .
+\]
+\end{theorem}
+Absolute continuity means that every Lebesgue-null Borel set has product probability zero. Banaji and Yu's Theorem 4.10 obtains an $L^2$ density for certain regular measures under additional dimension inequalities \cite{by}. Theorem \ref{thm:main} gives absolute continuity at the threshold they propose in Conjecture 4.6.
+
+For example, take two independent draws from the equal-weight system on $[1,2]$ with maps $x\mapsto(5-x)/3$ and $x\mapsto(x+8)/5$. Their image intervals are $[1,4/3]$ and $[9/5,2]$. Strict separation gives the correlation dimension as the root of $3^s+5^s=4$. Indeed, on the antichain of words first contracting to size at most $h$, the weights $p_w^2|r_w|^{-s}$ sum to one. Each $|r_w|$ lies between $h/5$ and $h$. The stopping intervals have disjoint interiors, so a ball of radius $h$ meets only boundedly many. Cauchy--Schwarz then makes the close-pair probability comparable to $\sum_w p_w^2\asymp h^s$. Since $\sqrt 3+\sqrt 5<4$, the two dimensions sum to more than one. Both draws can use the same system.
+
+It suffices to treat the coordinates with positive $\kappa_2$. Each dimension is at most one, so at least two remain. Condition on the others. Multiplication by their product is a nonzero dilation, which preserves absolute continuity. Integration restores all factors. For the active coordinates put $G(x)=\sum_i\log x_i$. A density for $G(X)$ gives a density for $\exp(G(X))$, by change of variables on the positive line. The corresponding reductions are in \src{ActiveFactors} and \src{OriginalLogEndpoint}.
+
+\section{Two independent parts in each coordinate}
+Fix one coordinate and write $\chi=\sum_a p_a(-\log|r_a|)$. A block consists of a two-letter word and a word of length $n$. The two-letter word supplies a binary choice between its two orders. These orders have the same probability and slope. Their translations differ by the translation of $f_af_b$ minus that of $f_bf_a$. If all these differences vanished, all the affine contractions would have the same fixed point. Thus a nonzero difference occurs with positive probability.
+
+For the long word, reveal its type, that is, its vector of letter counts. All words of a given type have the same probability and the same signed slope. The use of types follows Galicer, Saglietti, Shmerkin and Yavicoli \cite{gssy}. If the word has translation $t$ and slope $r$, use the cell $K=\lfloor t/|r|\rfloor$. Within a type, order the words in each cell, counting words that give the same map. Reveal the residue of $K$ modulo a fixed large integer, its cell's population bucket $\lfloor\log_2 m_K\rfloor$, and the rank of the word within its cell. Choose the modulus larger than the diameter of an invariant interval plus three. In each resulting class there is at most one word per cell, and different retained cells are far enough apart to separate their continued cylinders. Let $A$ denote the class size. Conditional on this information the surviving long word is uniform.
+
+One can implement the conditioning by first drawing raw words, then independently redrawing the long word within its class and tossing a fair coin for the order of the two-letter word. Summing the redraw probabilities over each class returns its original word weights. Apply this identity in every block and coordinate. Given the raw sequences, the swap coins and the long-word choices are independent. Linearity of the similarities then splits the input into a shift and two independent series. We call the long-word series the thick part and the swap series the thin part. Signs stay in the series coefficients. See \src{SignedWords}, \src{OriginalInputSplit} and \src{IndependentInputMixture}.
+
+\begin{lemma}\label{lem:rate}
+For every $d<\kappa_2(\mu)$ with $d\ge0$, all sufficiently long blocks have $\E\log A/((n+2)\chi)>d$.
+\end{lemma}
+\begin{proof}
+Choose $s<\kappa_2(\mu)$ and $c<\chi$ with $cs>d\chi$. The Fourier bound gives
+$\Prob(|X-X'|\le h)\le C_s h^s$ for an independent copy $X'$. This follows by majorizing the short interval with a rescaled positive kernel and bounding its Fourier integral. Words with $|r|\le e^{-cn}$ have probability $g_n\to1$ by the law of large numbers. Two such words with the same type and cell place their independent continuations within $O(e^{-cn})$ of one another. Thus the restricted collision sum for the type--cell pair is at most $C e^{-csn}$. Jensen's inequality gives a lower bound $g_n\log(g_n/(C e^{-csn}))$ for the corresponding information.
+
+Types, residues and population buckets have only polynomially many possible triples as $n$ increases. Revealing the rank costs at most one additional bit of information about the cell after conditioning on its bucket: in bucket $v$ the rank has at most $2^{v+1}$ values, whereas inside a given cell it is uniform on at least $2^v$ values. Hence the expected log class size is at least the preceding information minus $O(\log(n+1))$. Divide by $(n+2)\chi$ and use $cs>d\chi$. The restricted collision and rank estimates are proved in \src{WordEnergy}, \src{RankInformation} and \src{BranchRate}.
+\end{proof}
+Choose the same $n$ large enough for every coordinate. If $L_i$ is the negative logarithm of the full block's slope magnitude, then $\E L_i=(n+2)\chi_i$. Lemma \ref{lem:rate} and the strict hypothesis give
+\begin{equation}\label{eq:budget}
+ S:=\sum_i \frac{\E\log A_i}{\E L_i}>1.
+\end{equation}
+Increase $n$ further for the following estimate. Write $d_0,D>0$ for the smallest and largest nonzero absolute swap differences in one finite alphabet. Every full block can be made to contract by at most $\min(1/4,d_0/(4D))$. For any nonzero swap coefficient $a_j$, the sum of the absolute values of all later coefficients is at most $|a_j|/3$. Also $|a_j|\ge d_0\rho^j$ when nonzero, where $\rho>0$ bounds the full block magnitudes below. Nonzero swaps have positive limiting frequency on a typical path. At the first differing nonzero bit these bounds separate the two histories. Prescribing the first $m$ nonzero bits costs $2^{-m}$. It follows that the conditional thin law assigns at most $C h^s$ to each interval of radius $h$, for some path-dependent $C<\infty$ and $s>0$. Its convolution with the independent thick part obeys the same bound. See \src{ThinCoefficients} and \src{OriginalThinPresentation}.
+
+\section{A common time scale and the entropy window}
+The elapsed time in coordinate $i$ is the sum of its successive $L_i$. Use the stationary renewal process in physical time. Its state records the raw rules, the time elapsed in the current block and the orientation. Time $u$ multiplies spatial scale by $e^{-u}$ after the age and orientation factors have been included. Each path can therefore be sampled at a common time $\tau$, even when two coordinates have different renewal times. Each time step has a finite set of possible shapes because the block durations are bounded above and bounded away from zero.
+
+There is a $\tau\in(1,2]$ such that on almost every invariant component of this sampled system all positive integer powers of the time-$\tau$ map are ergodic. Here a component is a conditional path law given the invariant events. One way to establish the common choice is to compare time averages at $\tau,2\tau,\ldots$ for a countable family of bounded tests that determines measures. Averaging squared differences over the sampling time yields a common full-measure set of admissible times. On each component the test averages then determine the same constant for every power. The construction and its measurable disintegration are given in \src{CommonCadence}, \src{CadenceComponents} and \src{RealComponents}. Solomyak and \'Spiewak analyze how components can split under integer powers in a related random model \cite[Appendix A]{ss}. The renewal reward per unit of time on these components is \eqref{eq:budget}, since the renewal averages hold on almost every original coordinate path.
+
+For a coefficient vector $e$, project the thick vector series by $z\mapsto e\cdot z$. Two distinct retained vector prefixes of $m$ sampled steps differ by at least $e^{-\tau m}$ in some coordinate. This uses the separation \emph{within} the retained classes, including the sign and age at the stopping time. Suppose the coefficient laws are independent and their interval probabilities are at most $K h^s$. Conditional on the other coefficients, a scalar prefix gap smaller than $e^{-Dm}$ therefore has probability at most $C e^{-s(D-\tau)m}$. There are at most exponentially many pairs. Choose $D$ large and sum over $m$. Almost every coefficient vector has exponential prefix separation on almost every path. The phase coordinates themselves need no independence in this argument. See \src{RealVectorGap} and \src{PhaseProjection}.
+
+The scalar entropy rate on a totally ergodic component, normalized to one for full dimension, is
+$\min(1,S)$ for these coefficient vectors. We give the scale argument because two levels enter the inverse theorem. Write $b=e^{-\tau}$ and bound the scalar tails by $R$. At the coarse dyadic level $a$, choose the deterministic depth
+\[
+ m(a)=\min\{j:2R b^j\le 2^{-a}\}.
+\]
+The continued point and its stopped prefix determine each other's coarse cell up to at most three choices. Their entropies differ by at most $\log_2 3$. For an integer $q$ large enough, the fine mesh $2^{-(q+1)a}$ resolves the distinct stopped prefix values by exponential separation. The fine entropy of the prefix counts its conditional choices. Per coarse bit its limit is the mean choice entropy per unit of physical time.
+
+If the scalar rate were below one, the inverse entropy theorem for convolution \cite{hoch,rap} compares that fine prefix entropy with the coarse prefix entropy. More explicitly, split each stopped prefix into its coarse rows and write its continuation as a convolution with the scaled remaining tail. Test the component-entropy deficit of the shifted tail over \emph{$qa$ levels}, keeping the shift at $m(a)$. Since $m(a)$ is deterministic, stationarity gives the same probability for this event before and after the shift, including when the event depends on $a$. A positive extra normalized prefix entropy on a positive mass of rows would force a positive normalized entropy gain after convolution. Concavity of fine-minus-coarse entropy transfers these row gains to the full mixture. The stationary entropy budget forces their normalized excess to vanish. Thus below saturation the scalar rate equals the retained choice rate, and it is always bounded above by both one and that rate. The fine/coarse comparison for stationary phases is in \src{StationaryInverse} and \src{StationaryScalarRate}. The distinction between stopping level and test length also enters the scalar argument of Saglietti, Shmerkin and Solomyak \cite[\S4]{sss}. Under \eqref{eq:budget} this gives rate one.
+
+\begin{lemma}\label{lem:window}
+Fix almost any component and then almost any full path in it. For almost every slope under any product of coefficient laws with a positive power bound on intervals, and each $0<q<1$, there are arbitrarily large choices of $d=N\tau$, a neighborhood of the slope, and $c>0$ with the following property. For sufficiently late starting steps $j$ and $j\le3h$, the normalized thick tail has a restriction losing at most $e^{-ch}$ in mass. Its mass on any interval of radius $e^{-dh}$ is at most $e^{-qdh}$, uniformly in that slope neighborhood.
+\end{lemma}
+\begin{proof}
+Choose a long block whose mean discretized entropy exceeds $qd$ with room for fixed rounding losses. Approximate the slope by a rational vector at precision comparable to $e^{-d}$. Changing the slope within the resulting neighborhood moves the projected digits by at most a bounded number of cells at that block mesh. For this reason use the negative logarithm of the mass of a \emph{neighborhood} of each digit cell. The mean information loss from including these neighbors is bounded independently of $d$. By the ergodic theorem, differences of initial sums give the required mean on late intervals $[j,j+h)$ with $j\le3h$. The path can be chosen once for all rational centers and all integer powers $N$. At fixed center and block length the neighborhood information is bounded and the block draws are independent given the path. Exponential concentration discards at most $e^{-ch}$ in mass. On the retained words, multiplication of the successive neighborhood probabilities bounds every target interval, including its possible carries. The fixed cost per block is absorbed in the choice of $d$. See \src{ChartRestriction}, \src{OriginalMovingWindows} and \src{OriginalComponentWindows}.
+\end{proof}
+
+The order of choices in Lemma \ref{lem:window} matters. Fix the path \emph{before} taking its coefficient laws. The conditional original inputs are independent and have a positive power bound on intervals from the thin part. Their reciprocals, multiplied by the nonzero initial signed scale factors, retain such a bound: the inputs are bounded, and the inverse map between the reciprocal and original coordinate is Lipschitz on each sign range away from reciprocal zero. The point zero has probability zero. Applying the lemma to these transformed laws makes its typical slope the gradient of $G$ at the actual input, with the clock calibration included. Positivity and continuity of this gradient give an open rectangle about almost every positive input on which all slopes lie in one such neighborhood. See \src{ConditionalReciprocal} and \src{OriginalGradientWindows}.
+
+\section{Sparse Fourier peaks and the nonlinear estimate}
+Write $\sigma$ for a conditional swap tail. Its characteristic function is bounded by products of $|\cos(ta_j/2)|$ over finite selections of its remaining bits. On a typical raw path, for every $\delta>0$ there are constants $\theta,W>0$ such that, for fixed $D$, the set
+\[
+ \{\,|t|\le DT:\ |\widehat\sigma(t)|>T^{-\theta}\,\}
+\]
+is covered by $O(T^\delta)$ intervals of radius $W$. Here and below the angular-frequency convention only changes fixed constants. The estimate holds at all sufficiently late cuts with cut index at most a fixed multiple of $\log T$.
+
+For the counting argument, group raw blocks into equal-length chunks and mark a nonzero swap in each nonempty chunk. The empty-chunk probability decreases exponentially with the chunk length. Typical paths have the same small proportion of empty chunks on the proportional windows above. A large cosine product forces most marked phases to be close to integer multiples of $2\pi$. At successive good marked indices the next rounded phase determines the preceding rounded phase once their scale ratio is fixed and the rounding tolerance is sufficiently small. The remaining choices are charged to exceptional indices and to gaps between marked indices. The contraction magnitudes range over a fixed finite alphabet, so the logarithmic cost of such a gap grows at most linearly with its length. First choose the chunk length, then the allowed proportion of bad phases and the threshold exponent. The resulting count is at most $C T^\delta$. Precise counting inequalities and the passage to moving cuts are in \src{MarkedPeakCover}, \src{OriginalSparseChunks} and \src{OriginalPhysicalPeaks}.
+
+Fix a rectangle as above with all coordinates bounded away from zero. Use two active coordinates. Let $s>0$ be a common interval exponent for the input coordinates on this path, take $\delta=s/10$, and take a common $\theta>0$ from the two peak covers. Use Lemma \ref{lem:window} with $q=1-\min(1/10,\theta)$ and $d$ large. At step $m$ set
+\[
+ H=e^{-8dm},\qquad V=e^{3dm},\qquad T=e^{5dm}.
+\]
+Cut the physical input at $8m$ blocks of duration $d$ and test a window of $5m$ such blocks. Its interval radius is exactly $1/T$. Its retained thick mass per interval is at most $M=T^{-q}$ and its discarded mass is exponentially small in $m$.
+
+For a prefix with center $y$, the input diameter is $O(H)$ in each coordinate. On the rectangle Taylor's formula for $G$ has error $O(H^2)$. Up to translation its tangent has the law of $H$ times a sum of independent thick and thin terms. Its coefficients have the form $g_i/y_i$, where the signed $g_i$ stay bounded and bounded away from zero throughout the cut. They are common to all prefixes at this cut of the fixed path. If two swap transforms are large at the same $V\le |t|\le T$, the ratio of their coefficients belongs to one of $O(T^{2\delta})$ intervals of radius $O(1/V)$. Indeed, divide the two frequency constraints using the lower bound on the denominator frequency. For each continuation $x$ of the prefix this ratio differs from $(g_2/g_1)x_1/x_2$ by $O(H)$. Given $x_2$, the interval bound for $x_1$ costs $O(V^{-s})$ per interval. The true total prefix mass that can have two such peaks is therefore
+\[
+ O(T^{2\delta}V^{-s})=O(e^{-2sdm}).
+\]
+This argument charges a prefix once even when its two peaks occur at a frequency chosen after seeing the prefix. See \src{OriginalBadPrefix}.
+
+Let $J_r$ be the uniform probability on $[-r,r]$. Write the desired output frequency as $R=1/r$ and $U=HR$. Put $B=\lfloor12d/\log 2\rfloor+1$ and take $R=2^{Bm+\ell}$ for $0\le\ell<B$. These blocks of integers cover all dyadic indices. Uniformly in $\ell$,
+\[
+ V/U\le e^{-dm},\qquad U/T\le 2^B e^{-dm/2},
+ \qquad R H^2\le 2^B e^{-3dm},
+\]
+where $d\ge2\log 2$. The last inequality makes the Taylor error summable after smoothing at radius $r$.
+
+At a prefix outside the exceptional set, one swap transform is small at every frequency in the middle band. Normalize the retained thick law to a probability; its interval mass bound is then at most $2M$. A Gaussian Fourier estimate bounds the frequency energy to scale $T$ by $C TM$. With the difference multiplier for $J_{r/2}-J_r$, the low, middle and high bands give the following upper bound for the squared $L^2$ norm in normalized coordinates:
+\begin{equation}\label{eq:bands}
+ C TM\big[(V/U)^4+4T^{-2\theta}+36(U/T)^2\big].
+\end{equation}
+At low frequency the difference multiplier has a double zero. In the middle band the small swap transform supplies $T^{-\theta}$. At high frequency the box transform decays inversely with frequency. For any frequency radius $Y\ge T$, the Gaussian estimate bounds the energy on $[-Y,Y]$ by $C Y M$. Summing over dyadic annuli above $T$ gives the last term. Proved versions are in \src{SingleScaleBand}, \src{ThreeBandTransfer} and \src{PhysicalBandDecay}. Since $TM=T^{1-q}$, all three terms in \eqref{eq:bands} decay exponentially in $m$. Plancherel and Cauchy--Schwarz on the bounded support of the smoothed tangent law give a summable $L^1$ error.
+
+Finally, changing the location of a box average by $O(H^2)$ costs $O(RH^2)$ in total variation. The discarded thick words and exceptional prefixes can each be charged their total mass. Restricting the input to the fixed rectangle creates one further error: a prefix center and its continuation may be on different sides of a face. These continuations lie within $O(H)$ of a face, whose probability is $O(H^s)$ by the coordinate bound. Summing the four estimates gives, for the true restricted output law $\eta$, every Borel set $E$ and all sufficiently large $a$,
+\begin{equation}\label{eq:step}
+ (\eta*J_{2^{-a-1}})(E)\le(\eta*J_{2^{-a}})(E)+\epsilon_a,
+ \qquad \sum_a\epsilon_a<\infty .
+\end{equation}
+Each $m$ occurs only $B$ times. All constants here may depend on the path and rectangle. The estimate is taken before integration in either variable. See \src{NonlinearPrefixGain} and \src{LocalChartDensity}.
+
+\section{Removing the smoothing and the conditioning}
+Suppose a compact Lebesgue-null set $F$ has $\eta(F)>0$. Fix a coarse level $b$ and iterate \eqref{eq:step} down to level $a>b$. The fine box average gives mass at least $\eta(F)$ to the closed $2^{-a}$-neighborhood of $F$. The coarse box average is absolutely continuous. Letting $a\to\infty$ therefore gives $\eta(F)\le\sum_{j\ge b}\epsilon_j$. Letting $b\to\infty$ contradicts the choice of $F$. Inner regularity now gives $\eta\ll\Leb$. This argument is formalized in \src{BoxLimitAC}.
+
+For each typical path, the good open rectangles cover almost every positive input. Second countability gives a countable subcover of their union. For a fixed null output set, sum the zero local preimage masses over this subcover. This proves the pathwise null test. Integration in the component and path variables restores the stationary law. To return to the original independent streams, restrict each stationary coordinate to its positive-probability entrance slice (ages shorter than the minimum block duration). The pushforward of the restricted product onto raw rule streams is a positive constant times the fresh product law. Thus a stationary null test also holds on fresh streams. The redraw identity then restores the product of the original input laws. Exponentiation and the inactive-coordinate reduction prove Theorem \ref{thm:main}. See \src{RealFreshPaths}, \src{OriginalPathDensity} and \src{Conjecture46Proof}.
+
+\section*{Formal proof and contributions}
+The declaration \texttt{BanajiYu.conjecture46\_proved} has type \texttt{BanajiYu.Conjecture46}. The \href{https://github.com/oakplank/banaji-yu-product-measures/blob/v1.0.0/proof/Statement.lean}{expanded statement} checks the similarity equation, the Fourier dimension, the positive support condition and the pushforward of the independent product measure. The \href{https://github.com/oakplank/banaji-yu-product-measures/tree/v1.0.0}{versioned source} includes the checker and its dependency pins.
+
+Jacob Branch directed the research. OpenAI Codex developed the proof, formalization and verification under that direction. Sascha Troscheit's Lean library supplies the entropy-growth theorem using the sufficient inverse theorem in the Kittle--Kogler development \cite{lean}. This preprint is open for independent specialist review. The manuscript and its typesetting source are licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International}.
+
+\begin{thebibliography}{9}\small\raggedright
+\bibitem{by} A. Banaji and H. Yu. \emph{Fourier transform of nonlinear images of self-similar measures: quantitative aspects}. \href{https://doi.org/10.1007/s42543-026-00134-5}{DOI 10.1007/s42543-026-00134-5}, 2026. See also \href{https://arxiv.org/html/2503.07508v3\#S4.Thmthm6}{arXiv:2503.07508v3, Conjecture 4.6}.
+\bibitem{gssy} D. Galicer, S. Saglietti, P. Shmerkin and A. Yavicoli. \emph{$L^q$ dimensions and projections of random measures}. Nonlinearity 29 (2016), 2609--2640. \href{https://arxiv.org/abs/1504.04893}{arXiv:1504.04893}.
+\bibitem{hoch} M. Hochman. \emph{On self-similar sets with overlaps and inverse theorems for entropy}. Ann. of Math. 180 (2014), 773--822. \href{https://doi.org/10.4007/annals.2014.180.2.7}{DOI 10.4007/annals.2014.180.2.7}.
+\bibitem{rap} A. Rapaport. \emph{Dimension of self-conformal measures associated to an exponentially separated analytic IFS on $\mathbb R$}. \href{https://arxiv.org/abs/2412.16753v2}{arXiv:2412.16753v2}, Theorem 3.2.
+\bibitem{sss} S. Saglietti, P. Shmerkin and B. Solomyak. \emph{Absolute continuity of non-homogeneous self-similar measures}. Adv. Math. 335 (2018), 60--110. \href{https://arxiv.org/abs/1709.05092v3}{Revised preprint}.
+\bibitem{ss} B. Solomyak and A. \'Spiewak. \emph{Absolute continuity of self-similar measures on the plane}. \href{https://arxiv.org/abs/2301.10620v2}{arXiv:2301.10620v2}, Appendix A.
+\bibitem{lean} S. Troscheit, \href{https://github.com/sascha2718/lean-fractal-geometry/tree/2f3f2589cf364811ba240b2195a583cd2228f870}{\emph{FractalGeometry}, pinned source}, including modules from S. Kittle and C. Kogler, \href{https://github.com/ckkogler/exact-overlaps-one-dim-lean/tree/99c43adec5c5127ff9a65663641fe51f57c8f7d3}{\emph{The exact overlaps conjecture for self-similar measures on the real line}, Lean formalization}.
+\end{thebibliography}
+\end{document}
+
